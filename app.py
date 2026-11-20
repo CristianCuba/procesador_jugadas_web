@@ -19,7 +19,7 @@ from diccionario_ocr import (
     eliminar_regla, 
     aplicar_correcciones_diccionario
 )
-
+from ocr_nba_module import ocr_nba_bp
 from ocr_module import ocr_bp
 from pikes_processor import pikes_bp
 from ocr_futbol_module import ocr_futbol_bp
@@ -36,66 +36,116 @@ os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
 app.register_blueprint(pikes_bp)
 app.register_blueprint(ocr_bp)
 app.register_blueprint(ocr_futbol_bp)
+app.register_blueprint(ocr_nba_bp)
+
 
 JSON_MLB_PATH = 'equipos_mlb_oficiales.json'
 JSON_FUTBOL_PATH = 'equipos_futbol_oficiales.json'
+JSON_NBA_PATH = 'equipos_nba_oficiales.json'
 JSON_UFC_PATH = 'peleadores_ufc_oficiales.json'
 JSON_PIKES_PATH = 'pikeshoy.json'
 
-# ==============================================================================
-# 2. CARGA DE BASES DE DATOS Y NORMALIZACIÓN DE NOMBRES (THEFUZZ)
-# ==============================================================================
 
 def cargar_json_seguro(path):
     if os.path.exists(path):
         try:
             with open(path, 'r', encoding='utf-8') as f:
-                return json.load(f)
+                data = json.load(f)
+                return data if isinstance(data, list) else []
         except Exception:
             pass
     return []
 
+
 def cargar_equipos_mlb():
     return cargar_json_seguro(JSON_MLB_PATH)
+
 
 def cargar_equipos_futbol():
     return cargar_json_seguro(JSON_FUTBOL_PATH)
 
+
+def cargar_equipos_nba():
+    return cargar_json_seguro(JSON_NBA_PATH)
+
+
 def cargar_peleadores_ufc():
     return cargar_json_seguro(JSON_UFC_PATH)
+
 
 # Preparación global del índice de búsqueda para thefuzz
 alias_to_oficial = {}
 candidatos_busqueda = []
 
+ESTADO_DEPORTES_PATH = 'estado_deportes.json'
+
+DEPORTES_ACTIVOS_DEFAULT = {
+    "mlb": False,    # Apagado por defecto mientras no haya temporada de MLB
+    "nba": True,     # Encendido para la temporada NBA
+    "futbol": True   # Encendido para fútbol
+}
+
+def cargar_estado_deportes():
+    estado = DEPORTES_ACTIVOS_DEFAULT.copy()
+    if os.path.exists(ESTADO_DEPORTES_PATH):
+        try:
+            with open(ESTADO_DEPORTES_PATH, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    for k in ("mlb", "nba", "futbol"):
+                        if k in data:
+                            estado[k] = bool(data[k])
+        except Exception:
+            pass
+    return estado
+
+def guardar_estado_deportes(estado):
+    with open(ESTADO_DEPORTES_PATH, 'w', encoding='utf-8') as f:
+        json.dump(estado, f, ensure_ascii=False, indent=4)
+
+estado_deportes_actual = cargar_estado_deportes()
+
 def inicializar_indice_normalizador():
-    global alias_to_oficial, candidatos_busqueda
-    
-    # Cargar únicamente MLB y Fútbol (UFC excluido del automatch)
-    todas_entidades = cargar_equipos_mlb() + cargar_equipos_futbol()
-    
+    global alias_to_oficial, candidatos_busqueda, estado_deportes_actual
+
+    estado_deportes_actual = cargar_estado_deportes()
+    todas_entidades = []
+
+    if estado_deportes_actual.get("mlb", False):
+        todas_entidades.extend(cargar_equipos_mlb())
+    if estado_deportes_actual.get("nba", True):
+        todas_entidades.extend(cargar_equipos_nba())
+    if estado_deportes_actual.get("futbol", True):
+        todas_entidades.extend(cargar_equipos_futbol())
+
     alias_to_oficial.clear()
     candidatos_tmp = set()
 
     for item in todas_entidades:
-        nombre_oficial = item.get("nombre_oficial")
+        if not isinstance(item, dict):
+            continue
+
+        nombre_oficial = str(item.get("nombre_oficial") or "").strip().upper()
         if not nombre_oficial:
             continue
 
-        aliases = item.get("aliases", [])
-        nombres_asociados = set([nombre_oficial] + aliases)
+        aliases = item.get("aliases") or []
+        nombres_asociados = {nombre_oficial}
+        if isinstance(aliases, list):
+            for a in aliases:
+                if a:
+                    nombres_asociados.add(str(a).strip().upper())
 
-        for alias in nombres_asociados:
-            alias_clean = alias.strip().upper()
-            alias_to_oficial[alias_clean] = nombre_oficial
-            candidatos_tmp.add(alias_clean)
+        for alias_clean in nombres_asociados:
+            if alias_clean:
+                alias_to_oficial[alias_clean] = nombre_oficial
+                candidatos_tmp.add(alias_clean)
 
-    candidatos_busqueda = list(candidatos_tmp)  
+    candidatos_busqueda = list(candidatos_tmp)
 
-# Inicializar índice al arrancar el servidor
 inicializar_indice_normalizador()
 
-SUFIJOS_MERCADO = ["ALTA", "BAJA", "RL", "MLB", "PARLEY", "DIRECTA", "ML", "PAREJO"]
+SUFIJOS_MERCADO = ["ALTA", "BAJA", "RL", "MLB", "NBA", "PARLEY", "DIRECTA", "ML", "PAREJO"]
 
 def sanitizar_texto_equipo(texto: str) -> str:
     """
@@ -207,9 +257,6 @@ def limpiar_jugadas(texto_crudo, logs_list: list = None):
 
     texto = str(texto_crudo).strip()
 
-
-    
-
     # --- OMITIR SEPARADORES DE DEPORTE/CATEGORÍA ---
     # Limpiamos emojis y caracteres especiales para evaluar solo el texto puro
     texto_solo_letras = re.sub(r'[^A-Za-zÁÉÍÓÚáéíóúÑñ]', '', texto).upper()
@@ -267,6 +314,7 @@ def limpiar_jugadas(texto_crudo, logs_list: list = None):
 
         tiene_mlb = bool(re.search(r'\bMLB\b', jugada, re.IGNORECASE))
         jugada = re.sub(r'\bMLB\b', '', jugada, flags=re.IGNORECASE).strip()
+        jugada = re.sub(r'\b(NBA|BASKET|BASKETBALL)\b', '', jugada, flags=re.IGNORECASE).strip()
 
         # Aplicar reglas del diccionario OCR
         jugada = aplicar_correcciones_diccionario(jugada)
@@ -294,6 +342,30 @@ def limpiar_jugadas(texto_crudo, logs_list: list = None):
 RUTA_REPORTE_JSON = 'ultimo_reporte.json'
 
 RUTA_REPORTE_JSON = 'ultimo_reporte.json'
+
+@app.route('/toggle_deporte_normalizador', methods=['POST'])
+def toggle_deporte_normalizador():
+    try:
+        data = request.json or {}
+        deporte = str(data.get('deporte', '')).strip().lower()
+        activo = bool(data.get('activo', False))
+
+        if deporte not in ("mlb", "nba", "futbol"):
+            return jsonify({"success": False, "mensaje": "Deporte no válido."}), 400
+
+        estado = cargar_estado_deportes()
+        estado[deporte] = activo
+        guardar_estado_deportes(estado)
+        inicializar_indice_normalizador()
+
+        return jsonify({
+            "success": True,
+            "estado": estado,
+            "total_candidatos": len(candidatos_busqueda),
+            "mensaje": f"{deporte.upper()} {'ACTIVADO' if activo else 'DESACTIVADO'} en el limpiador."
+        })
+    except Exception as e:
+        return jsonify({"success": False, "mensaje": str(e)}), 500
 
 @app.route('/', methods=['GET', 'POST'])
 def index():
@@ -388,12 +460,17 @@ def index():
     equipos_futbol = cargar_equipos_futbol()
     nombres_futbol = [eq.get('nombre_oficial') for eq in equipos_futbol if 'nombre_oficial' in eq]
 
+    equipos_nba = cargar_equipos_nba()
+    nombres_nba = [eq.get('nombre_oficial') for eq in equipos_nba if 'nombre_oficial' in eq]
+
     return render_template(
-        'index.html', 
-        filas=jugadas, 
-        jugadas=jugadas, 
+        'index.html',
+        filas=jugadas,
+        jugadas=jugadas,
         nombres_oficiales=nombres_oficiales,
-        nombres_futbol=nombres_futbol
+        nombres_futbol=nombres_futbol,
+        nombres_nba=nombres_nba,
+        estado_deportes=cargar_estado_deportes()
     )
 
 
@@ -442,16 +519,20 @@ def listas_guardadas():
     
     mlb_list = cargar_equipos_mlb()
     futbol_list = cargar_equipos_futbol()
+    nba_list = cargar_equipos_nba()
     ufc_list = cargar_peleadores_ufc()
     
     conteos = {
         'mlb': len(mlb_list),
         'futbol': len(futbol_list),
+        'nba': len(nba_list),
         'ufc': len(ufc_list)
     }
     
     if deporte_activo == 'futbol':
         lista_mostrar = futbol_list
+    elif deporte_activo == 'nba':
+        lista_mostrar = nba_list
     elif deporte_activo == 'ufc':
         lista_mostrar = ufc_list
     else:
@@ -542,6 +623,43 @@ def agregar_equivalencia_futbol():
 
     except Exception as e:
         print(f"❌ Error en /agregar_equivalencia_futbol: {e}")
+        return jsonify({"success": False, "mensaje": str(e)}), 500
+
+@app.route('/agregar_equivalencia_nba', methods=['POST'])
+def agregar_equivalencia_nba():
+    try:
+        data = request.json or {}
+        oficial = data.get('oficial', '').strip().upper()
+        alias = data.get('alias', '').strip().upper()
+
+        if not oficial or not alias:
+            return jsonify({"success": False, "mensaje": "Faltan datos (equipo oficial o alias)."}), 400
+
+        equipos = cargar_equipos_nba()
+        encontrado = False
+
+        for equipo in equipos:
+            if equipo.get('nombre_oficial', '').upper() == oficial:
+                aliases = equipo.get('aliases', [])
+                if alias not in [a.upper() for a in aliases]:
+                    aliases.append(alias)
+                    equipo['aliases'] = aliases
+                    encontrado = True
+                else:
+                    return jsonify({"success": True, "mensaje": f"El alias '{alias}' ya existía para {oficial}."})
+                break
+
+        if encontrado:
+            with open(JSON_NBA_PATH, 'w', encoding='utf-8') as f:
+                json.dump(equipos, f, ensure_ascii=False, indent=4)
+            
+            inicializar_indice_normalizador()
+            return jsonify({"success": True, "mensaje": f"Alias '{alias}' guardado exitosamente para {oficial}."})
+        else:
+            return jsonify({"success": False, "mensaje": f"No se encontró el equipo oficial '{oficial}'."}), 404
+
+    except Exception as e:
+        print(f"❌ Error en /agregar_equivalencia_nba: {e}")
         return jsonify({"success": False, "mensaje": str(e)}), 500
 
 @app.route('/importar_raw_futbol', methods=['POST'])
@@ -683,6 +801,92 @@ def obtener_resultados_mlb(fecha_str, logs_audit=None):
 
     return marcadores
 
+import os
+import json
+import requests
+
+BALLDONTLIE_API_KEY = os.environ.get("BALLDONTLIE_API_KEY", "ba916b68-7350-4df9-a6b6-08a0a35bfefc")
+BALLDONTLIE_GAMES_URL = "https://api.balldontlie.io/v1/games"
+
+
+def obtener_resultados_nba(fecha_str, logs_audit=None, usar_cache_si_existe=False):
+    if logs_audit is None:
+        logs_audit = []
+
+    marcadores = {}
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    ruta_cache = os.path.join(base_dir, "cache_balldontlie_nba.json")
+
+    try:
+        if usar_cache_si_existe and os.path.exists(ruta_cache):
+            logs_audit.append(f"🏀 Leyendo marcadores NBA desde caché: {os.path.basename(ruta_cache)}")
+            with open(ruta_cache, "r", encoding="utf-8") as f:
+                data = json.load(f)
+        else:
+            headers = {
+                "Authorization": BALLDONTLIE_API_KEY,
+                "Accept": "application/json",
+            }
+            params = {
+                "dates[]": fecha_str,
+                "per_page": 100,
+            }
+            response = requests.get(BALLDONTLIE_GAMES_URL, headers=headers, params=params, timeout=15)
+            logs_audit.append(f"🏀 API BallDontLie Status Code: {response.status_code}")
+
+            if response.status_code != 200:
+                logs_audit.append(f"❌ Error API BallDontLie: Status {response.status_code} - {response.text[:200]}")
+                return marcadores
+
+            data = response.json()
+
+        games = data.get("data", [])
+        if not games:
+            logs_audit.append(f"⚠️ BallDontLie respondió OK pero no hay juegos NBA en la fecha {fecha_str}.")
+            return marcadores
+
+        logs_audit.append(f"🏀 Juegos NBA encontrados: {len(games)}")
+
+        for g in games:
+            status = str(g.get("status") or "Final").strip()
+            visitor = g.get("visitor_team") or {}
+            home = g.get("home_team") or {}
+
+            raw_away = str(visitor.get("full_name") or visitor.get("name") or "").strip()
+            raw_home = str(home.get("full_name") or home.get("name") or "").strip()
+
+            if not raw_away or not raw_home:
+                continue
+
+            try:
+                away_team = normalizar_linea_apuesta(raw_away) if "normalizar_linea_apuesta" in globals() else raw_away.upper()
+                home_team = normalizar_linea_apuesta(raw_home) if "normalizar_linea_apuesta" in globals() else raw_home.upper()
+            except Exception:
+                away_team = raw_away.upper()
+                home_team = raw_home.upper()
+
+            away_score = str(0 if g.get("visitor_team_score") is None else g.get("visitor_team_score"))
+            home_score = str(0 if g.get("home_team_score") is None else g.get("home_team_score"))
+
+            texto_juego = f"{away_team} {away_score} - {home_score} {home_team} ({status})"
+
+            objeto_resultado = {
+                "juego": texto_juego,
+                "estado": status,
+                "equipo1": away_team,
+                "marcador_equipo1": away_score,
+                "equipo2": home_team,
+                "marcador_equipo2": home_score,
+            }
+
+            marcadores[away_team] = {"jugada": away_team, **objeto_resultado}
+            marcadores[home_team] = {"jugada": home_team, **objeto_resultado}
+
+    except Exception as e:
+        logs_audit.append(f"💥 Excepción al consultar BallDontLie NBA: {str(e)}")
+
+    return marcadores
+
 import requests
 import json
 import os
@@ -710,45 +914,52 @@ def guardar_marcadores_api():
         data = request.json or {}
         opcion_fecha = str(data.get('fecha_consulta', 'ayer')).strip().lower()
 
-        # Manejo correcto de las opciones de fecha: hoy, ayer o antier
         if opcion_fecha == 'hoy':
             fecha_obj = datetime.datetime.now()
         elif opcion_fecha == 'antier':
             fecha_obj = datetime.datetime.now() - timedelta(days=2)
         else:
-            fecha_obj = datetime.datetime.now() - timedelta(days=1)  # Por defecto 'ayer'
+            fecha_obj = datetime.datetime.now() - timedelta(days=1)
 
         fecha_str = fecha_obj.strftime('%Y-%m-%d')
         logs_audit.append(f"📅 Consultando marcadores para la fecha: {fecha_str}")
 
-        # 1. Cargar MLB de forma independiente
+        # 1. Cargar MLB
         marcadores_mlb = obtener_resultados_mlb(fecha_str, logs_audit)
         cant_mlb = len(marcadores_mlb)
         logs_audit.append(f"⚾ Equipos MLB cargados exitosamente: {cant_mlb}")
 
-        # 2. Cargar Fútbol con el filtro de ligas y auditoría
+        # 2. Cargar Fútbol
         marcadores_futbol = obtener_resultados_futbol_api(fecha_str, logs_audit, partidos_futbol_audit)
         cant_futbol = len(marcadores_futbol) if isinstance(marcadores_futbol, dict) else 0
         logs_audit.append(f"⚽ Equipos Fútbol cargados exitosamente: {cant_futbol}")
 
-        # 3. Fusionar diccionarios
+        # 3. Cargar NBA
+        marcadores_nba = obtener_resultados_nba(fecha_str, logs_audit)
+        cant_nba = len(marcadores_nba) if isinstance(marcadores_nba, dict) else 0
+        logs_audit.append(f"🏀 Equipos NBA cargados exitosamente: {cant_nba}")
+
+        # 4. Fusionar diccionarios
         marcadores_totales = {}
         if isinstance(marcadores_mlb, dict):
             marcadores_totales.update(marcadores_mlb)
         if isinstance(marcadores_futbol, dict):
             marcadores_totales.update(marcadores_futbol)
+        if isinstance(marcadores_nba, dict):
+            marcadores_totales.update(marcadores_nba)
 
-        # 4. Guardar archivo de marcadores
+        # 5. Guardar archivo de marcadores
         ruta_absoluta = os.path.join(app.root_path, RUTA_JSON_MARCADORES)
         with open(ruta_absoluta, 'w', encoding='utf-8') as f:
             json.dump(marcadores_totales, f, ensure_ascii=False, indent=4)
 
-        # 5. Guardar reporte de auditoría completo con el desglose de partidos
+        # 6. Guardar reporte de auditoría completo
         with open(os.path.join(app.root_path, RUTA_REPORTE_MARCADORES), 'w', encoding='utf-8') as f:
             json.dump({
                 "fecha_consulta": fecha_str,
                 "total_mlb": cant_mlb,
                 "total_futbol": cant_futbol,
+                "total_nba": cant_nba,
                 "total_guardado": len(marcadores_totales),
                 "logs": logs_audit,
                 "partidos_futbol_desglose": partidos_futbol_audit,
@@ -760,7 +971,8 @@ def guardar_marcadores_api():
             "mensaje": f"Marcadores guardados correctamente para el {fecha_str}.",
             "total_equipos": len(marcadores_totales),
             "cant_mlb": cant_mlb,
-            "cant_futbol": cant_futbol
+            "cant_futbol": cant_futbol,
+            "cant_nba": cant_nba
         })
 
     except Exception as e:
@@ -799,6 +1011,22 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
         14,   # Copa Sudamericana
         71,   # Brasileirao (Brasil)
         253,  # MLS (Estados Unidos)
+        94,  # Primera Liga (Portugal)
+        204,  # Ssuper Liga (turkia)
+        119,  # Ssuper Liga (demark)
+        120,  # Primera Liga (Demark)
+        1141,  # Brasileirao serie B (Brasil)
+        46,  # EFL Trophy (ENGLAND)
+        40,  # Championship (ENGLAND)
+        45,  #FA Cup(ENGLAND)
+        143,  #COPA DEL REY (ESPÑA)
+        81,  #supercopa de alemania (germany)
+        529,  #COPA  (germany)
+        90,  #KNVB Beker  (netherland)
+        203,  #super liga  (turkia)
+        252,  #Division Profesional - Clausura  (paraguay)
+        5,  # UEFA NATIONAL LEAGUE
+        10,  # AMISTOSOS INTERNACIONALES
     }
 
     try:
@@ -886,9 +1114,25 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
 
     return marcadores
 
+import os
+import re
+import json
+from flask import request, jsonify
+
+# Ajusta estos nombres de archivo según como guardes los JSON de cada deporte en app.root_path
+RUTAS_JSON_DEPORTE = {
+    "MLB": os.environ.get("RUTA_JSON_MLB", "resultados_mlb.json"),
+    "NBA": os.environ.get("RUTA_JSON_NBA", "resultados_nba.json"),
+    "FUTBOL": os.environ.get("RUTA_JSON_FUTBOL", "resultados_futbol.json"),
+}
+
+
 def evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido):
-    # Modificado para aceptar 'Final', 'Completed' y 'Match Finished'
-    if not datos_partido or datos_partido.get("estado") not in ["Final", "Completed", "Match Finished"]:
+    # Acepta partidos finalizados de APIs/fuentes (MLB, Fútbol, NBA / BallDontLie)
+    estados_finalizados = {"Final", "Completed", "Match Finished", "FT", "AOT"}
+    estado_actual = str((datos_partido or {}).get("estado", "")).strip()
+
+    if not datos_partido or estado_actual not in estados_finalizados:
         return "Pendiente"
 
     jugada_upper = str(jugada_raw).upper().strip()
@@ -900,36 +1144,89 @@ def evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido):
         val_linea = 0.0
 
     try:
-        eq1 = datos_partido.get("equipo1", "").strip().upper()
+        eq1 = str(datos_partido.get("equipo1", "")).strip().upper()
         sc1 = float(datos_partido.get("marcador_equipo1", 0))
 
-        eq2 = datos_partido.get("equipo2", "").strip().upper()
+        eq2 = str(datos_partido.get("equipo2", "")).strip().upper()
         sc2 = float(datos_partido.get("marcador_equipo2", 0))
     except (ValueError, TypeError):
         return "-"
 
-    total_goles = sc1 + sc2
+    total_puntos = sc1 + sc2
 
-    if any(kw in jugada_upper for kw in ["ALTA", "OVER", "_A"]):
-        if total_goles > val_linea: return "G"
-        elif total_goles < val_linea: return "P"
-        else: return "T"
+    # Altas / Over
+    if re.search(r'(^|[\s_])(ALTA|OVER|A)([\s_]|$)', jugada_upper) or any(
+        kw in jugada_upper for kw in ["ALTA", "OVER", "_A"]
+    ):
+        if total_puntos > val_linea:
+            return "G"
+        elif total_puntos < val_linea:
+            return "P"
+        else:
+            return "T"
 
-    if any(kw in jugada_upper for kw in ["BAJA", "UNDER", "_B"]):
-        if total_goles < val_linea: return "G"
-        elif total_goles > val_linea: return "P"
-        else: return "T"
+    # Bajas / Under
+    if re.search(r'(^|[\s_])(BAJA|UNDER|B)([\s_]|$)', jugada_upper) or any(
+        kw in jugada_upper for kw in ["BAJA", "UNDER", "_B"]
+    ):
+        if total_puntos < val_linea:
+            return "G"
+        elif total_puntos > val_linea:
+            return "P"
+        else:
+            return "T"
 
-    carreras_mi_equipo, carreras_rival = sc2, sc1
-    palabras_jugada = [p for p in jugada_upper.replace('_', ' ').split() if len(p) > 2]
-    if any(p in eq1 for p in palabras_jugada):
-        carreras_mi_equipo, carreras_rival = sc1, sc2
+    # ML o Spread: por defecto asume equipo2 (home) salvo que coincida equipo1 (away)
+    puntos_mi_equipo, puntos_rival = sc2, sc1
+    palabras_jugada = [p for p in re.split(r'[\s_]+', jugada_upper) if len(p) > 2]
 
-    marcador_ajustado = carreras_mi_equipo + val_linea
+    if eq1 and any(p in eq1 for p in palabras_jugada):
+        puntos_mi_equipo, puntos_rival = sc1, sc2
+    elif eq2 and any(p in eq2 for p in palabras_jugada):
+        puntos_mi_equipo, puntos_rival = sc2, sc1
 
-    if marcador_ajustado > carreras_rival: return "G"
-    elif marcador_ajustado < carreras_rival: return "P"
-    else: return "T"
+    marcador_ajustado = puntos_mi_equipo + val_linea
+
+    if marcador_ajustado > puntos_rival:
+        return "G"
+    elif marcador_ajustado < puntos_rival:
+        return "P"
+    else:
+        return "T"
+
+
+def _buscar_datos_partido(equipo_limpio, mapa_resultados):
+    if not equipo_limpio or not mapa_resultados:
+        return None
+
+    if equipo_limpio in mapa_resultados:
+        return mapa_resultados[equipo_limpio]
+
+    # Coincidencia exacta por subcadena ignorando espacios dobles
+    eq_norm = re.sub(r'\s+', ' ', equipo_limpio).strip()
+    for eq_key, datos in mapa_resultados.items():
+        key_norm = re.sub(r'\s+', ' ', str(eq_key)).strip().upper()
+        if key_norm and (key_norm == eq_norm or (len(key_norm) >= 4 and key_norm in eq_norm) or (len(eq_norm) >= 4 and eq_norm in key_norm)):
+            return datos
+
+    # Respaldo opcional con thefuzz si está disponible en el proyecto
+    try:
+        from thefuzz import fuzz
+        mejor_score = 0
+        mejor_datos = None
+        for eq_key, datos in mapa_resultados.items():
+            key_norm = re.sub(r'\s+', ' ', str(eq_key)).strip().upper()
+            score = fuzz.token_set_ratio(eq_norm, key_norm)
+            if score > mejor_score:
+                mejor_score = score
+                mejor_datos = datos
+        if mejor_score >= 85:
+            return mejor_datos
+    except Exception:
+        pass
+
+    return None
+
 
 @app.route('/pintar_resultados_tabla', methods=['POST'])
 def pintar_resultados_tabla():
@@ -937,16 +1234,78 @@ def pintar_resultados_tabla():
         data = request.json or {}
         filas = data.get('filas', [])
 
-        ruta_json = os.path.join(app.root_path, RUTA_JSON_MARCADORES)
+        candidatos = [
+            "marcadores_guardados.json",
+            "resultados_nba.json",
+            "cache_balldontlie_nba.json",
+        ]
 
-        if not os.path.exists(ruta_json):
+        mapa_combinado = {}
+        archivos_cargados = 0
+
+        for nombre_archivo in candidatos:
+            ruta_json = (
+                nombre_archivo
+                if os.path.isabs(nombre_archivo)
+                else os.path.join(app.root_path, nombre_archivo)
+            )
+            if not os.path.exists(ruta_json):
+                continue
+
+            with open(ruta_json, 'r', encoding='utf-8') as f:
+                contenido = json.load(f)
+
+            if not isinstance(contenido, dict):
+                continue
+
+            # Soporte para estructura cruda de BallDontLie {"data": [...]} si se lee su caché
+            if "data" in contenido and isinstance(contenido["data"], list) and not any(
+                isinstance(v, dict) and ("marcador_equipo1" in v or "estado" in v)
+                for v in contenido.values()
+            ):
+                for g in contenido["data"]:
+                    status = str(g.get("status") or "Final").strip()
+                    visitor = (g.get("visitor_team") or {}).get("full_name") or (g.get("visitor_team") or {}).get("name") or ""
+                    home = (g.get("home_team") or {}).get("full_name") or (g.get("home_team") or {}).get("name") or ""
+                    if not visitor or not home:
+                        continue
+
+                    try:
+                        eq1 = normalizar_linea_apuesta(visitor) if "normalizar_linea_apuesta" in globals() else visitor.strip().upper()
+                        eq2 = normalizar_linea_apuesta(home) if "normalizar_linea_apuesta" in globals() else home.strip().upper()
+                    except Exception:
+                        eq1 = visitor.strip().upper()
+                        eq2 = home.strip().upper()
+
+                    sc1 = str(0 if g.get("visitor_team_score") is None else g.get("visitor_team_score"))
+                    sc2 = str(0 if g.get("home_team_score") is None else g.get("home_team_score"))
+                    obj = {
+                        "juego": f"{eq1} {sc1} - {sc2} {eq2} ({status})",
+                        "estado": status,
+                        "equipo1": eq1,
+                        "marcador_equipo1": sc1,
+                        "equipo2": eq2,
+                        "marcador_equipo2": sc2,
+                    }
+                    mapa_combinado.setdefault(eq1, {"jugada": eq1, **obj})
+                    mapa_combinado.setdefault(eq2, {"jugada": eq2, **obj})
+                archivos_cargados += 1
+            else:
+                # marcadores_guardados.json: si se lee primero, tiene prioridad sobre respaldos
+                for k, v in contenido.items():
+                    if isinstance(v, dict):
+                        clave = str(k).strip().upper()
+                        if clave not in mapa_combinado:
+                            mapa_combinado[clave] = v
+                archivos_cargados += 1
+
+        if archivos_cargados == 0 or not mapa_combinado:
             return jsonify({
-                "success": False, 
-                "mensaje": "No se encontró el archivo JSON con los marcadores."
+                "success": False,
+                "mensaje": "No se encontró 'marcadores_guardados.json'. Primero presiona 'Consultar API'."
             }), 400
 
-        with open(ruta_json, 'r', encoding='utf-8') as f:
-            resultados_mlb = json.load(f)
+        etiquetas_ignorar = {"", "PARLEY", "MLB", "NBA", "FUTBOL", "FÚTBOL", "BÉISBOL", "BEISBOL"}
 
         for fila in filas:
             if not isinstance(fila, dict) or fila.get('es_encabezado'):
@@ -955,23 +1314,18 @@ def pintar_resultados_tabla():
             jugada_raw = str(fila.get('jugada', '')).strip().upper()
             linea_raw = str(fila.get('linea', '0.0')).strip()
 
-            if not jugada_raw or jugada_raw in ["PARLEY", "MLB"]:
+            if jugada_raw in etiquetas_ignorar:
                 fila['resultado'] = "-"
                 continue
 
             equipo_limpio = re.sub(
-                r'(_|\s+)(MLB|FUTBOL|BÉISBOL|ALTA|BAJA|OVER|UNDER|ML|RL|A|B)$', 
-                '', jugada_raw, flags=re.IGNORECASE
+                r'(_|\s+)(MLB|NBA|FUTBOL|FÚTBOL|BÉISBOL|ALTA|BAJA|OVER|UNDER|ML|RL|SPREAD|A|B)$',
+                '',
+                jugada_raw,
+                flags=re.IGNORECASE
             ).strip()
 
-            datos_partido = None
-            if equipo_limpio in resultados_mlb:
-                datos_partido = resultados_mlb[equipo_limpio]
-            else:
-                for eq_key, datos in resultados_mlb.items():
-                    if eq_key and (eq_key in equipo_limpio or equipo_limpio in eq_key):
-                        datos_partido = datos
-                        break
+            datos_partido = _buscar_datos_partido(equipo_limpio, mapa_combinado)
 
             if datos_partido:
                 fila['resultado'] = evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido)

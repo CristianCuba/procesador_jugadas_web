@@ -2605,7 +2605,8 @@
         "nombre_oficial": "FLUMINENSE PI",
         "apodo": "FLUMINENSE PI",
         "aliases": [
-            "FLUMINENSE PI"
+            "FLUMINENSE PI",
+            "FLUMINENSE"
         ]
     },
     {
@@ -3631,14 +3632,6 @@
         ]
     },
     {
-        "id": "2453",
-        "nombre_oficial": "NEW YORK CITY FC",
-        "apodo": "NEW YORK CITY FC",
-        "aliases": [
-            "NEW YORK CITY FC"
-        ]
-    },
-    {
         "id": "2454",
         "nombre_oficial": "CIENCIANO1",
         "apodo": "CIENCIANO1",
@@ -3652,14 +3645,6 @@
         "apodo": "CHICAGO FIRE",
         "aliases": [
             "CHICAGO FIRE"
-        ]
-    },
-    {
-        "id": "2456",
-        "nombre_oficial": "PORTLAND TIMBERS",
-        "apodo": "PORTLAND TIMBERS",
-        "aliases": [
-            "PORTLAND TIMBERS"
         ]
     },
     {
@@ -4621,30 +4606,6 @@
         ]
     },
     {
-        "id": "2575",
-        "nombre_oficial": "TORONTO FC",
-        "apodo": "TORONTO FC",
-        "aliases": [
-            "TORONTO FC"
-        ]
-    },
-    {
-        "id": "2576",
-        "nombre_oficial": "NEW YORK",
-        "apodo": "NEW YORK",
-        "aliases": [
-            "NEW YORK"
-        ]
-    },
-    {
-        "id": "2577",
-        "nombre_oficial": "ATLANTA UNITED",
-        "apodo": "ATLANTA UNITED",
-        "aliases": [
-            "ATLANTA UNITED"
-        ]
-    },
-    {
         "id": "2578",
         "nombre_oficial": "COLUMBUS",
         "apodo": "COLUMBUS",
@@ -4653,27 +4614,11 @@
         ]
     },
     {
-        "id": "2579",
-        "nombre_oficial": "CHARLOTTE FC",
-        "apodo": "CHARLOTTE FC",
-        "aliases": [
-            "CHARLOTTE FC"
-        ]
-    },
-    {
         "id": "2580",
         "nombre_oficial": "FC CINCINNATI",
         "apodo": "FC CINCINNATI",
         "aliases": [
             "FC CINCINNATI"
-        ]
-    },
-    {
-        "id": "2581",
-        "nombre_oficial": "ORLANDO CITY SC",
-        "apodo": "ORLANDO CITY SC",
-        "aliases": [
-            "ORLANDO CITY SC"
         ]
     },
     {
@@ -5495,14 +5440,6 @@
         ]
     },
     {
-        "id": "2684",
-        "nombre_oficial": "PORTLAND",
-        "apodo": "PORTLAND",
-        "aliases": [
-            "PORTLAND"
-        ]
-    },
-    {
         "id": "2685",
         "nombre_oficial": "RIONEGRO AGUILAS",
         "apodo": "RIONEGRO AGUILAS",
@@ -6052,7 +5989,8 @@
         "aliases": [
             "NEWCASTLE UNITED",
             "NEWCASTLE",
-            "NEWCASEL"
+            "NEWCASEL",
+            "NEW CASTLE"
         ]
     },
     {
@@ -7088,14 +7026,6 @@
         "apodo": "EL PASO LOCOMOTIVE FC",
         "aliases": [
             "EL PASO LOCOMOTIVE FC"
-        ]
-    },
-    {
-        "id": "2880",
-        "nombre_oficial": "SAN ANTONIO FC",
-        "apodo": "SAN ANTONIO FC",
-        "aliases": [
-            "SAN ANTONIO FC"
         ]
     },
     {
@@ -9286,7 +9216,8 @@
         "nombre_oficial": "NETHERLANDS",
         "apodo": "NETHERLANDS",
         "aliases": [
-            "NETHERLANDS"
+            "NETHERLANDS",
+            "HOLANDA"
         ]
     },
     {
@@ -10123,6 +10054,78 @@
         "apodo": "TWENTE",
         "aliases": [
             "TWENTE"
+        ]
+    },
+    {
+        "id": "3255",
+        "nombre_oficial": "SOUTH AFRICA",
+        "apodo": "SOUTH AFRICA",
+        "aliases": [
+            "SOUTH AFRICA"
+        ]
+    },
+    {
+        "id": "3256",
+        "nombre_oficial": "TUNISIA",
+        "apodo": "TUNISIA",
+        "aliases": [
+            "TUNISIA"
+        ]
+    },
+    {
+        "id": "3257",
+        "nombre_oficial": "LESOTHO",
+        "apodo": "LESOTHO",
+        "aliases": [
+            "LESOTHO"
+        ]
+    },
+    {
+        "id": "3258",
+        "nombre_oficial": "TANZANIA",
+        "apodo": "TANZANIA",
+        "aliases": [
+            "TANZANIA"
+        ]
+    },
+    {
+        "id": "3259",
+        "nombre_oficial": "LIMAVADY",
+        "apodo": "LIMAVADY",
+        "aliases": [
+            "LIMAVADY"
+        ]
+    },
+    {
+        "id": "3260",
+        "nombre_oficial": "SOUTH KOREA",
+        "apodo": "SOUTH KOREA",
+        "aliases": [
+            "SOUTH KOREA"
+        ]
+    },
+    {
+        "id": "3261",
+        "nombre_oficial": "SAUDI ARABIA",
+        "apodo": "SAUDI ARABIA",
+        "aliases": [
+            "SAUDI ARABIA"
+        ]
+    },
+    {
+        "id": "3262",
+        "nombre_oficial": "URUGUAY",
+        "apodo": "URUGUAY",
+        "aliases": [
+            "URUGUAY"
+        ]
+    },
+    {
+        "id": "3263",
+        "nombre_oficial": "ECUADOR",
+        "apodo": "ECUADOR",
+        "aliases": [
+            "ECUADOR"
         ]
     }
 ]

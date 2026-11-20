@@ -1,0 +1,110 @@
+{
+    "fecha_actualizacion": "2026-11-20 17:51:26",
+    "total_partidos": 4,
+    "partidos": [
+        {
+            "total": "224.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "338",
+                "nombre": "GOLDEN STATE",
+                "nombre_ocr": "Golden State",
+                "rol": "hembra",
+                "ml": "+174",
+                "rl_linea": "+5.5",
+                "rl_cuota": "-110",
+                "total": "224.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "331",
+                "nombre": "MEMPHIS",
+                "nombre_ocr": "Memphis",
+                "rol": "favorito",
+                "ml": "-200",
+                "rl_linea": "-5.5",
+                "rl_cuota": "-110",
+                "total": "224.5",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "216",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "313",
+                "nombre": "NEW YORK",
+                "nombre_ocr": "New York",
+                "rol": "favorito",
+                "ml": "-115",
+                "rl_linea": "-1",
+                "rl_cuota": "-110",
+                "total": "216",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "328",
+                "nombre": "MINNESOTA",
+                "nombre_ocr": "Minnesota",
+                "rol": "hembra",
+                "ml": "-105",
+                "rl_linea": "+1",
+                "rl_cuota": "-110",
+                "total": "216",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "224",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "339",
+                "nombre": "LA CLIPPERS",
+                "nombre_ocr": "LA Clippers",
+                "rol": "hembra",
+                "ml": "",
+                "rl_linea": "+15.5",
+                "rl_cuota": "-110",
+                "total": "224",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "329",
+                "nombre": "SAN ANTONIO",
+                "nombre_ocr": "San Antonio",
+                "rol": "favorito",
+                "ml": "",
+                "rl_linea": "-15.5",
+                "rl_cuota": "-110",
+                "total": "224",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "123.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "333",
+                "nombre": "PORTLAND",
+                "nombre_ocr": "Portland",
+                "rol": "favorito",
+                "ml": "",
+                "rl_linea": "-11",
+                "rl_cuota": "-110",
+                "total": "123.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "320",
+                "nombre": "MILWAUKEE",
+                "nombre_ocr": "Milwaukee",
+                "rol": "hembra",
+                "ml": "",
+                "rl_linea": "+11",
+                "rl_cuota": "-110",
+                "total": "123.5",
+                "total_cuota": "-110"
+            }
+        }
+    ]
+}

@@ -629,9 +629,14 @@ def procesar_pikes_ou_futbol():
 # ==========================================
 # 5. ENDPOINT PARA REINICIAR DÍA
 # ==========================================
-# Asegúrate de definir las dos carpetas de destino al inicio de tu archivo pikes_processor.py
 CARPETA_PIKES_MLB = os.path.join(BASE_DIR, 'pikes_guardados')
 CARPETA_PIKES_FUTBOL = os.path.join(BASE_DIR, 'pikes_futbol')
+CARPETA_PIKES_NBA = os.path.join(BASE_DIR, 'pikes_nba')
+
+os.makedirs(CARPETA_PIKES_MLB, exist_ok=True)
+os.makedirs(CARPETA_PIKES_FUTBOL, exist_ok=True)
+os.makedirs(CARPETA_PIKES_NBA, exist_ok=True)
+
 
 @pikes_bp.route('/reiniciar_dia', methods=['POST'])
 def reiniciar_dia():
@@ -639,10 +644,12 @@ def reiniciar_dia():
         data = request.get_json(silent=True) or {}
         deporte = str(data.get('deporte', 'mlb')).lower()
 
-        # Determinar qué carpeta limpiar
         if deporte == 'futbol':
             carpeta_destino = CARPETA_PIKES_FUTBOL
             nombre_deporte = "Fútbol"
+        elif deporte == 'nba':
+            carpeta_destino = CARPETA_PIKES_NBA
+            nombre_deporte = "Baloncesto (NBA)"
         else:
             carpeta_destino = CARPETA_PIKES_MLB
             nombre_deporte = "Béisbol (MLB)"
@@ -661,3 +668,186 @@ def reiniciar_dia():
         })
     except Exception as e:
         return jsonify({"success": False, "mensaje": f"Error al reiniciar el día: {str(e)}"}), 500
+
+
+# ==========================================
+# 6. CARGA Y PROCESAMIENTO DE PIKES NBA
+# ==========================================
+def cargar_pikes_nba():
+    mapa_id = {}
+    mapa_nombre = {}
+
+    if not os.path.exists(CARPETA_PIKES_NBA):
+        return mapa_id, mapa_nombre
+
+    for archivo in sorted(os.listdir(CARPETA_PIKES_NBA)):
+        if not archivo.endswith('.json'):
+            continue
+        ruta_completa = os.path.join(CARPETA_PIKES_NBA, archivo)
+        try:
+            with open(ruta_completa, 'r', encoding='utf-8') as f:
+                datos = json.load(f)
+
+            for partido in datos.get("partidos", []):
+                for clave_eq in ("equipo1", "equipo2"):
+                    eq = partido.get(clave_eq)
+                    if not isinstance(eq, dict):
+                        continue
+
+                    id_p = str(eq.get("id", "")).strip()
+                    nombre_of = str(eq.get("nombre", "")).upper().strip()
+                    nombre_ocr = str(eq.get("nombre_ocr", "")).upper().strip()
+
+                    info = {
+                        "ml": str(eq.get("ml", "")).strip(),
+                        "rl_linea": str(eq.get("rl_linea", "")).strip(),
+                        "rl_cuota": str(eq.get("rl_cuota", "-110")).strip(),
+                        "total": str(eq.get("total", "")).strip(),
+                        "total_cuota": str(eq.get("total_cuota", "-110")).strip()
+                    }
+
+                    if id_p:
+                        mapa_id[id_p] = info
+                    if nombre_of:
+                        mapa_nombre[nombre_of] = info
+                    if nombre_ocr:
+                        mapa_nombre[nombre_ocr] = info
+        except Exception as e:
+            print(f"⚠️ Error leyendo {archivo} en pikes_nba: {e}")
+
+    return mapa_id, mapa_nombre
+
+
+def _limpiar_nombre_nba(texto):
+    if not texto:
+        return ""
+    texto = str(texto).upper().strip().replace("_", " ")
+    basura = ["NBA", "BASKET", "BASKETBALL", "ALTA", "BAJA", "OVER", "UNDER", "SPREAD", "HANDICAP", "ML", "RL"]
+    palabras = [p for p in texto.split() if p not in basura]
+    return " ".join(palabras).strip()
+
+
+def _buscar_datos_nba(id_eq, nombre_eq, mapa_id, mapa_nombre):
+    if id_eq and id_eq in mapa_id:
+        return mapa_id[id_eq]
+
+    nombre_limpio = _limpiar_nombre_nba(nombre_eq)
+    if not nombre_limpio:
+        return None
+
+    if nombre_limpio in mapa_nombre:
+        return mapa_nombre[nombre_limpio]
+
+    for nombre_k, info in mapa_nombre.items():
+        k_limpio = _limpiar_nombre_nba(nombre_k)
+        if k_limpio and (k_limpio == nombre_limpio or k_limpio in nombre_limpio or nombre_limpio in k_limpio):
+            return info
+
+    return None
+
+
+@pikes_bp.route('/procesar_pikes_ml_nba', methods=['POST'])
+def procesar_pikes_ml_nba():
+    try:
+        data = request.json or {}
+        filas = data.get('filas', [])
+        if not filas:
+            return jsonify({"success": False, "mensaje": "No se recibieron filas."}), 400
+
+        mapa_id, mapa_nombre = cargar_pikes_nba()
+        coincidencias = 0
+
+        for fila in filas:
+            if not isinstance(fila, dict):
+                continue
+            jugada_raw = str(fila.get("jugada", "")).strip()
+            id_equipo = str(fila.get("id", "")).strip()
+            datos_eq = _buscar_datos_nba(id_equipo, jugada_raw, mapa_id, mapa_nombre)
+
+            if datos_eq and datos_eq.get("ml"):
+                fila["pike1"] = datos_eq["ml"]
+                coincidencias += 1
+
+        return jsonify({
+            "success": True,
+            "mensaje": f"Se asignaron {coincidencias} pikes ML de NBA.",
+            "filas": filas
+        })
+    except Exception as e:
+        return jsonify({"success": False, "mensaje": f"Error interno NBA ML: {str(e)}"}), 500
+
+
+@pikes_bp.route('/procesar_pikes_spread_nba', methods=['POST'])
+def procesar_pikes_spread_nba():
+    try:
+        data = request.json or {}
+        filas = data.get('filas', [])
+        if not filas:
+            return jsonify({"success": False, "mensaje": "No se recibieron filas."}), 400
+
+        mapa_id, mapa_nombre = cargar_pikes_nba()
+        coincidencias = 0
+
+        for fila in filas:
+            if not isinstance(fila, dict):
+                continue
+
+            jugada_raw = str(fila.get("jugada", "")).upper().strip()
+            if any(k in jugada_raw for k in ["ALTA", "BAJA", "OVER", "UNDER"]):
+                continue
+
+            linea_actual = str(fila.get("linea_actual", "")).upper().strip()
+            if "ML" in linea_actual:
+                continue
+
+            id_equipo = str(fila.get("id", "")).strip()
+            datos_eq = _buscar_datos_nba(id_equipo, jugada_raw, mapa_id, mapa_nombre)
+
+            if datos_eq and datos_eq.get("rl_linea"):
+                fila["linea_rl"] = datos_eq["rl_linea"]
+                fila["cuota_rl"] = datos_eq.get("rl_cuota", "-110")
+                coincidencias += 1
+
+        return jsonify({
+            "success": True,
+            "mensaje": f"Se asignaron {coincidencias} pikes de Spread NBA.",
+            "filas": filas
+        })
+    except Exception as e:
+        return jsonify({"success": False, "mensaje": f"Error interno NBA Spread: {str(e)}"}), 500
+
+
+@pikes_bp.route('/procesar_pikes_altas_bajas_nba', methods=['POST'])
+def procesar_pikes_altas_bajas_nba():
+    try:
+        data = request.json or {}
+        filas = data.get('filas', [])
+        if not filas:
+            return jsonify({"success": False, "mensaje": "No se recibieron filas."}), 400
+
+        mapa_id, mapa_nombre = cargar_pikes_nba()
+        coincidencias = 0
+
+        for fila in filas:
+            if not isinstance(fila, dict):
+                continue
+
+            jugada_raw = str(fila.get("jugada", "")).upper().strip()
+            if not any(k in jugada_raw for k in ["ALTA", "BAJA", "OVER", "UNDER"]):
+                continue
+
+            id_equipo = str(fila.get("id", "")).strip()
+            datos_eq = _buscar_datos_nba(id_equipo, jugada_raw, mapa_id, mapa_nombre)
+
+            if datos_eq and datos_eq.get("total"):
+                fila["linea_ab"] = datos_eq["total"]
+                fila["cuota_ab"] = datos_eq.get("total_cuota", "-110")
+                coincidencias += 1
+
+        return jsonify({
+            "success": True,
+            "mensaje": f"Se asignaron {coincidencias} pikes de Altas/Bajas NBA.",
+            "filas": filas
+        })
+    except Exception as e:
+        return jsonify({"success": False, "mensaje": f"Error interno NBA O/U: {str(e)}"}), 500

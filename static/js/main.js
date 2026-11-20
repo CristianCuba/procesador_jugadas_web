@@ -1151,3 +1151,177 @@ function calcularParleysEnTabla() {
         calcularBalanceTabla();
     }
 }
+// ==========================================
+// PIKES NBA (ML, SPREAD / RL Y ALTAS / BAJAS)
+// ==========================================
+async function cargarPikesMLNBA() {
+    const filasHTML = document.querySelectorAll('#tabla-datos tbody tr, table tbody tr');
+    let filasData = [];
+
+    filasHTML.forEach((tr, index) => {
+        if (tr.classList.contains('fila-jugador-celda')) return;
+
+        const celdaJugada = tr.querySelector('.celda-jugada') || tr.cells[1];
+        const equipo = celdaJugada ? celdaJugada.innerText.trim() : "";
+        const linea = tr.cells[3]?.innerText.trim().toUpperCase() || "";
+
+        if (linea === "ML" && equipo !== "") {
+            filasData.push({
+                index: index,
+                jugada: equipo,
+                linea_actual: linea
+            });
+        }
+    });
+
+    if (filasData.length === 0) {
+        alert("⚠️ No se encontraron filas que tengan 'ML' en la columna Línea.");
+        return;
+    }
+
+    try {
+        const response = await fetch('/procesar_pikes_ml_nba', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ filas: filasData })
+        });
+
+        const res = await response.json();
+        if (res.success) {
+            let actualizados = 0;
+            res.filas.forEach((fila) => {
+                if (fila.pike1 && filasHTML[fila.index]) {
+                    const celdaLogro = filasHTML[fila.index].cells[4];
+                    if (celdaLogro) {
+                        celdaLogro.innerText = fila.pike1;
+                        celdaLogro.style.backgroundColor = "rgba(74, 222, 128, 0.2)";
+                        actualizados++;
+                    }
+                }
+            });
+            alert(`✅ Se asignaron ${actualizados} pikes ML de NBA correctamente.`);
+        } else {
+            alert("❌ Error: " + res.mensaje);
+        }
+    } catch (err) {
+        console.error("❌ Error JS NBA ML:", err);
+        alert("Ocurrió un error al procesar los pikes ML de NBA.");
+    }
+}
+
+async function cargarPikesSpreadNBA() {
+    const filasHTML = document.querySelectorAll('#tabla-datos tbody tr, table tbody tr');
+    let filasData = [];
+
+    filasHTML.forEach((tr, index) => {
+        if (tr.classList.contains('fila-jugador-celda')) return;
+
+        const cliente = tr.cells[0]?.innerText.trim() || "";
+        const celdaJugada = tr.querySelector('.celda-jugada') || tr.cells[1];
+        const equipo = celdaJugada ? celdaJugada.innerText.trim().toUpperCase() : "";
+        const lineaActual = tr.cells[3]?.innerText.trim().toUpperCase() || "";
+
+        if (lineaActual === "ML" || lineaActual.includes("ML")) return;
+
+        const esAltaOBaja = equipo.includes("ALTA") || equipo.includes("BAJA") || equipo.includes("OVER") || equipo.includes("UNDER");
+        const esInvalido = equipo.includes("PARLEY") || equipo.includes("TRIPLETA") || equipo === cliente || equipo === "";
+
+        if (!esAltaOBaja && !esInvalido) {
+            filasData.push({
+                index: index,
+                jugada: equipo,
+                linea_actual: lineaActual
+            });
+        }
+    });
+
+    if (filasData.length === 0) {
+        alert("⚠️ No se encontraron jugadas candidatas para Spread NBA.");
+        return;
+    }
+
+    try {
+        const response = await fetch('/procesar_pikes_spread_nba', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ filas: filasData })
+        });
+
+        const res = await response.json();
+        if (res.success) {
+            let actualizados = 0;
+            res.filas.forEach((fila) => {
+                if (filasHTML[fila.index]) {
+                    const celdaLinea = filasHTML[fila.index].cells[3];
+                    const celdaLogro = filasHTML[fila.index].cells[4];
+
+                    if (celdaLinea && celdaLinea.innerText.trim().toUpperCase() !== "ML") {
+                        if (fila.linea_rl) celdaLinea.innerText = fila.linea_rl;
+                        if (fila.cuota_rl) celdaLogro.innerText = fila.cuota_rl;
+                        if (fila.linea_rl || fila.cuota_rl) actualizados++;
+                    }
+                }
+            });
+            alert(`✅ Se asignaron ${actualizados} pikes de Spread NBA correctamente.`);
+        } else {
+            alert("❌ Error: " + res.mensaje);
+        }
+    } catch (err) {
+        console.error("❌ Error JS NBA Spread:", err);
+        alert("Ocurrió un error al procesar los pikes de Spread NBA.");
+    }
+}
+
+async function cargarPikesAltasBajasNBA() {
+    const filasHTML = document.querySelectorAll('#tabla-datos tbody tr, table tbody tr');
+    let filasData = [];
+
+    filasHTML.forEach((tr, index) => {
+        if (tr.classList.contains('fila-jugador-celda')) return;
+
+        const celdaJugada = tr.querySelector('.celda-jugada') || tr.cells[1];
+        const jugadaTexto = celdaJugada ? celdaJugada.innerText.trim().toUpperCase() : "";
+        const esAltaOBaja = jugadaTexto.includes("ALTA") || jugadaTexto.includes("BAJA") || jugadaTexto.includes("OVER") || jugadaTexto.includes("UNDER");
+
+        if (esAltaOBaja && jugadaTexto !== "") {
+            filasData.push({
+                index: index,
+                jugada: jugadaTexto
+            });
+        }
+    });
+
+    if (filasData.length === 0) {
+        alert("⚠️ No se encontraron jugadas de Altas/Bajas NBA para procesar.");
+        return;
+    }
+
+    try {
+        const response = await fetch('/procesar_pikes_altas_bajas_nba', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ filas: filasData })
+        });
+
+        const res = await response.json();
+        if (res.success) {
+            let actualizados = 0;
+            res.filas.forEach((fila) => {
+                if (filasHTML[fila.index]) {
+                    const celdaLinea = filasHTML[fila.index].cells[3];
+                    const celdaLogro = filasHTML[fila.index].cells[4];
+
+                    if (celdaLinea && fila.linea_ab) celdaLinea.innerText = fila.linea_ab;
+                    if (celdaLogro && fila.cuota_ab) celdaLogro.innerText = fila.cuota_ab;
+                    if (fila.linea_ab || fila.cuota_ab) actualizados++;
+                }
+            });
+            alert(`✅ Se asignaron ${actualizados} pikes de Altas/Bajas NBA correctamente.`);
+        } else {
+            alert("❌ Error: " + res.mensaje);
+        }
+    } catch (err) {
+        console.error("❌ Error JS NBA O/U:", err);
+        alert("Ocurrió un error al procesar las Altas/Bajas NBA.");
+    }
+}

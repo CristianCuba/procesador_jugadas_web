@@ -1,63 +1,286 @@
 [
     {
-        "id": "337",
-        "nombre_oficial": "LOS ANGELES LAKERS",
-        "aliases": ["LAKERS", "LAL", "LA LAKERS"]
+        "id": "321",
+        "nombre_oficial": "ATLANTA HAWKS",
+        "apodo": "HAWKS",
+        "aliases": [
+            "ATLANTA HAWKS",
+            "HAWKS"
+        ]
     },
     {
         "id": "314",
         "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
-    }
-    ,
+        "apodo": "CELTICS",
+        "aliases": [
+            "BOSTON CELTICS",
+            "CELTICS"
+        ]
+    },
+    {
+        "id": "311",
+        "nombre_oficial": "BROOKLYN NETS",
+        "apodo": "NETS",
+        "aliases": [
+            "BROOKLYN NETS",
+            "NETS"
+        ]
+    },
+    {
+        "id": "2884",
+        "nombre_oficial": "CHARLOTTE HORNETS",
+        "apodo": "HORNETS",
+        "aliases": [
+            "CHARLOTTE HORNETS",
+            "HORNETS"
+        ]
+    },
+    {
+        "id": "322",
+        "nombre_oficial": "CHICAGO BULLS",
+        "apodo": "BULLS",
+        "aliases": [
+            "CHICAGO BULLS",
+            "BULLS"
+        ]
+    },
+    {
+        "id": "324",
+        "nombre_oficial": "CLEVELAND CAVALIERS",
+        "apodo": "CAVALIERS",
+        "aliases": [
+            "CLEVELAND CAVALIERS",
+            "CAVALIERS"
+        ]
+    },
+    {
+        "id": "327",
+        "nombre_oficial": "DALLAS MAVERICKS",
+        "apodo": "MAVERICKS",
+        "aliases": [
+            "DALLAS MAVERICKS",
+            "MAVERICKS",
+            "MAVERIC"
+        ]
+    },
+    {
+        "id": "332",
+        "nombre_oficial": "DENVER NUGGETS",
+        "apodo": "NUGGETS",
+        "aliases": [
+            "DENVER NUGGETS",
+            "NUGGETS"
+        ]
+    },
     {
         "id": "318",
         "nombre_oficial": "DETROIT PISTONS",
-        "aliases": ["DETROIT", "PISTON", "PISTONS"]
+        "apodo": "PISTONS",
+        "aliases": [
+            "DETROIT PISTONS",
+            "PISTONS",
+            "PISTON"
+        ]
+    },
+    {
+        "id": "338",
+        "nombre_oficial": "GOLDEN STATE WARRIORS",
+        "apodo": "WARRIORS",
+        "aliases": [
+            "GOLDEN STATE WARRIORS",
+            "WARRIORS"
+        ]
+    },
+    {
+        "id": "326",
+        "nombre_oficial": "HOUSTON ROCKETS",
+        "apodo": "ROCKETS",
+        "aliases": [
+            "HOUSTON ROCKETS",
+            "ROCKETS"
+        ]
+    },
+    {
+        "id": "319",
+        "nombre_oficial": "INDIANA PACERS",
+        "apodo": "PACERS",
+        "aliases": [
+            "INDIANA PACERS",
+            "PACERS"
+        ]
+    },
+    {
+        "id": "339",
+        "nombre_oficial": "LA CLIPPERS",
+        "apodo": "CLIPPERS",
+        "aliases": [
+            "LOS ANGELES CLIPPERS",
+            "CLIPPERS",
+            "LA CLIPPERS"
+        ]
+    },
+    {
+        "id": "337",
+        "nombre_oficial": "LOS ANGELES LAKERS",
+        "apodo": "LAKERS",
+        "aliases": [
+            "LOS ANGELES LAKERS",
+            "LAKERS"
+        ]
+    },
+    {
+        "id": "331",
+        "nombre_oficial": "MEMPHIS GRIZZLIES",
+        "apodo": "GRIZZLIES",
+        "aliases": [
+            "MEMPHIS GRIZZLIES",
+            "GRIZZLIES",
+            "MENFIS",
+            "MENFHIS"
+        ]
+    },
+    {
+        "id": "317",
+        "nombre_oficial": "MIAMI HEAT",
+        "apodo": "HEAT",
+        "aliases": [
+            "MIAMI HEAT",
+            "HEAT"
+        ]
+    },
+    {
+        "id": "320",
+        "nombre_oficial": "MILWAUKEE BUCKS",
+        "apodo": "BUCKS",
+        "aliases": [
+            "MILWAUKEE BUCKS",
+            "BUCKS",
+            "BUCK",
+            "MILWOKUE"
+        ]
+    },
+    {
+        "id": "328",
+        "nombre_oficial": "MINNESOTA TIMBERWOLVES",
+        "apodo": "TIMBERWOLVES",
+        "aliases": [
+            "MINNESOTA TIMBERWOLVES",
+            "TIMBERWOLVES",
+            "MINESSOTA",
+            "MINESOTA"
+        ]
+    },
+    {
+        "id": "325",
+        "nombre_oficial": "NEW ORLEANS PELICANS",
+        "apodo": "PELICANS",
+        "aliases": [
+            "NEW ORLEANS PELICANS",
+            "PELICANS",
+            "PELICAN"
+        ]
+    },
+    {
+        "id": "313",
+        "nombre_oficial": "NEW YORK KNICKS",
+        "apodo": "KNICKS",
+        "aliases": [
+            "NEW YORK KNICKS",
+            "KNICKS",
+            "NICKS",
+            "NEW YORK"
+        ]
+    },
+    {
+        "id": "3877",
+        "nombre_oficial": "OKLAHOMA CITY THUNDER",
+        "apodo": "THUNDER",
+        "aliases": [
+            "OKLAHOMA CITY THUNDER",
+            "THUNDER"
+        ]
+    },
+    {
+        "id": "315",
+        "nombre_oficial": "ORLANDO MAGIC",
+        "apodo": "MAGIC",
+        "aliases": [
+            "ORLANDO MAGIC",
+            "MAGIC"
+        ]
     },
     {
         "id": "316",
-        "nombre_oficial": "PHILADELPHIA SIXERS",
-        "aliases": ["PHILADELPHIA", "SIXERS", "FILADELFIA"]
+        "nombre_oficial": "PHILADELPHIA 76ERS",
+        "apodo": "SIXSER",
+        "aliases": [
+            "PHILADELPHIA 76ERS",
+            "SIXSER"
+        ]
     },
     {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
+        "id": "336",
+        "nombre_oficial": "PHOENIX SUNS",
+        "apodo": "SUNS",
+        "aliases": [
+            "PHOENIX SUNS",
+            "SUNS"
+        ]
     },
     {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
+        "id": "333",
+        "nombre_oficial": "PORTLAND TRAIL BLAZERS",
+        "apodo": "BLAZERS",
+        "aliases": [
+            "PORTLAND TRAIL BLAZERS",
+            "BLAZERS",
+            "POLAND",
+            "PORTLAND"
+        ]
     },
     {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
+        "id": "334",
+        "nombre_oficial": "SACRAMENTO KINGS",
+        "apodo": "KINGS",
+        "aliases": [
+            "SACRAMENTO KINGS",
+            "KINGS"
+        ]
     },
     {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
+        "id": "329",
+        "nombre_oficial": "SAN ANTONIO SPURS",
+        "apodo": "SPURS",
+        "aliases": [
+            "SAN ANTONIO SPURS",
+            "SPURS"
+        ]
     },
     {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
+        "id": "323",
+        "nombre_oficial": "TORONTO RAPTORS",
+        "apodo": "RAPTORS",
+        "aliases": [
+            "TORONTO RAPTORS",
+            "RAPTORS"
+        ]
     },
     {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
+        "id": "330",
+        "nombre_oficial": "UTAH JAZZ",
+        "apodo": "JAZZ",
+        "aliases": [
+            "UTAH JAZZ",
+            "JAZZ"
+        ]
     },
     {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
-    },
-    {
-        "id": "314",
-        "nombre_oficial": "BOSTON CELTICS",
-        "aliases": ["CELTICS", "BOS", "BOSTON"]
+        "id": "312",
+        "nombre_oficial": "WASHINGTON WIZARDS",
+        "apodo": "WIZARDS",
+        "aliases": [
+            "WASHINGTON WIZARDS",
+            "WIZARDS"
+        ]
     }
 ]

@@ -25,6 +25,9 @@
             <a href="{{ url_for('ocr_futbol_bp.vista_ocr_futbol') }}" class="btn btn-outline">
                 <i class="bi bi-camera-fill"></i> Pikes Futbol
             </a>
+            <a href="{{ url_for('ocr_nba_bp.vista_ocr_nba') }}" class="btn btn-outline">
+                <i class="bi bi-camera-fill"></i> Pikes NBA
+            </a>
             <a href="/deportes" class="btn btn-outline">
                 <i class="bi bi-database-fill"></i> Administrar Listas
             </a>
@@ -49,6 +52,33 @@
         <div class="columna-izquierda">
             <div class="seccion-card">
                 <h2>PASO 1: Cargar y Organizar Jugadas (Excel)</h2>
+                <div style="margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: #0f172a; border: 1px solid #1e293b; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+                    <span style="font-size: 12px; font-weight: 700; color: #94a3b8; text-transform: uppercase;">
+                        🎛️ Catálogos del Limpiador:
+                    </span>
+    
+                    <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px;">
+                        <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: #f8fafc;">
+                            <input type="checkbox" id="switch_mlb" {% if estado_deportes and estado_deportes.mlb %}checked{% endif %}
+                                onchange="cambiarEstadoDeporte('mlb', this.checked)">
+                            ⚾ MLB
+                        </label>
+    
+                        <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: #f8fafc;">
+                            <input type="checkbox" id="switch_nba" {% if not estado_deportes or estado_deportes.nba %}checked{% endif %}
+                                onchange="cambiarEstadoDeporte('nba', this.checked)">
+                            🏀 NBA
+                        </label>
+    
+                        <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: #f8fafc;">
+                            <input type="checkbox" id="switch_futbol" {% if not estado_deportes or estado_deportes.futbol %}checked{% endif %}
+                                onchange="cambiarEstadoDeporte('futbol', this.checked)">
+                            ⚽ Fútbol
+                        </label>
+                    </div>
+    
+                    <span id="estado-switch-deporte" style="font-size: 12px; color: #38bdf8;"></span>
+                </div>
                 <form action="/" method="POST" enctype="multipart/form-data">
                     <div class="form-grupo">
                         <label class="btn-file-custom">
@@ -69,132 +99,116 @@
             <div class="seccion-card">
                 <h2>PASO 2: Consultar Resultados</h2>
 
-                <!-- BARRA SUPERIOR: FECHA Y ACCIONES GENERALES -->
-                <div style="display: flex; gap: 15px; align-items: flex-end; margin-bottom: 15px; flex-wrap: wrap;">
-                    <div class="form-grupo" style="margin-bottom: 0; min-width: 160px;">
-                        <label for="fecha_consulta" style="font-size: 12px; font-weight: 600; color: #94a3b8; display: block; margin-bottom: 4px;">Fecha de partidos:</label>
-                        <select id="fecha_consulta" style="padding: 6px 10px; font-size: 13px;">
-                            <option value="ayer" selected>Ayer</option>
-                            <option value="hoy">Hoy</option>
-                            <option value="antier">Antier (Hace 2 días)</option>
+                <div class="paso2-panel">
+                    <!-- BARRA SUPERIOR: FECHA Y ACCIONES GENERALES -->
+                    <div class="paso2-toolbar">
+                      <div class="paso2-fecha-group">
+                        <label for="fecha_consulta" class="paso2-label">Fecha de partidos</label>
+                        <select id="fecha_consulta" class="paso2-select">
+                          <option value="ayer" selected>Ayer</option>
+                          <option value="hoy">Hoy</option>
+                          <option value="antier">Antier (Hace 2 días)</option>
                         </select>
+                      </div>
+                  
+                      <div class="paso2-actions">
+                        <button id="btn-buscar" type="button" class="btn-pro btn-pro-primary" onclick="guardarResultadosEnJSON()">
+                          <i class="bi bi-cloud-download"></i> Consultar API
+                        </button>
+                        <button id="btn_asignar_resultados" type="button" class="btn-pro" onclick="pintarResultadosEnTabla()">
+                          <i class="bi bi-check2-square"></i> Resultado
+                        </button>
+                        <button id="btn_calcular_balance" type="button" class="btn-pro" onclick="calcularBalanceTabla()">
+                          <i class="bi bi-calculator"></i> Balance
+                        </button>
+                        <button type="button" class="btn-pro" onclick="calcularParleysEnTabla()">
+                          <i class="bi bi-layers"></i> Parleys
+                        </button>
+                        <button id="btn-copiar" type="button" class="btn-pro" onclick="copiarTabla()">
+                          <i class="bi bi-clipboard"></i> Copiar Tabla
+                        </button>
+                      </div>
                     </div>
-
-                    <div style="display: flex; gap: 8px;">
-                        <button id="btn-buscar" class="btn btn-azul" onclick="guardarResultadosEnJSON()">
-                            <i class="bi bi-search"></i> Resultados
-                        </button>
-                        <button id="btn-copiar" class="btn btn-verde" onclick="copiarTabla()">
-                            <i class="bi bi-clipboard-check"></i> Copiar Tabla
-                        </button>
-                        <button id="btn_calcular_balance" class="btn btn-primary" onclick="calcularBalanceTabla()">
-                            <i class="bi bi-calculator"></i> Balance
-                        </button>
-                        <!-- Botón para desencadenar la evaluación -->
-                        <button onclick="calcularParleysEnTabla()" class="btn-calcular">
-                            🧮 Parleys
-                        </button>
-                    </div>
-                </div>
-
-                <!-- SUB-BLOQUES COMPACTOS POR DEPORTE -->
-                <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 15px;">
-
-                    <!-- MÓDULO MLB -->
-                    <div
-                        style="flex: 1; min-width: 260px; border: 1px solid #1e293b; padding: 8px 12px; border-radius: 6px; background-color: #0f172a;">
-                        <span
-                            style="color: #38bdf8; font-size: 11px; font-weight: 700; display: block; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px;">
-                            ⚾ MÓDULO MLB
+                  
+                    <!-- SUB-BLOQUES COMPACTOS POR DEPORTE -->
+                    <div class="modulos-grid">
+                      <!-- MÓDULO MLB -->
+                      <div class="modulo-box">
+                        <span class="modulo-titulo">
+                          <i class="bi bi-circle-half"></i> MLB
                         </span>
-                        <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                            <button type="button" class="btn btn-amber" onclick="cargarPikesML()">
-                                <i class="bi bi-lightning-charge-fill"></i> ML
-                            </button>
-                            <button type="button" class="btn btn-amber" onclick="cargarPikesRL()">
-                                <i class="bi bi-shield-slash-fill"></i> RL
-                            </button>
-                            <button type="button" class="btn btn-amber" onclick="cargarPikesAltasBajas()">
-                                <i class="bi bi-arrow-down-up"></i> High/Low
-                            </button>
-                            <button id="btn_asignar_resultados" class="btn btn-success"
-                                onclick="pintarResultadosEnTabla()">
-                                Resultado
-                            </button>
+                        <div class="modulo-botones">
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesML()">ML</button>
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesRL()">RL</button>
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesAltasBajas()">High/Low</button>
                         </div>
-                    </div>
-
-                    <!-- MÓDULO FÚTBOL -->
-                    <div
-                        style="flex: 1; min-width: 240px; border: 1px solid #1e293b; padding: 8px 12px; border-radius: 6px; background-color: #0f172a;">
-                        <span
-                            style="color: #4ade80; font-size: 11px; font-weight: 700; display: block; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px;">
-                            ⚽ MÓDULO FÚTBOL
+                      </div>
+                  
+                      <!-- MÓDULO FÚTBOL -->
+                      <div class="modulo-box">
+                        <span class="modulo-titulo">
+                          <i class="bi bi-trophy"></i> Fútbol
                         </span>
-                        <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                            <button type="button" class="btn btn-amber" onclick="cargarPikesRLFutbol()">
-                                <i class="bi bi-shield-slash-fill"></i> RL
-                            </button>
-                            <button type="button" class="btn btn-amber" onclick="cargarPikesOUFutbol()">
-                                <i class="bi bi-arrow-down-up"></i> High/Low
-                            </button>
-                            <button id="btn_asignar_resultados_futbol" class="btn btn-success"
-                                onclick="pintarResultadosEnTablaFutbol()">
-                                Resultado
-                            </button>
+                        <div class="modulo-botones">
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesRLFutbol()">RL</button>
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesOUFutbol()">High/Low</button>
                         </div>
+                      </div>
+                  
+                      <!-- MÓDULO NBA -->
+                      <div class="modulo-box">
+                        <span class="modulo-titulo">
+                          <i class="bi bi-dribbble"></i> NBA
+                        </span>
+                        <div class="modulo-botones">
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesMLNBA()">ML</button>
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesSpreadNBA()">Spread</button>
+                          <button type="button" class="btn-pro-pike" onclick="cargarPikesAltasBajasNBA()">High/Low</button>
+                        </div>
+                      </div>
                     </div>
-
-                </div>
-
-                <!-- BLOQUE UNIFICADO: FILTRO + GRÁFICO RESUMEN -->
-                <div
-                    style="display: flex; gap: 20px; align-items: center; justify-content: space-between; background-color: #1a232e; padding: 15px; border-radius: 8px; margin: 15px 0;">
-
-                    <!-- Filtro a la Izquierda -->
-                    <div style="flex: 1; min-width: 250px;">
-                        <label for="filtro-tabla"
-                            style="color: #9ca3af; font-size: 13px; font-weight: bold; margin-bottom: 5px; display: block;">
-                            <i class="bi bi-funnel-fill"></i> Filtrar jugadas:
+                  
+                    <!-- BLOQUE UNIFICADO: FILTRO + GRÁFICO RESUMEN -->
+                    <div class="resumen-bar">
+                      <div class="filtro-box">
+                        <label for="filtro-tabla" class="paso2-label">
+                          <i class="bi bi-funnel"></i> Filtrar jugadas
                         </label>
-                        <div style="position: relative;">
-                            <input type="text" id="filtro-tabla"
-                                placeholder="Buscar por equipo, jugador, tipo (ML, RL, ALTA)..."
-                                onkeyup="filtrarTablaResultados()"
-                                style="width: 100%; padding: 8px 12px 8px 36px; background-color: #0f172a; border: 1px solid #334155; border-radius: 6px; color: #fff;">
-                            <i class="bi bi-search"
-                                style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: #9ca3af;"></i>
+                        <div class="filtro-input-wrap">
+                          <i class="bi bi-search"></i>
+                          <input
+                            type="text"
+                            id="filtro-tabla"
+                            class="paso2-filtro-input"
+                            placeholder="Buscar por equipo, jugador, tipo (ML, RL, ALTA)..."
+                            onkeyup="filtrarTablaResultados()"
+                          >
                         </div>
+                      </div>
+                  
+                      <div class="resumen-financiero">
+                        <div style="width: 76px; height: 76px; position: relative; flex-shrink: 0;">
+                          <canvas id="graficoBalance"></canvas>
+                        </div>
+                  
+                        <div class="resumen-metricas">
+                          <div class="resumen-titulo">Resumen Financiero</div>
+                          <div>
+                            <span style="color: #94a3b8;">Ganancias (G):</span>
+                            <strong id="txt_total_ganado" style="color: #10b981;">+$0.00</strong>
+                          </div>
+                          <div>
+                            <span style="color: #94a3b8;">Pérdidas (P):</span>
+                            <strong id="txt_total_perdido" style="color: #ef4444;">-$0.00</strong>
+                          </div>
+                          <div class="resumen-total">
+                            <span style="color: #f8fafc; font-weight: 600;">Neto:</span>
+                            <strong id="txt_total_neto" style="color: #e2e8f0;">$0.00</strong>
+                          </div>
+                        </div>
+                      </div>
                     </div>
-
-                    <!-- Gráfico y Resumen a la Derecha -->
-                    <div
-                        style="display: flex; align-items: center; gap: 15px; background-color: #0f172a; padding: 10px 18px; border-radius: 8px; border: 1px solid #1e293b;">
-                        <div style="width: 85px; height: 85px; position: relative;">
-                            <canvas id="graficoBalance"></canvas>
-                        </div>
-
-                        <div style="font-size: 13px;">
-                            <div
-                                style="color: #9ca3af; font-size: 11px; text-transform: uppercase; font-weight: bold; margin-bottom: 4px;">
-                                Resumen Financiero
-                            </div>
-                            <div style="margin-bottom: 2px;">
-                                <span style="color: #9ca3af;">Ganancias (G):</span>
-                                <strong id="txt_total_ganado" style="color: #10b981;">+$0.00</strong>
-                            </div>
-                            <div style="margin-bottom: 4px;">
-                                <span style="color: #9ca3af;">Pérdidas (P):</span>
-                                <strong id="txt_total_perdido" style="color: #ef4444;">-$0.00</strong>
-                            </div>
-                            <div style="border-top: 1px solid #334155; padding-top: 4px; margin-top: 4px;">
-                                <span style="color: #fff; font-weight: bold;">Total Neto:</span>
-                                <strong id="txt_total_neto" style="color: #38bdf8;">$0.00</strong>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
+                  </div>
 
                 <!-- Tabla -->
                 <div style="overflow-x: auto;">
@@ -261,7 +275,26 @@
                 <button type="button" class="btn btn-verde" onclick="agregarAlias()">Guardar Alias</button>
                 <div id="mensaje-respuesta" class="mensaje-alerta"></div>
             </div>
+            <!-- Módulo Equivalencias NBA -->
+            <div class="seccion-card">
+                <h2>🏀 Módulo de Equivalencias NBA</h2>
+                <p style="font-size: 0.85em; color: #666;">Agrega un apodo a un equipo oficial NBA:</p>
 
+                <div class="form-grupo">
+                    <label for="equipo_oficial_nba">Equipo Oficial (NBA):</label>
+                    <select id="equipo_oficial_nba">
+                        <option value="">-- Selecciona un equipo NBA --</option>
+                        {% for nombre in nombres_nba %}
+                        <option value="{{ nombre }}">{{ nombre }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="form-grupo">
+                    <label for="nuevo_alias_nba">Nuevo Alias / Apodo:</label>
+                    <input type="text" id="nuevo_alias_nba" placeholder="Ej: LAKERS">
+                </div>
+                <button type="button" class="btn btn-verde" onclick="agregarAliasNBA()">Guardar Alias</button>
+                <div id="mensaje-respuesta-nba" class="mensaje-alerta"></div>
             <!-- Módulo Equivalencias Fútbol -->
             <div class="alias-card shadow-lg mb-4">
                 <div class="alias-header">
@@ -370,37 +403,120 @@
 
         
     </script>
-    {% if logs_excel %}
-    <!-- SweetAlert2 CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    
-    <div id="excel-logs-data" data-logs="{{ logs_excel }}" style="display: none;"></div>
-    
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const logElement = document.getElementById('excel-logs-data');
-            if (logElement && logElement.dataset.logs) {
-                try {
-                    const logs = JSON.parse(logElement.dataset.logs);
-                    if (logs && logs.length > 0) {
-                        Swal.fire({
-                            title: '📋 Reporte de Procesamiento Excel',
-                            html: `<pre style="text-align: left; font-family: monospace; font-size: 13px; max-height: 400px; overflow-y: auto; background: #f8f9fa; padding: 12px; border-radius: 6px; border: 1px solid #dee2e6;">${logs.join('\n')}</pre>`,
-                            width: '800px',
-                            confirmButtonText: 'Cerrar',
-                            confirmButtonColor: '#0d6efd',
-                            customClass: {
-                                popup: 'swal-wide'
-                            }
-                        });
-                    }
-                } catch (e) {
-                    console.error("Error parseando logs:", e);
+
+{% if logs_excel %}
+<div id="excel-logs-data" data-logs="{{ logs_excel | tojson | forceescape }}" style="display: none;"></div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const logElement = document.getElementById('excel-logs-data');
+        if (logElement && logElement.dataset.logs) {
+            try {
+                const logs = JSON.parse(logElement.dataset.logs);
+                if (Array.isArray(logs) && logs.length > 0 && typeof Swal !== 'undefined') {
+                    Swal.fire({
+                        title: '📋 Reporte de Procesamiento Excel',
+                        html: `<pre style="text-align: left; font-family: monospace; font-size: 13px; max-height: 400px; overflow-y: auto; background: #f8f9fa; padding: 12px; border-radius: 6px; border: 1px solid #dee2e6;">${logs.join('\n')}</pre>`,
+                        width: '800px',
+                        confirmButtonText: 'Cerrar',
+                        confirmButtonColor: '#0d6efd',
+                        customClass: {
+                            popup: 'swal-wide'
+                        }
+                    });
                 }
+            } catch (e) {
+                console.error("Error parseando logs:", e);
             }
+        }
+    });
+</script>
+{% endif %}
+
+<script>
+    async function agregarAliasNBA() {
+    const selectOficial = document.getElementById('equipo_oficial_nba');
+    const inputAlias = document.getElementById('nuevo_alias_nba');
+    const msgDiv = document.getElementById('mensaje-respuesta-nba');
+
+    const oficial = selectOficial ? selectOficial.value.trim() : '';
+    const alias = inputAlias ? inputAlias.value.trim() : '';
+
+    if (!msgDiv) {
+        alert('No existe el elemento #mensaje-respuesta-nba en el HTML.');
+        return;
+    }
+
+    msgDiv.style.display = 'block';
+    msgDiv.style.marginTop = '10px';
+    msgDiv.style.padding = '10px 12px';
+    msgDiv.style.borderRadius = '6px';
+    msgDiv.style.fontSize = '0.88rem';
+
+    if (!oficial || !alias) {
+        msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+        msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+        msgDiv.style.color = '#fca5a5';
+        msgDiv.textContent = 'Selecciona un equipo NBA y escribe un alias.';
+        return;
+    }
+
+    msgDiv.style.backgroundColor = 'rgba(56, 189, 248, 0.12)';
+    msgDiv.style.border = '1px solid rgba(56, 189, 248, 0.35)';
+    msgDiv.style.color = '#7dd3fc';
+    msgDiv.textContent = 'Guardando alias...';
+
+    try {
+        const res = await fetch('/agregar_equivalencia_nba', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ oficial, alias })
         });
-    </script>
-    {% endif %}
+
+        const textoPlano = await res.text();
+        let data = {};
+        try {
+            data = JSON.parse(textoPlano);
+        } catch (_) {
+            data = { success: false, mensaje: `Respuesta no JSON (${res.status}): ${textoPlano.slice(0, 120)}` };
+        }
+
+        if (res.ok && data.success) {
+            msgDiv.style.backgroundColor = 'rgba(16, 185, 129, 0.16)';
+            msgDiv.style.border = '1px solid rgba(16, 185, 129, 0.45)';
+            msgDiv.style.color = '#6ee7b7';
+            msgDiv.textContent = data.mensaje || `Alias '${alias}' guardado exitosamente para ${oficial}.`;
+            if (inputAlias) inputAlias.value = '';
+        } else {
+            msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+            msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+            msgDiv.style.color = '#fca5a5';
+            msgDiv.textContent = data.mensaje || `Error HTTP ${res.status} al guardar el alias.`;
+        }
+    } catch (err) {
+        msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+        msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+        msgDiv.style.color = '#fca5a5';
+        msgDiv.textContent = `Error de red: ${err.message}`;
+    }
+}   
+
+    async function cambiarEstadoDeporte(deporte, activo) {
+        const labelEstado = document.getElementById('estado-switch-deporte');
+        try {
+            const res = await fetch('/toggle_deporte_normalizador', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ deporte, activo })
+            });
+            const data = await res.json();
+            if (data.success && labelEstado) {
+                labelEstado.innerText = data.mensaje;
+            }
+        } catch (err) {
+            console.error("Error cambiando estado del deporte:", err);
+        }
+    }
+</script>
 </body>
 
 </html>

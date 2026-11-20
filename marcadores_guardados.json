@@ -1,209 +1,182 @@
 {
-    "TAMPA BAY RAYS": {
-        "jugada": "TAMPA BAY RAYS",
-        "juego": "TAMPA BAY RAYS 2 - 3 MILWAUKEE BREWERS (Final)",
+    "BOTAFOGO": {
+        "jugada": "BOTAFOGO",
+        "juego": "BOTAFOGO 0 - 4 CORINTHIANS (Final)",
         "estado": "Final",
-        "equipo1": "TAMPA BAY RAYS",
-        "marcador_equipo1": "2",
-        "equipo2": "MILWAUKEE BREWERS",
-        "marcador_equipo2": "3"
-    },
-    "MILWAUKEE BREWERS": {
-        "jugada": "MILWAUKEE BREWERS",
-        "juego": "TAMPA BAY RAYS 2 - 3 MILWAUKEE BREWERS (Final)",
-        "estado": "Final",
-        "equipo1": "TAMPA BAY RAYS",
-        "marcador_equipo1": "2",
-        "equipo2": "MILWAUKEE BREWERS",
-        "marcador_equipo2": "3"
-    },
-    "ESTUDIANTES L.P.": {
-        "jugada": "ESTUDIANTES L.P.",
-        "juego": "ESTUDIANTES L.P. 0 - 0 FLAMENGO (Final)",
-        "estado": "Final",
-        "equipo1": "ESTUDIANTES L.P.",
+        "equipo1": "BOTAFOGO",
         "marcador_equipo1": "0",
-        "equipo2": "FLAMENGO",
+        "equipo2": "CORINTHIANS",
+        "marcador_equipo2": "4"
+    },
+    "CORINTHIANS": {
+        "jugada": "CORINTHIANS",
+        "juego": "BOTAFOGO 0 - 4 CORINTHIANS (Final)",
+        "estado": "Final",
+        "equipo1": "BOTAFOGO",
+        "marcador_equipo1": "0",
+        "equipo2": "CORINTHIANS",
+        "marcador_equipo2": "4"
+    },
+    "BAHIA": {
+        "jugada": "BAHIA",
+        "juego": "BAHIA 0 - 0 GREMIO (Final)",
+        "estado": "Final",
+        "equipo1": "BAHIA",
+        "marcador_equipo1": "0",
+        "equipo2": "GREMIO",
         "marcador_equipo2": "0"
     },
-    "FLAMENGO": {
-        "jugada": "FLAMENGO",
-        "juego": "ESTUDIANTES L.P. 0 - 0 FLAMENGO (Final)",
+    "GREMIO": {
+        "jugada": "GREMIO",
+        "juego": "BAHIA 0 - 0 GREMIO (Final)",
         "estado": "Final",
-        "equipo1": "ESTUDIANTES L.P.",
+        "equipo1": "BAHIA",
         "marcador_equipo1": "0",
-        "equipo2": "FLAMENGO",
+        "equipo2": "GREMIO",
         "marcador_equipo2": "0"
     },
-    "REAL VALLADOLID": {
-        "jugada": "REAL VALLADOLID",
-        "juego": "REAL VALLADOLID 1 - 2 GRANADA (Final)",
+    "Czechia U17": {
+        "jugada": "Czechia U17",
+        "juego": "Czechia U17 0 - 4 Switzerland U17 (Final)",
         "estado": "Final",
-        "equipo1": "REAL VALLADOLID",
-        "marcador_equipo1": "1",
-        "equipo2": "GRANADA",
-        "marcador_equipo2": "2"
-    },
-    "GRANADA": {
-        "jugada": "GRANADA",
-        "juego": "REAL VALLADOLID 1 - 2 GRANADA (Final)",
-        "estado": "Final",
-        "equipo1": "REAL VALLADOLID",
-        "marcador_equipo1": "1",
-        "equipo2": "GRANADA",
-        "marcador_equipo2": "2"
-    },
-    "MONCHENGLADBACH": {
-        "jugada": "MONCHENGLADBACH",
-        "juego": "MONCHENGLADBACH 3 - 2 VFB STUTTGART (Final)",
-        "estado": "Final",
-        "equipo1": "MONCHENGLADBACH",
-        "marcador_equipo1": "3",
-        "equipo2": "VFB STUTTGART",
-        "marcador_equipo2": "2"
-    },
-    "VFB STUTTGART": {
-        "jugada": "VFB STUTTGART",
-        "juego": "MONCHENGLADBACH 3 - 2 VFB STUTTGART (Final)",
-        "estado": "Final",
-        "equipo1": "MONCHENGLADBACH",
-        "marcador_equipo1": "3",
-        "equipo2": "VFB STUTTGART",
-        "marcador_equipo2": "2"
-    },
-    "MONZA1": {
-        "jugada": "MONZA1",
-        "juego": "MONZA1 2 - 3 TORINO (Final)",
-        "estado": "Final",
-        "equipo1": "MONZA1",
-        "marcador_equipo1": "2",
-        "equipo2": "TORINO",
-        "marcador_equipo2": "3"
-    },
-    "TORINO": {
-        "jugada": "TORINO",
-        "juego": "MONZA1 2 - 3 TORINO (Final)",
-        "estado": "Final",
-        "equipo1": "MONZA1",
-        "marcador_equipo1": "2",
-        "equipo2": "TORINO",
-        "marcador_equipo2": "3"
-    },
-    "NICE": {
-        "jugada": "NICE",
-        "juego": "NICE 2 - 1 Stade Brestois 29 (Final)",
-        "estado": "Final",
-        "equipo1": "NICE",
-        "marcador_equipo1": "2",
-        "equipo2": "Stade Brestois 29",
-        "marcador_equipo2": "1"
-    },
-    "Stade Brestois 29": {
-        "jugada": "Stade Brestois 29",
-        "juego": "NICE 2 - 1 Stade Brestois 29 (Final)",
-        "estado": "Final",
-        "equipo1": "NICE",
-        "marcador_equipo1": "2",
-        "equipo2": "Stade Brestois 29",
-        "marcador_equipo2": "1"
-    },
-    "NOTTINGHAM FOREST": {
-        "jugada": "NOTTINGHAM FOREST",
-        "juego": "NOTTINGHAM FOREST 1 - 1 IPSWICH (Final)",
-        "estado": "Final",
-        "equipo1": "NOTTINGHAM FOREST",
-        "marcador_equipo1": "1",
-        "equipo2": "IPSWICH",
-        "marcador_equipo2": "1"
-    },
-    "IPSWICH": {
-        "jugada": "IPSWICH",
-        "juego": "NOTTINGHAM FOREST 1 - 1 IPSWICH (Final)",
-        "estado": "Final",
-        "equipo1": "NOTTINGHAM FOREST",
-        "marcador_equipo1": "1",
-        "equipo2": "IPSWICH",
-        "marcador_equipo2": "1"
-    },
-    "MIDDLESBROUGH": {
-        "jugada": "MIDDLESBROUGH",
-        "juego": "MIDDLESBROUGH 5 - 1 BOLTON (Final)",
-        "estado": "Final",
-        "equipo1": "MIDDLESBROUGH",
-        "marcador_equipo1": "5",
-        "equipo2": "BOLTON",
-        "marcador_equipo2": "1"
-    },
-    "BOLTON": {
-        "jugada": "BOLTON",
-        "juego": "MIDDLESBROUGH 5 - 1 BOLTON (Final)",
-        "estado": "Final",
-        "equipo1": "MIDDLESBROUGH",
-        "marcador_equipo1": "5",
-        "equipo2": "BOLTON",
-        "marcador_equipo2": "1"
-    },
-    "MALAGA": {
-        "jugada": "MALAGA",
-        "juego": "MALAGA 1 - 1 DEPORTIVO ALAVES (Final)",
-        "estado": "Final",
-        "equipo1": "MALAGA",
-        "marcador_equipo1": "1",
-        "equipo2": "DEPORTIVO ALAVES",
-        "marcador_equipo2": "1"
-    },
-    "DEPORTIVO ALAVES": {
-        "jugada": "DEPORTIVO ALAVES",
-        "juego": "MALAGA 1 - 1 DEPORTIVO ALAVES (Final)",
-        "estado": "Final",
-        "equipo1": "MALAGA",
-        "marcador_equipo1": "1",
-        "equipo2": "DEPORTIVO ALAVES",
-        "marcador_equipo2": "1"
-    },
-    "SARMIENTO JUNIN": {
-        "jugada": "SARMIENTO JUNIN",
-        "juego": "SARMIENTO JUNIN 0 - 2 GIMNASIA LP (Final)",
-        "estado": "Final",
-        "equipo1": "SARMIENTO JUNIN",
+        "equipo1": "Czechia U17",
         "marcador_equipo1": "0",
-        "equipo2": "GIMNASIA LP",
+        "equipo2": "Switzerland U17",
+        "marcador_equipo2": "4"
+    },
+    "Switzerland U17": {
+        "jugada": "Switzerland U17",
+        "juego": "Czechia U17 0 - 4 Switzerland U17 (Final)",
+        "estado": "Final",
+        "equipo1": "Czechia U17",
+        "marcador_equipo1": "0",
+        "equipo2": "Switzerland U17",
+        "marcador_equipo2": "4"
+    },
+    "Hillerød": {
+        "jugada": "Hillerød",
+        "juego": "Hillerød 1 - 4 FC Fredericia (Final)",
+        "estado": "Final",
+        "equipo1": "Hillerød",
+        "marcador_equipo1": "1",
+        "equipo2": "FC Fredericia",
+        "marcador_equipo2": "4"
+    },
+    "FC Fredericia": {
+        "jugada": "FC Fredericia",
+        "juego": "Hillerød 1 - 4 FC Fredericia (Final)",
+        "estado": "Final",
+        "equipo1": "Hillerød",
+        "marcador_equipo1": "1",
+        "equipo2": "FC Fredericia",
+        "marcador_equipo2": "4"
+    },
+    "INTERNACIONAL": {
+        "jugada": "INTERNACIONAL",
+        "juego": "INTERNACIONAL 1 - 2 VASCO DA GAMA (Final)",
+        "estado": "Final",
+        "equipo1": "INTERNACIONAL",
+        "marcador_equipo1": "1",
+        "equipo2": "VASCO DA GAMA",
         "marcador_equipo2": "2"
     },
-    "GIMNASIA LP": {
-        "jugada": "GIMNASIA LP",
-        "juego": "PLATENSE 2 - 1 GIMNASIA LP (Final)",
+    "VASCO DA GAMA": {
+        "jugada": "VASCO DA GAMA",
+        "juego": "INTERNACIONAL 1 - 2 VASCO DA GAMA (Final)",
         "estado": "Final",
-        "equipo1": "PLATENSE",
-        "marcador_equipo1": "2",
-        "equipo2": "GIMNASIA LP",
-        "marcador_equipo2": "1"
+        "equipo1": "INTERNACIONAL",
+        "marcador_equipo1": "1",
+        "equipo2": "VASCO DA GAMA",
+        "marcador_equipo2": "2"
     },
-    "PLATENSE": {
-        "jugada": "PLATENSE",
-        "juego": "PLATENSE 2 - 1 GIMNASIA LP (Final)",
+    "RB BRAGANTINO": {
+        "jugada": "RB BRAGANTINO",
+        "juego": "RB BRAGANTINO 1 - 2 VITORIA (Final)",
         "estado": "Final",
-        "equipo1": "PLATENSE",
-        "marcador_equipo1": "2",
-        "equipo2": "GIMNASIA LP",
-        "marcador_equipo2": "1"
+        "equipo1": "RB BRAGANTINO",
+        "marcador_equipo1": "1",
+        "equipo2": "VITORIA",
+        "marcador_equipo2": "2"
     },
-    "REMO": {
-        "jugada": "REMO",
-        "juego": "REMO 0 - 1 CRUZEIRO (Final)",
+    "VITORIA": {
+        "jugada": "VITORIA",
+        "juego": "RB BRAGANTINO 1 - 2 VITORIA (Final)",
         "estado": "Final",
-        "equipo1": "REMO",
-        "marcador_equipo1": "0",
-        "equipo2": "CRUZEIRO",
-        "marcador_equipo2": "1"
+        "equipo1": "RB BRAGANTINO",
+        "marcador_equipo1": "1",
+        "equipo2": "VITORIA",
+        "marcador_equipo2": "2"
     },
-    "CRUZEIRO": {
-        "jugada": "CRUZEIRO",
-        "juego": "REMO 0 - 1 CRUZEIRO (Final)",
+    "GOLDEN STATE WARRIORS": {
+        "jugada": "GOLDEN STATE WARRIORS",
+        "juego": "GOLDEN STATE WARRIORS 98 - 126 MEMPHIS GRIZZLIES (Final)",
         "estado": "Final",
-        "equipo1": "REMO",
-        "marcador_equipo1": "0",
-        "equipo2": "CRUZEIRO",
-        "marcador_equipo2": "1"
+        "equipo1": "GOLDEN STATE WARRIORS",
+        "marcador_equipo1": "98",
+        "equipo2": "MEMPHIS GRIZZLIES",
+        "marcador_equipo2": "126"
+    },
+    "MEMPHIS GRIZZLIES": {
+        "jugada": "MEMPHIS GRIZZLIES",
+        "juego": "GOLDEN STATE WARRIORS 98 - 126 MEMPHIS GRIZZLIES (Final)",
+        "estado": "Final",
+        "equipo1": "GOLDEN STATE WARRIORS",
+        "marcador_equipo1": "98",
+        "equipo2": "MEMPHIS GRIZZLIES",
+        "marcador_equipo2": "126"
+    },
+    "PORTLAND TRAIL BLAZERS": {
+        "jugada": "PORTLAND TRAIL BLAZERS",
+        "juego": "PORTLAND TRAIL BLAZERS 124 - 114 MILWAUKEE BUCKS (Final)",
+        "estado": "Final",
+        "equipo1": "PORTLAND TRAIL BLAZERS",
+        "marcador_equipo1": "124",
+        "equipo2": "MILWAUKEE BUCKS",
+        "marcador_equipo2": "114"
+    },
+    "MILWAUKEE BUCKS": {
+        "jugada": "MILWAUKEE BUCKS",
+        "juego": "PORTLAND TRAIL BLAZERS 124 - 114 MILWAUKEE BUCKS (Final)",
+        "estado": "Final",
+        "equipo1": "PORTLAND TRAIL BLAZERS",
+        "marcador_equipo1": "124",
+        "equipo2": "MILWAUKEE BUCKS",
+        "marcador_equipo2": "114"
+    },
+    "NEW YORK KNICKS": {
+        "jugada": "NEW YORK KNICKS",
+        "juego": "NEW YORK KNICKS 102 - 99 MINNESOTA TIMBERWOLVES (Final)",
+        "estado": "Final",
+        "equipo1": "NEW YORK KNICKS",
+        "marcador_equipo1": "102",
+        "equipo2": "MINNESOTA TIMBERWOLVES",
+        "marcador_equipo2": "99"
+    },
+    "MINNESOTA TIMBERWOLVES": {
+        "jugada": "MINNESOTA TIMBERWOLVES",
+        "juego": "NEW YORK KNICKS 102 - 99 MINNESOTA TIMBERWOLVES (Final)",
+        "estado": "Final",
+        "equipo1": "NEW YORK KNICKS",
+        "marcador_equipo1": "102",
+        "equipo2": "MINNESOTA TIMBERWOLVES",
+        "marcador_equipo2": "99"
+    },
+    "LOS ANGELES CLIPPERS": {
+        "jugada": "LOS ANGELES CLIPPERS",
+        "juego": "LOS ANGELES CLIPPERS 112 - 124 SAN ANTONIO SPURS (Final)",
+        "estado": "Final",
+        "equipo1": "LOS ANGELES CLIPPERS",
+        "marcador_equipo1": "112",
+        "equipo2": "SAN ANTONIO SPURS",
+        "marcador_equipo2": "124"
+    },
+    "SAN ANTONIO SPURS": {
+        "jugada": "SAN ANTONIO SPURS",
+        "juego": "LOS ANGELES CLIPPERS 112 - 124 SAN ANTONIO SPURS (Final)",
+        "estado": "Final",
+        "equipo1": "LOS ANGELES CLIPPERS",
+        "marcador_equipo1": "112",
+        "equipo2": "SAN ANTONIO SPURS",
+        "marcador_equipo2": "124"
     }
 }

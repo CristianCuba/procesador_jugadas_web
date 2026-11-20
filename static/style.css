@@ -739,3 +739,257 @@ button, input[type="submit"], input[type="button"] {
  .btn-pacotilla:active {
      transform: translateY(0);
  }
+ /* ==========================================
+   PANEL PROFESIONAL PASO 2 (SOBRIO / PRO)
+   ========================================== */
+.paso2-panel {
+    --p2-bg-panel: #101720;
+    --p2-bg-card: #151e29;
+    --p2-bg-input: #0b1017;
+    --p2-border: #243242;
+    --p2-border-hover: #3b4f66;
+    --p2-text: #e2e8f0;
+    --p2-muted: #94a3b8;
+    --p2-accent: #3b82f6;
+    --p2-accent-hover: #2563eb;
+}
+
+.paso2-toolbar {
+    display: flex;
+    gap: 14px;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--p2-border);
+}
+
+.paso2-fecha-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 150px;
+}
+
+.paso2-fecha-group label.paso2-label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--p2-muted);
+}
+
+/* Sobrescribe el width: 100% global de `select` en style.css */
+select.paso2-select {
+    width: auto;
+    min-width: 155px;
+    background-color: var(--p2-bg-input);
+    color: var(--p2-text);
+    border: 1px solid var(--p2-border);
+    border-radius: 6px;
+    padding: 7px 11px;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+select.paso2-select:focus {
+    border-color: var(--p2-accent);
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.paso2-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Botones sobrios del panel (evita el brillo neón de .btn-verde / .btn-amber) */
+button.btn-pro {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 13px;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.2;
+    border-radius: 6px;
+    border: 1px solid var(--p2-border);
+    background-color: var(--p2-bg-card);
+    color: var(--p2-text);
+    cursor: pointer;
+    box-shadow: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+button.btn-pro:hover {
+    background-color: #1d2938;
+    border-color: var(--p2-border-hover);
+    color: #ffffff;
+}
+
+button.btn-pro-primary {
+    background-color: var(--p2-accent);
+    border-color: var(--p2-accent);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+button.btn-pro-primary:hover {
+    background-color: var(--p2-accent-hover);
+    border-color: var(--p2-accent-hover);
+    color: #ffffff;
+}
+
+.modulos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.modulo-box {
+    background-color: var(--p2-bg-panel);
+    border: 1px solid var(--p2-border);
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.modulo-titulo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--p2-muted);
+    margin-bottom: 8px;
+}
+
+.modulo-botones {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+button.btn-pro-pike {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px 11px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    border-radius: 6px;
+    border: 1px solid #283749;
+    background-color: var(--p2-bg-input);
+    color: #cbd5e1;
+    cursor: pointer;
+    box-shadow: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+button.btn-pro-pike:hover {
+    background-color: #172230;
+    border-color: var(--p2-accent);
+    color: #f8fafc;
+}
+
+.resumen-bar {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: var(--p2-bg-panel);
+    border: 1px solid var(--p2-border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin: 12px 0;
+}
+
+.filtro-box {
+    flex: 1;
+    min-width: 240px;
+}
+
+.filtro-box label.paso2-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--p2-muted);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+}
+
+.filtro-input-wrap {
+    position: relative;
+}
+
+.filtro-input-wrap input.paso2-filtro-input {
+    width: 100%;
+    padding: 8px 12px 8px 34px;
+    background-color: var(--p2-bg-input);
+    border: 1px solid var(--p2-border);
+    border-radius: 6px;
+    color: #f8fafc;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.filtro-input-wrap input.paso2-filtro-input:focus {
+    border-color: var(--p2-accent);
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.filtro-input-wrap i {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #64748b;
+    font-size: 13px;
+    pointer-events: none;
+}
+
+.resumen-financiero {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background-color: var(--p2-bg-input);
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--p2-border);
+}
+
+.resumen-metricas {
+    font-size: 12.5px;
+    line-height: 1.45;
+}
+
+.resumen-titulo {
+    color: var(--p2-muted);
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 3px;
+}
+
+.resumen-total {
+    border-top: 1px solid var(--p2-border);
+    padding-top: 4px;
+    margin-top: 4px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}

@@ -1,0 +1,17 @@
+{
+  "get": "games",
+  "parameters": {
+    "date": "2026-11-19",
+    "league": "12",
+    "season": "2026-2027"
+  },
+  "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+  },
+  "results": 0,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": []
+}

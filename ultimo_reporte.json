@@ -1,535 +1,129 @@
 [
   {
     "fila": 1,
-    "raw": "[1:41 p.m., 23/10/2026] Deportes: Titi",
+    "raw": "[11:56 a.m., 19/11/2026] Deportes: Danley",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'TITI'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
     ],
     "resultado": {
-      "jugada": "TITI",
+      "jugada": "DANLEY",
       "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 2,
+    "raw": "Cuarteta 900",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 900.0 | Línea: nan"
+    ],
+    "resultado": {
+      "jugada": "PARLEY",
+      "monto": 900.0,
       "linea": ""
     }
   },
   {
     "fila": 3,
-    "raw": "Corvinul  alta 8000",
-    "tipo": "ADVERTENCIA",
+    "raw": "Koge w",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'CORVINUL_ALTA'",
-      "      ├─ Nombre extraído: 'CORVINUL' | Sanitizado: 'CORVINUL'",
-      "      └─ ⚠️ NO RECONOCIDO (59% < Umbral 70%). Mejor intento: 'CARDINALS'",
-      "📊 RESULTADO FINAL -> Jugada: 'CORVINUL_ALTA' | Monto: 8000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'KOGE_W'",
+      "      ├─ Nombre extraído: 'KOGE W' | Sanitizado: 'KOGE W'",
+      "      └─ ✅ MATCH EXACTO: 'KOGE W' ──> 'KOGE W' | Final: 'KOGE W'",
+      "📊 RESULTADO FINAL -> Jugada: 'KOGE W' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "CORVINUL_ALTA",
-      "monto": 8000.0,
+      "jugada": "KOGE W",
+      "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 4,
-    "raw": "[1:42 p.m., 23/10/2026] Deportes: Emilio",
-    "tipo": "CLIENTE",
+    "raw": "As roma w alta",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
+      "   🔍 Normalizando: 'AS_ROMA_W_ALTA'",
+      "      ├─ Nombre extraído: 'AS ROMA W' | Sanitizado: 'AS ROMA W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'AS ROMA' ──> Oficial 'AS ROMA' | Final: 'AS ROMA_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'AS ROMA_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "EMILIO",
+      "jugada": "AS ROMA_ALTA",
       "monto": "",
-      "linea": ""
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 5,
+    "raw": "Lyonnes w",
+    "tipo": "ADVERTENCIA",
+    "detalles": [
+      "   🔍 Normalizando: 'LYONNES_W'",
+      "      ├─ Nombre extraído: 'LYONNES W' | Sanitizado: 'LYONNES W'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'LYON'",
+      "📊 RESULTADO FINAL -> Jugada: 'LYONNES_W' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "LYONNES_W",
+      "monto": "",
+      "linea": "0.0"
     }
   },
   {
     "fila": 6,
-    "raw": "Metz baja 2 mil",
+    "raw": "Penarol alta",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'METZ_BAJA'",
-      "      ├─ Nombre extraído: 'METZ' | Sanitizado: 'METZ'",
-      "      └─ ✅ MATCH EXACTO: 'METZ' ──> 'METZ' | Final: 'METZ_BAJA'",
-      "📊 RESULTADO FINAL -> Jugada: 'METZ_BAJA' | Monto: 2000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'PENAROL_ALTA'",
+      "      ├─ Nombre extraído: 'PENAROL' | Sanitizado: 'PENAROL'",
+      "      └─ ✅ MATCH EXACTO: 'PENAROL' ──> 'PENAROL' | Final: 'PENAROL_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'PENAROL_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "METZ_BAJA",
-      "monto": 2000.0,
+      "jugada": "PENAROL_ALTA",
+      "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 7,
-    "raw": "[1:51 p.m., 23/10/2026] Deportes: papito",
-    "tipo": "CLIENTE",
+    "raw": "Penarol",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'PAPITO'"
+      "   🔍 Normalizando: 'PENAROL'",
+      "      ├─ Nombre extraído: 'PENAROL' | Sanitizado: 'PENAROL'",
+      "      └─ ✅ MATCH EXACTO: 'PENAROL' ──> 'PENAROL' | Final: 'PENAROL'",
+      "📊 RESULTADO FINAL -> Jugada: 'PENAROL' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "PAPITO",
+      "jugada": "PENAROL",
       "monto": "",
-      "linea": ""
+      "linea": "0.0"
     }
   },
   {
     "fila": 8,
-    "raw": "tripleta 2000",
-    "tipo": "NORMALIZADO",
+    "raw": "Progreso alta",
+    "tipo": "ADVERTENCIA",
     "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 2000.0 | Línea: nan"
+      "   🔍 Normalizando: 'PROGRESO_ALTA'",
+      "      ├─ Nombre extraído: 'PROGRESO' | Sanitizado: 'PROGRESO'",
+      "      └─ ⚠️ NO RECONOCIDO (67% < Umbral 70%). Mejor intento: 'PRESTON'",
+      "📊 RESULTADO FINAL -> Jugada: 'PROGRESO_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "PARLEY",
-      "monto": 2000.0,
-      "linea": ""
+      "jugada": "PROGRESO_ALTA",
+      "monto": "",
+      "linea": "0.0"
     }
   },
   {
     "fila": 9,
-    "raw": "toriño",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORIÑO'",
-      "      ├─ Nombre extraído: 'TORIÑO' | Sanitizado: 'TORINO'",
-      "      └─ ✅ MATCH EXACTO: 'TORINO' ──> 'TORINO' | Final: 'TORINO'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORINO' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TORINO",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 10,
-    "raw": "Brest",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BREST'",
-      "      ├─ Nombre extraído: 'BREST' | Sanitizado: 'BREST'",
-      "      └─ 🎯 FUZZY MATCH (73%): Match 'BRAVES' ──> Oficial 'ATLANTA BRAVES' | Final: 'ATLANTA BRAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTA BRAVES' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLANTA BRAVES",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 11,
-    "raw": "granada",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'GRANADA'",
-      "      ├─ Nombre extraído: 'GRANADA' | Sanitizado: 'GRANADA'",
-      "      └─ ✅ MATCH EXACTO: 'GRANADA' ──> 'GRANADA' | Final: 'GRANADA'",
-      "📊 RESULTADO FINAL -> Jugada: 'GRANADA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "GRANADA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 12,
-    "raw": "[1:54 p.m., 23/10/2026] Deportes: Danley",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
-    ],
-    "resultado": {
-      "jugada": "DANLEY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 13,
-    "raw": "Quinteta 1500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 1500.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 1500.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 14,
-    "raw": "Nice alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'NICE_ALTA'",
-      "      ├─ Nombre extraído: 'NICE' | Sanitizado: 'NICE'",
-      "      └─ ✅ MATCH EXACTO: 'NICE' ──> 'NICE' | Final: 'NICE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'NICE_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NICE_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 15,
-    "raw": "Torino alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORINO_ALTA'",
-      "      ├─ Nombre extraído: 'TORINO' | Sanitizado: 'TORINO'",
-      "      └─ ✅ MATCH EXACTO: 'TORINO' ──> 'TORINO' | Final: 'TORINO_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORINO_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TORINO_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 16,
-    "raw": "Vicenza alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'VICENZA_ALTA'",
-      "      ├─ Nombre extraído: 'VICENZA' | Sanitizado: 'VICENZA'",
-      "      └─ ✅ MATCH EXACTO: 'VICENZA' ──> 'VICENZA' | Final: 'VICENZA_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'VICENZA_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "VICENZA_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 17,
-    "raw": "Málaga alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MÁLAGA_ALTA'",
-      "      ├─ Nombre extraído: 'MÁLAGA' | Sanitizado: 'MALAGA'",
-      "      └─ ✅ MATCH EXACTO: 'MALAGA' ──> 'MALAGA' | Final: 'MALAGA_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MALAGA_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MALAGA_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 18,
-    "raw": "Marítimo alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MARÍTIMO_ALTA'",
-      "      ├─ Nombre extraído: 'MARÍTIMO' | Sanitizado: 'MARITIMO'",
-      "      └─ ✅ MATCH EXACTO: 'MARITIMO' ──> 'MARITIMO' | Final: 'MARITIMO_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MARITIMO_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MARITIMO_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 19,
-    "raw": "[1:56 p.m., 23/10/2026] Deportes: Reinier",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'REINIER'"
-    ],
-    "resultado": {
-      "jugada": "REINIER",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 20,
-    "raw": "Stutgart 5000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'STUTGART'",
-      "      ├─ Nombre extraído: 'STUTGART' | Sanitizado: 'STUTGART'",
-      "      └─ 🎯 FUZZY MATCH (94%): Match 'STUTTGART' ──> Oficial 'STUTTGART' | Final: 'STUTTGART'",
-      "📊 RESULTADO FINAL -> Jugada: 'STUTTGART' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "STUTTGART",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 21,
-    "raw": "Grenoble 3000",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'GRENOBLE'",
-      "      ├─ Nombre extraído: 'GRENOBLE' | Sanitizado: 'GRENOBLE'",
-      "      └─ ⚠️ NO RECONOCIDO (67% < Umbral 70%). Mejor intento: 'GRENOBLE FOOT 38'",
-      "📊 RESULTADO FINAL -> Jugada: 'GRENOBLE' | Monto: 3000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "GRENOBLE",
-      "monto": 3000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 22,
-    "raw": "[2:02 p.m., 23/10/2026] Deportes: Aballe",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ABALLE'"
-    ],
-    "resultado": {
-      "jugada": "ABALLE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 23,
-    "raw": "Alavés 6000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ALAVÉS'",
-      "      ├─ Nombre extraído: 'ALAVÉS' | Sanitizado: 'ALAVES'",
-      "      └─ ✅ MATCH EXACTO: 'ALAVES' ──> 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES' | Monto: 6000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "DEPORTIVO ALAVES",
-      "monto": 6000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 24,
-    "raw": "[2:04 p.m., 23/10/2026] Deportes: Reinier",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'REINIER'"
-    ],
-    "resultado": {
-      "jugada": "REINIER",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 25,
-    "raw": "Caernafon 3000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'CAERNAFON'",
-      "      ├─ Nombre extraído: 'CAERNAFON' | Sanitizado: 'CAERNAFON'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'CAERNARFON TOWN' ──> Oficial 'CAERNARFON TOWN' | Final: 'CAERNARFON TOWN'",
-      "📊 RESULTADO FINAL -> Jugada: 'CAERNARFON TOWN' | Monto: 3000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CAERNARFON TOWN",
-      "monto": 3000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 26,
-    "raw": "[2:06 p.m., 23/10/2026] Deportes: Reinier",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'REINIER'"
-    ],
-    "resultado": {
-      "jugada": "REINIER",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 27,
-    "raw": "Deportivo alaves 3000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'DEPORTIVO_ALAVES'",
-      "      ├─ Nombre extraído: 'DEPORTIVO ALAVES' | Sanitizado: 'DEPORTIVO ALAVES'",
-      "      └─ ✅ MATCH EXACTO: 'DEPORTIVO ALAVES' ──> 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES' | Monto: 3000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "DEPORTIVO ALAVES",
-      "monto": 3000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 28,
-    "raw": "[2:10 p.m., 23/10/2026] Deportes: Pindi fútbol",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'PINDI FÚTBOL'"
-    ],
-    "resultado": {
-      "jugada": "PINDI FÚTBOL",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 29,
-    "raw": "Granada alta 4000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'GRANADA_ALTA'",
-      "      ├─ Nombre extraído: 'GRANADA' | Sanitizado: 'GRANADA'",
-      "      └─ ✅ MATCH EXACTO: 'GRANADA' ──> 'GRANADA' | Final: 'GRANADA_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'GRANADA_ALTA' | Monto: 4000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "GRANADA_ALTA",
-      "monto": 4000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 30,
-    "raw": "[2:11 p.m., 23/10/2026] Deportes: Pindi fútbol",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'PINDI FÚTBOL'"
-    ],
-    "resultado": {
-      "jugada": "PINDI FÚTBOL",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 31,
-    "raw": "Málaga alta 3000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MÁLAGA_ALTA'",
-      "      ├─ Nombre extraído: 'MÁLAGA' | Sanitizado: 'MALAGA'",
-      "      └─ ✅ MATCH EXACTO: 'MALAGA' ──> 'MALAGA' | Final: 'MALAGA_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MALAGA_ALTA' | Monto: 3000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MALAGA_ALTA",
-      "monto": 3000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 32,
-    "raw": "[2:15 p.m., 23/10/2026] Deportes: Jose cesar",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JOSE CESAR'"
-    ],
-    "resultado": {
-      "jugada": "JOSE CESAR",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 33,
-    "raw": "Notigan forest alta 2 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'NOTIGAN_FOREST_ALTA'",
-      "      ├─ Nombre extraído: 'NOTIGAN FOREST' | Sanitizado: 'NOTIGAN FOREST'",
-      "      └─ 🎯 FUZZY MATCH (84%): Match 'NOTTINGHAM FOREST' ──> Oficial 'NOTTINGHAM FOREST' | Final: 'NOTTINGHAM FOREST_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'NOTTINGHAM FOREST_ALTA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NOTTINGHAM FOREST_ALTA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 34,
-    "raw": "[2:15 p.m., 23/10/2026] Deportes: Jose cesar",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JOSE CESAR'"
-    ],
-    "resultado": {
-      "jugada": "JOSE CESAR",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 35,
-    "raw": "Torino alta 2 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORINO_ALTA'",
-      "      ├─ Nombre extraído: 'TORINO' | Sanitizado: 'TORINO'",
-      "      └─ ✅ MATCH EXACTO: 'TORINO' ──> 'TORINO' | Final: 'TORINO_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORINO_ALTA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TORINO_ALTA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 36,
-    "raw": "[2:15 p.m., 23/10/2026] Deportes: Jose cesar",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JOSE CESAR'"
-    ],
-    "resultado": {
-      "jugada": "JOSE CESAR",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 37,
-    "raw": "Brest alta 1400",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BREST_ALTA'",
-      "      ├─ Nombre extraído: 'BREST' | Sanitizado: 'BREST'",
-      "      └─ 🎯 FUZZY MATCH (73%): Match 'BRAVES' ──> Oficial 'ATLANTA BRAVES' | Final: 'ATLANTA BRAVES_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTA BRAVES_ALTA' | Monto: 1400.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLANTA BRAVES_ALTA",
-      "monto": 1400.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 38,
-    "raw": "[2:16 p.m., 23/10/2026] Deportes: Danley",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
-    ],
-    "resultado": {
-      "jugada": "DANLEY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 39,
-    "raw": "Quinteta 500",
+    "raw": "Tripleta 500",
     "tipo": "NORMALIZADO",
     "detalles": [
       "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 500.0 | Línea: nan"
@@ -541,371 +135,755 @@
     }
   },
   {
-    "fila": 40,
-    "raw": "Holiwell",
-    "tipo": "NORMALIZADO",
+    "fila": 10,
+    "raw": "Lyonnes w",
+    "tipo": "ADVERTENCIA",
     "detalles": [
-      "   🔍 Normalizando: 'HOLIWELL'",
-      "      ├─ Nombre extraído: 'HOLIWELL' | Sanitizado: 'HOLIWELL'",
-      "      └─ 🎯 FUZZY MATCH (88%): Match 'HOLYWELL' ──> Oficial 'HOLYWELL' | Final: 'HOLYWELL'",
-      "📊 RESULTADO FINAL -> Jugada: 'HOLYWELL' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'LYONNES_W'",
+      "      ├─ Nombre extraído: 'LYONNES W' | Sanitizado: 'LYONNES W'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'LYON'",
+      "📊 RESULTADO FINAL -> Jugada: 'LYONNES_W' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "HOLYWELL",
+      "jugada": "LYONNES_W",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 41,
-    "raw": "Briton ferry",
+    "fila": 11,
+    "raw": "Peñarol",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'BRITON_FERRY'",
-      "      ├─ Nombre extraído: 'BRITON FERRY' | Sanitizado: 'BRITON FERRY'",
-      "      └─ ✅ MATCH EXACTO: 'BRITON FERRY' ──> 'BRITON FERRY' | Final: 'BRITON FERRY'",
-      "📊 RESULTADO FINAL -> Jugada: 'BRITON FERRY' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'PEÑAROL'",
+      "      ├─ Nombre extraído: 'PEÑAROL' | Sanitizado: 'PENAROL'",
+      "      └─ ✅ MATCH EXACTO: 'PENAROL' ──> 'PENAROL' | Final: 'PENAROL'",
+      "📊 RESULTADO FINAL -> Jugada: 'PENAROL' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "BRITON FERRY",
+      "jugada": "PENAROL",
       "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 12,
+    "raw": "Peñarol alta",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PEÑAROL_ALTA'",
+      "      ├─ Nombre extraído: 'PEÑAROL' | Sanitizado: 'PENAROL'",
+      "      └─ ✅ MATCH EXACTO: 'PENAROL' ──> 'PENAROL' | Final: 'PENAROL_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'PENAROL_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PENAROL_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 13,
+    "raw": "[12:13 p.m., 19/11/2026] Deportes: Ale",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
+    ],
+    "resultado": {
+      "jugada": "ALE",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 14,
+    "raw": "Bayer munich W 50000",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'BAYER_MUNICH_W'",
+      "      ├─ Nombre extraído: 'BAYER MUNICH W' | Sanitizado: 'BAYER MUNICH W'",
+      "      └─ 🎯 FUZZY MATCH (89%): Match 'BAYERN MUNICH' ──> Oficial 'BAYERN MUNICH' | Final: 'BAYERN MUNICH'",
+      "📊 RESULTADO FINAL -> Jugada: 'BAYERN MUNICH' | Monto: 50000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "BAYERN MUNICH",
+      "monto": 50000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 15,
+    "raw": "[12:13 p.m., 19/11/2026] Deportes: Ale",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
+    ],
+    "resultado": {
+      "jugada": "ALE",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 16,
+    "raw": "Bayer munich W 50000 alta",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'BAYER_MUNICH_W_ALTA'",
+      "      ├─ Nombre extraído: 'BAYER MUNICH W' | Sanitizado: 'BAYER MUNICH W'",
+      "      └─ 🎯 FUZZY MATCH (89%): Match 'BAYERN MUNICH' ──> Oficial 'BAYERN MUNICH' | Final: 'BAYERN MUNICH_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'BAYERN MUNICH_ALTA' | Monto: 50000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "BAYERN MUNICH_ALTA",
+      "monto": 50000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 17,
+    "raw": "[12:20 p.m., 19/11/2026] Deportes: Alberto JC",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
+    ],
+    "resultado": {
+      "jugada": "ALBERTO JC",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 18,
+    "raw": "París fc W alta 500",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PARÍS_FC_W_ALTA'",
+      "      ├─ Nombre extraído: 'PARÍS FC W' | Sanitizado: 'PARIS FC W'",
+      "      └─ 🎯 FUZZY MATCH (89%): Match 'PARIS FC' ──> Oficial 'PARIS FC' | Final: 'PARIS FC_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'PARIS FC_ALTA' | Monto: 500.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PARIS FC_ALTA",
+      "monto": 500.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 19,
+    "raw": "[12:20 p.m., 19/11/2026] Deportes: Alex papa",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALEX PAPA'"
+    ],
+    "resultado": {
+      "jugada": "ALEX PAPA",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 20,
+    "raw": "Bayer Múnich W 20000",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'BAYER_MÚNICH_W'",
+      "      ├─ Nombre extraído: 'BAYER MÚNICH W' | Sanitizado: 'BAYER MUNICH W'",
+      "      └─ 🎯 FUZZY MATCH (89%): Match 'BAYERN MUNICH' ──> Oficial 'BAYERN MUNICH' | Final: 'BAYERN MUNICH'",
+      "📊 RESULTADO FINAL -> Jugada: 'BAYERN MUNICH' | Monto: 20000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "BAYERN MUNICH",
+      "monto": 20000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 21,
+    "raw": "[12:20 p.m., 19/11/2026] Deportes: Alex papa",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALEX PAPA'"
+    ],
+    "resultado": {
+      "jugada": "ALEX PAPA",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 22,
+    "raw": "Bayer Múnich W 20000 alta",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'BAYER_MÚNICH_W_ALTA'",
+      "      ├─ Nombre extraído: 'BAYER MÚNICH W' | Sanitizado: 'BAYER MUNICH W'",
+      "      └─ 🎯 FUZZY MATCH (89%): Match 'BAYERN MUNICH' ──> Oficial 'BAYERN MUNICH' | Final: 'BAYERN MUNICH_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'BAYERN MUNICH_ALTA' | Monto: 20000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "BAYERN MUNICH_ALTA",
+      "monto": 20000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 23,
+    "raw": "[12:26 p.m., 19/11/2026] Deportes: Alberto JC",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
+    ],
+    "resultado": {
+      "jugada": "ALBERTO JC",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 24,
+    "raw": "Koge W 500",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'KOGE_W'",
+      "      ├─ Nombre extraído: 'KOGE W' | Sanitizado: 'KOGE W'",
+      "      └─ ✅ MATCH EXACTO: 'KOGE W' ──> 'KOGE W' | Final: 'KOGE W'",
+      "📊 RESULTADO FINAL -> Jugada: 'KOGE W' | Monto: 500.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "KOGE W",
+      "monto": 500.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 25,
+    "raw": "[12:41 p.m., 19/11/2026] Deportes: dariel",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'DARIEL'"
+    ],
+    "resultado": {
+      "jugada": "DARIEL",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 26,
+    "raw": "austria vienna w 1000",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'AUSTRIA_VIENNA_W'",
+      "      ├─ Nombre extraído: 'AUSTRIA VIENNA W' | Sanitizado: 'AUSTRIA VIENNA W'",
+      "      └─ ✅ MATCH EXACTO: 'AUSTRIA VIENNA W' ──> 'AUSTRIA VIENNA W' | Final: 'AUSTRIA VIENNA W'",
+      "📊 RESULTADO FINAL -> Jugada: 'AUSTRIA VIENNA W' | Monto: 1000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "AUSTRIA VIENNA W",
+      "monto": 1000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 27,
+    "raw": "[12:45 p.m., 19/11/2026] Deportes: Alberto JC",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
+    ],
+    "resultado": {
+      "jugada": "ALBERTO JC",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 28,
+    "raw": "Austria Vienna W 1000",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'AUSTRIA_VIENNA_W'",
+      "      ├─ Nombre extraído: 'AUSTRIA VIENNA W' | Sanitizado: 'AUSTRIA VIENNA W'",
+      "      └─ ✅ MATCH EXACTO: 'AUSTRIA VIENNA W' ──> 'AUSTRIA VIENNA W' | Final: 'AUSTRIA VIENNA W'",
+      "📊 RESULTADO FINAL -> Jugada: 'AUSTRIA VIENNA W' | Monto: 1000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "AUSTRIA VIENNA W",
+      "monto": 1000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 29,
+    "raw": "[12:47 p.m., 19/11/2026] Deportes: Wilser",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'WILSER'"
+    ],
+    "resultado": {
+      "jugada": "WILSER",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 30,
+    "raw": "⚽",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: '⚽'",
+      "      ├─ Nombre extraído: '⚽' | Sanitizado: ''",
+      "      └─ ⚠️ Nombre limpio vacío, se conserva original.",
+      "📊 RESULTADO FINAL -> Jugada: '⚽' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "⚽",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 31,
+    "raw": "Roma W baja 3000",
+    "tipo": "ADVERTENCIA",
+    "detalles": [
+      "   🔍 Normalizando: 'ROMA_W_BAJA'",
+      "      ├─ Nombre extraído: 'ROMA W' | Sanitizado: 'ROMA W'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'ROMANIA'",
+      "📊 RESULTADO FINAL -> Jugada: 'ROMA_W_BAJA' | Monto: 3000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "ROMA_W_BAJA",
+      "monto": 3000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 32,
+    "raw": "[1:02 p.m., 19/11/2026] Deportes: Wardy",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'WARDY'"
+    ],
+    "resultado": {
+      "jugada": "WARDY",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 33,
+    "raw": "Penarol 500 Fútbol",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PENAROL_FC'",
+      "      ├─ Nombre extraído: 'PENAROL FC' | Sanitizado: 'PENAROL FC'",
+      "      └─ 🎯 FUZZY MATCH (82%): Match 'PENAROL' ──> Oficial 'PENAROL' | Final: 'PENAROL'",
+      "📊 RESULTADO FINAL -> Jugada: 'PENAROL' | Monto: 500.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PENAROL",
+      "monto": 500.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 34,
+    "raw": "[1:02 p.m., 19/11/2026] Deportes: Wardy",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'WARDY'"
+    ],
+    "resultado": {
+      "jugada": "WARDY",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 35,
+    "raw": "City Torque 500 Fútbol",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'CITY_TORQUE_FC'",
+      "      ├─ Nombre extraído: 'CITY TORQUE FC' | Sanitizado: 'CITY TORQUE FC'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'CITY TORQUE' ──> Oficial 'CITY TORQUE' | Final: 'CITY TORQUE'",
+      "📊 RESULTADO FINAL -> Jugada: 'CITY TORQUE' | Monto: 500.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "CITY TORQUE",
+      "monto": 500.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 36,
+    "raw": "[2:38 p.m., 19/11/2026] Deportes: dariel",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'DARIEL'"
+    ],
+    "resultado": {
+      "jugada": "DARIEL",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 37,
+    "raw": "OL Lyonnes W 2000",
+    "tipo": "ADVERTENCIA",
+    "detalles": [
+      "   🔍 Normalizando: 'OL_LYONNES_W'",
+      "      ├─ Nombre extraído: 'OL LYONNES W' | Sanitizado: 'OL LYONNES W'",
+      "      └─ ⚠️ NO RECONOCIDO (60% < Umbral 70%). Mejor intento: 'OLYMPIQUE_LYONNAIS'",
+      "📊 RESULTADO FINAL -> Jugada: 'OL_LYONNES_W' | Monto: 2000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "OL_LYONNES_W",
+      "monto": 2000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 38,
+    "raw": "[2:44 p.m., 19/11/2026] Deportes: Ale",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
+    ],
+    "resultado": {
+      "jugada": "ALE",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 39,
+    "raw": "Arsenal.W 50000",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'ARSENAL.W'",
+      "      ├─ Nombre extraído: 'ARSENAL.W' | Sanitizado: 'ARSENAL W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'ARSENAL' ──> Oficial 'ARSENAL' | Final: 'ARSENAL'",
+      "📊 RESULTADO FINAL -> Jugada: 'ARSENAL' | Monto: 50000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "ARSENAL",
+      "monto": 50000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 40,
+    "raw": "[2:44 p.m., 19/11/2026] Deportes: Ale",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
+    ],
+    "resultado": {
+      "jugada": "ALE",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 41,
+    "raw": "Arsenal W 50000 baja",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'ARSENAL_W_BAJA'",
+      "      ├─ Nombre extraído: 'ARSENAL W' | Sanitizado: 'ARSENAL W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'ARSENAL' ──> Oficial 'ARSENAL' | Final: 'ARSENAL_BAJA'",
+      "📊 RESULTADO FINAL -> Jugada: 'ARSENAL_BAJA' | Monto: 50000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "ARSENAL_BAJA",
+      "monto": 50000.0,
       "linea": "0.0"
     }
   },
   {
     "fila": 42,
-    "raw": "Mochengladbach",
-    "tipo": "NORMALIZADO",
+    "raw": "[2:44 p.m., 19/11/2026] Deportes: Alex papa",
+    "tipo": "CLIENTE",
     "detalles": [
-      "   🔍 Normalizando: 'MOCHENGLADBACH'",
-      "      ├─ Nombre extraído: 'MOCHENGLADBACH' | Sanitizado: 'MOCHENGLADBACH'",
-      "      └─ 🎯 FUZZY MATCH (97%): Match 'MONCHENGLADBACH' ──> Oficial 'MONCHENGLADBACH' | Final: 'MONCHENGLADBACH'",
-      "📊 RESULTADO FINAL -> Jugada: 'MONCHENGLADBACH' | Monto: nan | Línea: 0.0"
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALEX PAPA'"
     ],
     "resultado": {
-      "jugada": "MONCHENGLADBACH",
+      "jugada": "ALEX PAPA",
       "monto": "",
-      "linea": "0.0"
+      "linea": ""
     }
   },
   {
     "fila": 43,
-    "raw": "Sligo rovers",
+    "raw": "Arsenal W 20000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'SLIGO_ROVERS'",
-      "      ├─ Nombre extraído: 'SLIGO ROVERS' | Sanitizado: 'SLIGO ROVERS'",
-      "      └─ ✅ MATCH EXACTO: 'SLIGO ROVERS' ──> 'SLIGO ROVERS' | Final: 'SLIGO ROVERS'",
-      "📊 RESULTADO FINAL -> Jugada: 'SLIGO ROVERS' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'ARSENAL_W'",
+      "      ├─ Nombre extraído: 'ARSENAL W' | Sanitizado: 'ARSENAL W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'ARSENAL' ──> Oficial 'ARSENAL' | Final: 'ARSENAL'",
+      "📊 RESULTADO FINAL -> Jugada: 'ARSENAL' | Monto: 20000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "SLIGO ROVERS",
-      "monto": "",
+      "jugada": "ARSENAL",
+      "monto": 20000.0,
       "linea": "0.0"
     }
   },
   {
     "fila": 44,
-    "raw": "Granada alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'GRANADA_ALTA'",
-      "      ├─ Nombre extraído: 'GRANADA' | Sanitizado: 'GRANADA'",
-      "      └─ ✅ MATCH EXACTO: 'GRANADA' ──> 'GRANADA' | Final: 'GRANADA_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'GRANADA_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "GRANADA_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 45,
-    "raw": "[2:18 p.m., 23/10/2026] Deportes: Emilio",
+    "raw": "[2:44 p.m., 19/11/2026] Deportes: Alex papa",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALEX PAPA'"
     ],
     "resultado": {
-      "jugada": "EMILIO",
+      "jugada": "ALEX PAPA",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 46,
-    "raw": "Tripleta  1000",
+    "fila": 45,
+    "raw": "Arsenal W 20000 baja",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 1000.0 | Línea: nan"
+      "   🔍 Normalizando: 'ARSENAL_W_BAJA'",
+      "      ├─ Nombre extraído: 'ARSENAL W' | Sanitizado: 'ARSENAL W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'ARSENAL' ──> Oficial 'ARSENAL' | Final: 'ARSENAL_BAJA'",
+      "📊 RESULTADO FINAL -> Jugada: 'ARSENAL_BAJA' | Monto: 20000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "PARLEY",
-      "monto": 1000.0,
+      "jugada": "ARSENAL_BAJA",
+      "monto": 20000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 46,
+    "raw": "[2:48 p.m., 19/11/2026] Deportes: Alberto JC",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
+    ],
+    "resultado": {
+      "jugada": "ALBERTO JC",
+      "monto": "",
       "linea": ""
     }
   },
   {
     "fila": 47,
-    "raw": "Stugart baja fútbol",
+    "raw": "Tripleta 500",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'STUGART_FC_BAJA'",
-      "      ├─ Nombre extraído: 'STUGART FC' | Sanitizado: 'STUGART FC'",
-      "      └─ 🎯 FUZZY MATCH (90%): Match 'STTUGAR_FC' ──> Oficial 'VFB STUTTGART' | Final: 'VFB STUTTGART_BAJA'",
-      "📊 RESULTADO FINAL -> Jugada: 'VFB STUTTGART_BAJA' | Monto: nan | Línea: 0.0"
+      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 500.0 | Línea: nan"
     ],
     "resultado": {
-      "jugada": "VFB STUTTGART_BAJA",
-      "monto": "",
-      "linea": "0.0"
+      "jugada": "PARLEY",
+      "monto": 500.0,
+      "linea": ""
     }
   },
   {
     "fila": 48,
-    "raw": "Empoli fútbol",
-    "tipo": "NORMALIZADO",
+    "raw": "Roma W",
+    "tipo": "ADVERTENCIA",
     "detalles": [
-      "   🔍 Normalizando: 'EMPOLI_FC'",
-      "      ├─ Nombre extraído: 'EMPOLI FC' | Sanitizado: 'EMPOLI FC'",
-      "      └─ ✅ MATCH EXACTO: 'EMPOLI FC' ──> 'EMPOLI FC' | Final: 'EMPOLI FC'",
-      "📊 RESULTADO FINAL -> Jugada: 'EMPOLI FC' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'ROMA_W'",
+      "      ├─ Nombre extraído: 'ROMA W' | Sanitizado: 'ROMA W'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'ROMANIA'",
+      "📊 RESULTADO FINAL -> Jugada: 'ROMA_W' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "EMPOLI FC",
+      "jugada": "ROMA_W",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 49,
-    "raw": "Alavés fútbol",
-    "tipo": "NORMALIZADO",
+    "raw": "Roma alta W",
+    "tipo": "ADVERTENCIA",
     "detalles": [
-      "   🔍 Normalizando: 'ALAVÉS_FC'",
-      "      ├─ Nombre extraído: 'ALAVÉS FC' | Sanitizado: 'ALAVES FC'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'ALAVES' ──> Oficial 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'ROMA_W_ALTA'",
+      "      ├─ Nombre extraído: 'ROMA W' | Sanitizado: 'ROMA W'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'ROMANIA'",
+      "📊 RESULTADO FINAL -> Jugada: 'ROMA_W_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "DEPORTIVO ALAVES",
+      "jugada": "ROMA_W_ALTA",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 50,
-    "raw": "[2:19 p.m., 23/10/2026] Deportes: Emilio",
-    "tipo": "CLIENTE",
+    "raw": "Arsenal W",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
+      "   🔍 Normalizando: 'ARSENAL_W'",
+      "      ├─ Nombre extraído: 'ARSENAL W' | Sanitizado: 'ARSENAL W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'ARSENAL' ──> Oficial 'ARSENAL' | Final: 'ARSENAL'",
+      "📊 RESULTADO FINAL -> Jugada: 'ARSENAL' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "EMILIO",
+      "jugada": "ARSENAL",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 51,
+    "raw": "[2:50 p.m., 19/11/2026] Deportes: Alberto JC",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
+    ],
+    "resultado": {
+      "jugada": "ALBERTO JC",
       "monto": "",
       "linea": ""
     }
   },
   {
     "fila": 52,
-    "raw": "Nice alta 2 mil",
-    "tipo": "NORMALIZADO",
+    "raw": "Roma W 690",
+    "tipo": "ADVERTENCIA",
     "detalles": [
-      "   🔍 Normalizando: 'NICE_ALTA'",
-      "      ├─ Nombre extraído: 'NICE' | Sanitizado: 'NICE'",
-      "      └─ ✅ MATCH EXACTO: 'NICE' ──> 'NICE' | Final: 'NICE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'NICE_ALTA' | Monto: 2000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'ROMA_W'",
+      "      ├─ Nombre extraído: 'ROMA W' | Sanitizado: 'ROMA W'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'ROMANIA'",
+      "📊 RESULTADO FINAL -> Jugada: 'ROMA_W' | Monto: 690.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "NICE_ALTA",
-      "monto": 2000.0,
+      "jugada": "ROMA_W",
+      "monto": 690.0,
       "linea": "0.0"
     }
   },
   {
     "fila": 53,
-    "raw": "[2:24 p.m., 23/10/2026] Deportes: Luisito fútbol",
+    "raw": "[2:57 p.m., 19/11/2026] Deportes: Alberto JC",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'LUISITO FÚTBOL'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
     ],
     "resultado": {
-      "jugada": "LUISITO FÚTBOL",
+      "jugada": "ALBERTO JC",
       "monto": "",
       "linea": ""
     }
   },
   {
     "fila": 54,
-    "raw": "Bohemians alta 5000",
+    "raw": "Arsenal W 1000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'BOHEMIANS_ALTA'",
-      "      ├─ Nombre extraído: 'BOHEMIANS' | Sanitizado: 'BOHEMIANS'",
-      "      └─ ✅ MATCH EXACTO: 'BOHEMIANS' ──> 'BOHEMIANS' | Final: 'BOHEMIANS_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOHEMIANS_ALTA' | Monto: 5000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'ARSENAL_W'",
+      "      ├─ Nombre extraído: 'ARSENAL W' | Sanitizado: 'ARSENAL W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'ARSENAL' ──> Oficial 'ARSENAL' | Final: 'ARSENAL'",
+      "📊 RESULTADO FINAL -> Jugada: 'ARSENAL' | Monto: 1000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "BOHEMIANS_ALTA",
-      "monto": 5000.0,
+      "jugada": "ARSENAL",
+      "monto": 1000.0,
       "linea": "0.0"
     }
   },
   {
     "fila": 55,
-    "raw": "Tripleta de 1700",
-    "tipo": "NORMALIZADO",
+    "raw": "[3:01 p.m., 19/11/2026] Deportes: Wilser",
+    "tipo": "CLIENTE",
     "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 1700.0 | Línea: nan"
+      "👤 ENCABEZADO DETECTADO: Jugador 'WILSER'"
     ],
     "resultado": {
-      "jugada": "PARLEY",
-      "monto": 1700.0,
+      "jugada": "WILSER",
+      "monto": "",
       "linea": ""
     }
   },
   {
     "fila": 56,
-    "raw": "Bohemians",
+    "raw": "⚽",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'BOHEMIANS'",
-      "      ├─ Nombre extraído: 'BOHEMIANS' | Sanitizado: 'BOHEMIANS'",
-      "      └─ ✅ MATCH EXACTO: 'BOHEMIANS' ──> 'BOHEMIANS' | Final: 'BOHEMIANS'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOHEMIANS' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: '⚽'",
+      "      ├─ Nombre extraído: '⚽' | Sanitizado: ''",
+      "      └─ ⚠️ Nombre limpio vacío, se conserva original.",
+      "📊 RESULTADO FINAL -> Jugada: '⚽' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "BOHEMIANS",
+      "jugada": "⚽",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 57,
-    "raw": "Bohemians alta",
+    "raw": "Benfica W 3000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'BOHEMIANS_ALTA'",
-      "      ├─ Nombre extraído: 'BOHEMIANS' | Sanitizado: 'BOHEMIANS'",
-      "      └─ ✅ MATCH EXACTO: 'BOHEMIANS' ──> 'BOHEMIANS' | Final: 'BOHEMIANS_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOHEMIANS_ALTA' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'BENFICA_W'",
+      "      ├─ Nombre extraído: 'BENFICA W' | Sanitizado: 'BENFICA W'",
+      "      └─ 🎯 FUZZY MATCH (88%): Match 'BENFICA' ──> Oficial 'BENFICA' | Final: 'BENFICA'",
+      "📊 RESULTADO FINAL -> Jugada: 'BENFICA' | Monto: 3000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "BOHEMIANS_ALTA",
-      "monto": "",
+      "jugada": "BENFICA",
+      "monto": 3000.0,
       "linea": "0.0"
     }
   },
   {
     "fila": 58,
-    "raw": "St Patrick S Ath",
-    "tipo": "NORMALIZADO",
+    "raw": "[5:15 p.m., 19/11/2026] Deportes: Wardy",
+    "tipo": "CLIENTE",
     "detalles": [
-      "   🔍 Normalizando: 'ST_PATRICK_S_ATH'",
-      "      ├─ Nombre extraído: 'ST PATRICK S ATH' | Sanitizado: 'ST PATRICK S ATH'",
-      "      └─ 🎯 FUZZY MATCH (100%): Match 'ST. PATRICK'S ATH.' ──> Oficial 'ST. PATRICK'S ATH.' | Final: 'ST. PATRICK'S ATH.'",
-      "📊 RESULTADO FINAL -> Jugada: 'ST. PATRICK'S ATH.' | Monto: nan | Línea: 0.0"
+      "👤 ENCABEZADO DETECTADO: Jugador 'WARDY'"
     ],
     "resultado": {
-      "jugada": "ST. PATRICK'S ATH.",
+      "jugada": "WARDY",
       "monto": "",
-      "linea": "0.0"
+      "linea": ""
     }
   },
   {
     "fila": 59,
-    "raw": "St Patrick S Ath alta",
+    "raw": "Internacional 500 Fútbol",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'ST_PATRICK_S_ATH_ALTA'",
-      "      ├─ Nombre extraído: 'ST PATRICK S ATH' | Sanitizado: 'ST PATRICK S ATH'",
-      "      └─ 🎯 FUZZY MATCH (100%): Match 'ST. PATRICK'S ATH.' ──> Oficial 'ST. PATRICK'S ATH.' | Final: 'ST. PATRICK'S ATH._ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'ST. PATRICK'S ATH._ALTA' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'INTERNACIONAL_FC'",
+      "      ├─ Nombre extraído: 'INTERNACIONAL FC' | Sanitizado: 'INTERNACIONAL FC'",
+      "      └─ 🎯 FUZZY MATCH (90%): Match 'INTERNACIONAL' ──> Oficial 'INTERNACIONAL' | Final: 'INTERNACIONAL'",
+      "📊 RESULTADO FINAL -> Jugada: 'INTERNACIONAL' | Monto: 500.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "ST. PATRICK'S ATH._ALTA",
-      "monto": "",
+      "jugada": "INTERNACIONAL",
+      "monto": 500.0,
       "linea": "0.0"
     }
   },
   {
     "fila": 60,
-    "raw": "[2:24 p.m., 23/10/2026] Deportes: Lester",
+    "raw": "[6:32 p.m., 19/11/2026] Deportes: Danley",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'LESTER'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
     ],
     "resultado": {
-      "jugada": "LESTER",
+      "jugada": "DANLEY",
       "monto": "",
       "linea": ""
     }
   },
   {
     "fila": 61,
-    "raw": "Deportivo alaves 8 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'DEPORTIVO_ALAVES'",
-      "      ├─ Nombre extraído: 'DEPORTIVO ALAVES' | Sanitizado: 'DEPORTIVO ALAVES'",
-      "      └─ ✅ MATCH EXACTO: 'DEPORTIVO ALAVES' ──> 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES' | Monto: 8000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "DEPORTIVO ALAVES",
-      "monto": 8000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 62,
-    "raw": "Ipswich 8 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'IPSWICH'",
-      "      ├─ Nombre extraído: 'IPSWICH' | Sanitizado: 'IPSWICH'",
-      "      └─ ✅ MATCH EXACTO: 'IPSWICH' ──> 'IPSWICH' | Final: 'IPSWICH'",
-      "📊 RESULTADO FINAL -> Jugada: 'IPSWICH' | Monto: 8000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "IPSWICH",
-      "monto": 8000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 63,
-    "raw": "[2:28 p.m., 23/10/2026] Deportes: Luisito fútbol",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'LUISITO FÚTBOL'"
-    ],
-    "resultado": {
-      "jugada": "LUISITO FÚTBOL",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 64,
-    "raw": "Shamrock rovers alta 5000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SHAMROCK_ROVERS_ALTA'",
-      "      ├─ Nombre extraído: 'SHAMROCK ROVERS' | Sanitizado: 'SHAMROCK ROVERS'",
-      "      └─ ✅ MATCH EXACTO: 'SHAMROCK ROVERS' ──> 'SHAMROCK ROVERS' | Final: 'SHAMROCK ROVERS_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'SHAMROCK ROVERS_ALTA' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SHAMROCK ROVERS_ALTA",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 65,
-    "raw": "Tripleta de 1000",
+    "raw": "Quinteta 1000",
     "tipo": "NORMALIZADO",
     "detalles": [
       "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 1000.0 | Línea: nan"
@@ -917,1340 +895,178 @@
     }
   },
   {
-    "fila": 66,
-    "raw": "Shamrock rovers",
+    "fila": 62,
+    "raw": "Memphis nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'SHAMROCK_ROVERS'",
-      "      ├─ Nombre extraído: 'SHAMROCK ROVERS' | Sanitizado: 'SHAMROCK ROVERS'",
-      "      └─ ✅ MATCH EXACTO: 'SHAMROCK ROVERS' ──> 'SHAMROCK ROVERS' | Final: 'SHAMROCK ROVERS'",
-      "📊 RESULTADO FINAL -> Jugada: 'SHAMROCK ROVERS' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'MEMPHIS'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "SHAMROCK ROVERS",
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 63,
+    "raw": "New York nba alta",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEW_YORK_ALTA'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 64,
+    "raw": "New York nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEW_YORK'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 65,
+    "raw": "Portland nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PORTLAND'",
+      "      ├─ Nombre extraído: 'PORTLAND' | Sanitizado: 'PORTLAND'",
+      "      └─ ✅ MATCH EXACTO: 'PORTLAND' ──> 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PORTLAND TRAIL BLAZERS",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 66,
+    "raw": "La clippers nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'LA_CLIPPERS'",
+      "      ├─ Nombre extraído: 'LA CLIPPERS' | Sanitizado: 'LA CLIPPERS'",
+      "      └─ ✅ MATCH EXACTO: 'LA CLIPPERS' ──> 'LA CLIPPERS' | Final: 'LA CLIPPERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'LA CLIPPERS' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "LA CLIPPERS",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 67,
-    "raw": "Shamrock rovers alta",
-    "tipo": "NORMALIZADO",
+    "raw": "[6:32 p.m., 19/11/2026] Deportes: Danley",
+    "tipo": "CLIENTE",
     "detalles": [
-      "   🔍 Normalizando: 'SHAMROCK_ROVERS_ALTA'",
-      "      ├─ Nombre extraído: 'SHAMROCK ROVERS' | Sanitizado: 'SHAMROCK ROVERS'",
-      "      └─ ✅ MATCH EXACTO: 'SHAMROCK ROVERS' ──> 'SHAMROCK ROVERS' | Final: 'SHAMROCK ROVERS_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'SHAMROCK ROVERS_ALTA' | Monto: nan | Línea: 0.0"
+      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
     ],
     "resultado": {
-      "jugada": "SHAMROCK ROVERS_ALTA",
+      "jugada": "DANLEY",
       "monto": "",
-      "linea": "0.0"
+      "linea": ""
     }
   },
   {
     "fila": 68,
-    "raw": "Bohemians",
+    "raw": "Cuarteta 850",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'BOHEMIANS'",
-      "      ├─ Nombre extraído: 'BOHEMIANS' | Sanitizado: 'BOHEMIANS'",
-      "      └─ ✅ MATCH EXACTO: 'BOHEMIANS' ──> 'BOHEMIANS' | Final: 'BOHEMIANS'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOHEMIANS' | Monto: nan | Línea: 0.0"
+      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 850.0 | Línea: nan"
     ],
     "resultado": {
-      "jugada": "BOHEMIANS",
-      "monto": "",
-      "linea": "0.0"
+      "jugada": "PARLEY",
+      "monto": 850.0,
+      "linea": ""
     }
   },
   {
     "fila": 69,
-    "raw": "Bohemians alta",
+    "raw": "Sao Paulo alta",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'BOHEMIANS_ALTA'",
-      "      ├─ Nombre extraído: 'BOHEMIANS' | Sanitizado: 'BOHEMIANS'",
-      "      └─ ✅ MATCH EXACTO: 'BOHEMIANS' ──> 'BOHEMIANS' | Final: 'BOHEMIANS_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOHEMIANS_ALTA' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'SAO_PAULO_ALTA'",
+      "      ├─ Nombre extraído: 'SAO PAULO' | Sanitizado: 'SAO PAULO'",
+      "      └─ ✅ MATCH EXACTO: 'SAO PAULO' ──> 'SAO PAULO' | Final: 'SAO PAULO_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'SAO PAULO_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "BOHEMIANS_ALTA",
+      "jugada": "SAO PAULO_ALTA",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 70,
-    "raw": "[2:31 p.m., 23/10/2026] Deportes: papito",
-    "tipo": "CLIENTE",
+    "raw": "San Antonio nba alta",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'PAPITO'"
+      "   🔍 Normalizando: 'SAN_ANTONIO_ALTA'",
+      "      ├─ Nombre extraído: 'SAN ANTONIO' | Sanitizado: 'SAN ANTONIO'",
+      "      └─ 🎯 FUZZY MATCH (79%): Match 'SAN ANTONIO SPURS' ──> Oficial 'SAN ANTONIO SPURS' | Final: 'SAN ANTONIO SPURS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'SAN ANTONIO SPURS_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "PAPITO",
+      "jugada": "SAN ANTONIO SPURS_ALTA",
       "monto": "",
-      "linea": ""
+      "linea": "0.0"
     }
   },
   {
     "fila": 71,
-    "raw": "tripleta 2000",
+    "raw": "Memphis nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 2000.0 | Línea: nan"
+      "   🔍 Normalizando: 'MEMPHIS'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "PARLEY",
-      "monto": 2000.0,
-      "linea": ""
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": "",
+      "linea": "0.0"
     }
   },
   {
     "fila": 72,
-    "raw": "Deportivo alavés",
+    "raw": "Portland nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'DEPORTIVO_ALAVÉS'",
-      "      ├─ Nombre extraído: 'DEPORTIVO ALAVÉS' | Sanitizado: 'DEPORTIVO ALAVES'",
-      "      └─ ✅ MATCH EXACTO: 'DEPORTIVO ALAVES' ──> 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'PORTLAND'",
+      "      ├─ Nombre extraído: 'PORTLAND' | Sanitizado: 'PORTLAND'",
+      "      └─ ✅ MATCH EXACTO: 'PORTLAND' ──> 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "DEPORTIVO ALAVES",
+      "jugada": "PORTLAND TRAIL BLAZERS",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
     "fila": 73,
-    "raw": "nottingham Forest",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'NOTTINGHAM_FOREST'",
-      "      ├─ Nombre extraído: 'NOTTINGHAM FOREST' | Sanitizado: 'NOTTINGHAM FOREST'",
-      "      └─ ✅ MATCH EXACTO: 'NOTTINGHAM FOREST' ──> 'NOTTINGHAM FOREST' | Final: 'NOTTINGHAM FOREST'",
-      "📊 RESULTADO FINAL -> Jugada: 'NOTTINGHAM FOREST' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NOTTINGHAM FOREST",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 74,
-    "raw": "nottingham Forest alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'NOTTINGHAM_FOREST_ALTA'",
-      "      ├─ Nombre extraído: 'NOTTINGHAM FOREST' | Sanitizado: 'NOTTINGHAM FOREST'",
-      "      └─ ✅ MATCH EXACTO: 'NOTTINGHAM FOREST' ──> 'NOTTINGHAM FOREST' | Final: 'NOTTINGHAM FOREST_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'NOTTINGHAM FOREST_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NOTTINGHAM FOREST_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 75,
-    "raw": "[2:34 p.m., 23/10/2026] Deportes: Danley",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
-    ],
-    "resultado": {
-      "jugada": "DANLEY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 76,
-    "raw": "Quinteto 1500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 1500.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 1500.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 77,
-    "raw": "Torino alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORINO_ALTA'",
-      "      ├─ Nombre extraído: 'TORINO' | Sanitizado: 'TORINO'",
-      "      └─ ✅ MATCH EXACTO: 'TORINO' ──> 'TORINO' | Final: 'TORINO_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORINO_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TORINO_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 78,
-    "raw": "Cardiff Mu alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'CARDIFF_MU_ALTA'",
-      "      ├─ Nombre extraído: 'CARDIFF MU' | Sanitizado: 'CARDIFF MU'",
-      "      └─ ✅ MATCH EXACTO: 'CARDIFF MU' ──> 'CARDIFF MU' | Final: 'CARDIFF MU_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'CARDIFF MU_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CARDIFF MU_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 79,
-    "raw": "Bolton alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BOLTON_ALTA'",
-      "      ├─ Nombre extraído: 'BOLTON' | Sanitizado: 'BOLTON'",
-      "      └─ ✅ MATCH EXACTO: 'BOLTON' ──> 'BOLTON' | Final: 'BOLTON_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOLTON_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "BOLTON_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 80,
-    "raw": "Marítimo alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MARÍTIMO_ALTA'",
-      "      ├─ Nombre extraído: 'MARÍTIMO' | Sanitizado: 'MARITIMO'",
-      "      └─ ✅ MATCH EXACTO: 'MARITIMO' ──> 'MARITIMO' | Final: 'MARITIMO_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MARITIMO_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MARITIMO_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 81,
-    "raw": "Waterford alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'WATERFORD_ALTA'",
-      "      ├─ Nombre extraído: 'WATERFORD' | Sanitizado: 'WATERFORD'",
-      "      └─ ✅ MATCH EXACTO: 'WATERFORD' ──> 'WATERFORD' | Final: 'WATERFORD_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'WATERFORD_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "WATERFORD_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 82,
-    "raw": "Universidad Católica alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'UNIVERSIDAD_CATÓLICA_ALTA'",
-      "      ├─ Nombre extraído: 'UNIVERSIDAD CATÓLICA' | Sanitizado: 'UNIVERSIDAD CATOLICA'",
-      "      └─ ✅ MATCH EXACTO: 'UNIVERSIDAD CATOLICA' ──> 'UNIVERSIDAD CATOLICA' | Final: 'UNIVERSIDAD CATOLICA_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'UNIVERSIDAD CATOLICA_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "UNIVERSIDAD CATOLICA_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 83,
-    "raw": "Cardiff Mu alta 2000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'CARDIFF_MU_ALTA'",
-      "      ├─ Nombre extraído: 'CARDIFF MU' | Sanitizado: 'CARDIFF MU'",
-      "      └─ ✅ MATCH EXACTO: 'CARDIFF MU' ──> 'CARDIFF MU' | Final: 'CARDIFF MU_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'CARDIFF MU_ALTA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CARDIFF MU_ALTA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 84,
-    "raw": "[2:35 p.m., 23/10/2026] Deportes: Carlitos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
-    ],
-    "resultado": {
-      "jugada": "CARLITOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 85,
-    "raw": "Torino 20mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORINO'",
-      "      ├─ Nombre extraído: 'TORINO' | Sanitizado: 'TORINO'",
-      "      └─ ✅ MATCH EXACTO: 'TORINO' ──> 'TORINO' | Final: 'TORINO'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORINO' | Monto: 20000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TORINO",
-      "monto": 20000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 86,
-    "raw": "[2:37 p.m., 23/10/2026] Deportes: Carlitos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
-    ],
-    "resultado": {
-      "jugada": "CARLITOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 87,
-    "raw": "Nottingham forest 20mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'NOTTINGHAM_FOREST'",
-      "      ├─ Nombre extraído: 'NOTTINGHAM FOREST' | Sanitizado: 'NOTTINGHAM FOREST'",
-      "      └─ ✅ MATCH EXACTO: 'NOTTINGHAM FOREST' ──> 'NOTTINGHAM FOREST' | Final: 'NOTTINGHAM FOREST'",
-      "📊 RESULTADO FINAL -> Jugada: 'NOTTINGHAM FOREST' | Monto: 20000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NOTTINGHAM FOREST",
-      "monto": 20000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 88,
-    "raw": "[2:39 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 89,
-    "raw": "Alaves 50000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ALAVES'",
-      "      ├─ Nombre extraído: 'ALAVES' | Sanitizado: 'ALAVES'",
-      "      └─ ✅ MATCH EXACTO: 'ALAVES' ──> 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES' | Monto: 50000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "DEPORTIVO ALAVES",
-      "monto": 50000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 90,
-    "raw": "[2:39 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 91,
-    "raw": "Alaves 50000 alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ALAVES_ALTA'",
-      "      ├─ Nombre extraído: 'ALAVES' | Sanitizado: 'ALAVES'",
-      "      └─ ✅ MATCH EXACTO: 'ALAVES' ──> 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES_ALTA' | Monto: 50000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "DEPORTIVO ALAVES_ALTA",
-      "monto": 50000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 92,
-    "raw": "[2:41 p.m., 23/10/2026] Deportes: Carlitos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
-    ],
-    "resultado": {
-      "jugada": "CARLITOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 93,
-    "raw": "Bohemians 20mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BOHEMIANS'",
-      "      ├─ Nombre extraído: 'BOHEMIANS' | Sanitizado: 'BOHEMIANS'",
-      "      └─ ✅ MATCH EXACTO: 'BOHEMIANS' ──> 'BOHEMIANS' | Final: 'BOHEMIANS'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOHEMIANS' | Monto: 20000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "BOHEMIANS",
-      "monto": 20000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 94,
-    "raw": "[2:42 p.m., 23/10/2026] Deportes: Rolandito",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ROLANDITO'"
-    ],
-    "resultado": {
-      "jugada": "ROLANDITO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 95,
-    "raw": "Tripleta 5mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 5000.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 5000.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 96,
-    "raw": "Deportivos alavés",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'DEPORTIVOS_ALAVÉS'",
-      "      ├─ Nombre extraído: 'DEPORTIVOS ALAVÉS' | Sanitizado: 'DEPORTIVOS ALAVES'",
-      "      └─ 🎯 FUZZY MATCH (97%): Match 'DEPORTIVO ALAVES' ──> Oficial 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "DEPORTIVO ALAVES",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 97,
-    "raw": "Vitoria Guimaraes",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'VITORIA_GUIMARAES'",
-      "      ├─ Nombre extraído: 'VITORIA GUIMARAES' | Sanitizado: 'VITORIA GUIMARAES'",
-      "      └─ ✅ MATCH EXACTO: 'VITORIA GUIMARAES' ──> 'VITORIA GUIMARAES' | Final: 'VITORIA GUIMARAES'",
-      "📊 RESULTADO FINAL -> Jugada: 'VITORIA GUIMARAES' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "VITORIA GUIMARAES",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 98,
-    "raw": "Nottingham Forest",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'NOTTINGHAM_FOREST'",
-      "      ├─ Nombre extraído: 'NOTTINGHAM FOREST' | Sanitizado: 'NOTTINGHAM FOREST'",
-      "      └─ ✅ MATCH EXACTO: 'NOTTINGHAM FOREST' ──> 'NOTTINGHAM FOREST' | Final: 'NOTTINGHAM FOREST'",
-      "📊 RESULTADO FINAL -> Jugada: 'NOTTINGHAM FOREST' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NOTTINGHAM FOREST",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 99,
-    "raw": "[2:43 p.m., 23/10/2026] Deportes: Juan Carlos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JUAN CARLOS'"
-    ],
-    "resultado": {
-      "jugada": "JUAN CARLOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 100,
-    "raw": "Alavés alta 500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ALAVÉS_ALTA'",
-      "      ├─ Nombre extraído: 'ALAVÉS' | Sanitizado: 'ALAVES'",
-      "      └─ ✅ MATCH EXACTO: 'ALAVES' ──> 'DEPORTIVO ALAVES' | Final: 'DEPORTIVO ALAVES_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'DEPORTIVO ALAVES_ALTA' | Monto: 500.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "DEPORTIVO ALAVES_ALTA",
-      "monto": 500.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 101,
-    "raw": "[2:55 p.m., 23/10/2026] Deportes: Wardy",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'WARDY'"
-    ],
-    "resultado": {
-      "jugada": "WARDY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 102,
-    "raw": "Notthingahn Forest alta 500 Fútbol",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'NOTTHINGAHN_FOREST_FC_ALTA'",
-      "      ├─ Nombre extraído: 'NOTTHINGAHN FOREST FC' | Sanitizado: 'NOTTHINGAHN FOREST FC'",
-      "      └─ 🎯 FUZZY MATCH (79%): Match 'NOTTINGHAM FOREST' ──> Oficial 'NOTTINGHAM FOREST' | Final: 'NOTTINGHAM FOREST_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'NOTTINGHAM FOREST_ALTA' | Monto: 500.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NOTTINGHAM FOREST_ALTA",
-      "monto": 500.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 103,
-    "raw": "[3:05 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 104,
-    "raw": "Milwauke 50000 parejo mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKE' | Sanitizado: 'MILWAUKE'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 50000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 50000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 105,
-    "raw": "[3:05 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 106,
-    "raw": "Milwauke 50000 pa dar 1 media mlb",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKE_PA_DAR_MEDIA_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKE PA DAR MEDIA' | Sanitizado: 'MILWAUKE PA DAR MEDIA'",
-      "      └─ ⚠️ NO RECONOCIDO (65% < Umbral 70%). Mejor intento: 'TAMPA BAY PA DAR MEDIA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKE_PA_DAR_MEDIA_MLB' | Monto: 50000.0 | Línea: 1"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKE_PA_DAR_MEDIA_MLB",
-      "monto": 50000.0,
-      "linea": "1"
-    }
-  },
-  {
-    "fila": 107,
-    "raw": "[3:05 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 108,
-    "raw": "Milwauke 50000 alta mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKE_MLB_ALTA'",
-      "      ├─ Nombre extraído: 'MILWAUKE' | Sanitizado: 'MILWAUKE'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB_ALTA' | Monto: 50000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB_ALTA",
-      "monto": 50000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 109,
-    "raw": "[3:07 p.m., 23/10/2026] Deportes: Alex papa",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALEX PAPA'"
-    ],
-    "resultado": {
-      "jugada": "ALEX PAPA",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 110,
-    "raw": "Milwauke 20000 parejo mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKE' | Sanitizado: 'MILWAUKE'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 20000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 20000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 111,
-    "raw": "[3:07 p.m., 23/10/2026] Deportes: Alex papa",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALEX PAPA'"
-    ],
-    "resultado": {
-      "jugada": "ALEX PAPA",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 112,
-    "raw": "Milwauke 20000 pa dar 1media mlb",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKE_PA_DAR_MEDIA_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKE PA DAR MEDIA' | Sanitizado: 'MILWAUKE PA DAR MEDIA'",
-      "      └─ ⚠️ NO RECONOCIDO (65% < Umbral 70%). Mejor intento: 'TAMPA BAY PA DAR MEDIA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKE_PA_DAR_MEDIA_MLB' | Monto: 20000.0 | Línea: 1"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKE_PA_DAR_MEDIA_MLB",
-      "monto": 20000.0,
-      "linea": "1"
-    }
-  },
-  {
-    "fila": 113,
-    "raw": "[3:07 p.m., 23/10/2026] Deportes: Alex papa",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALEX PAPA'"
-    ],
-    "resultado": {
-      "jugada": "ALEX PAPA",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 114,
-    "raw": "Milwauke 20000 alta mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKE_MLB_ALTA'",
-      "      ├─ Nombre extraído: 'MILWAUKE' | Sanitizado: 'MILWAUKE'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB_ALTA' | Monto: 20000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB_ALTA",
-      "monto": 20000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 115,
-    "raw": "[3:31 p.m., 23/10/2026] Deportes: Wardy",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'WARDY'"
-    ],
-    "resultado": {
-      "jugada": "WARDY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 116,
-    "raw": "Milwaukee 500 RL NBA",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_NBA'",
-      "      ├─ Nombre extraído: 'MILWAUKEE NBA' | Sanitizado: 'MILWAUKEE NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (60% < Umbral 70%). Mejor intento: 'MILWOKE'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE_NBA' | Monto: 500.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE_NBA",
-      "monto": 500.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 117,
-    "raw": "[3:42 p.m., 23/10/2026] Deportes: Emilio",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
-    ],
-    "resultado": {
-      "jugada": "EMILIO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 119,
-    "raw": "Chicago baja 2 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'CHICAGO_BAJA'",
-      "      ├─ Nombre extraído: 'CHICAGO' | Sanitizado: 'CHICAGO'",
-      "      └─ ✅ MATCH EXACTO: 'CHICAGO' ──> 'CHICAGO' | Final: 'CHICAGO_BAJA'",
-      "📊 RESULTADO FINAL -> Jugada: 'CHICAGO_BAJA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CHICAGO_BAJA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 120,
-    "raw": "[3:50 p.m., 23/10/2026] Deportes: Juan Carlos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JUAN CARLOS'"
-    ],
-    "resultado": {
-      "jugada": "JUAN CARLOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 121,
-    "raw": "Chicago 500 ML NBA",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'CHICAGO_NBA'",
-      "      ├─ Nombre extraído: 'CHICAGO NBA' | Sanitizado: 'CHICAGO NBA'",
-      "      └─ 🎯 FUZZY MATCH (83%): Match 'NUEVA CHICAGO' ──> Oficial 'NUEVA CHICAGO' | Final: 'NUEVA CHICAGO'",
-      "📊 RESULTADO FINAL -> Jugada: 'NUEVA CHICAGO' | Monto: 500.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "NUEVA CHICAGO",
-      "monto": 500.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 122,
-    "raw": "[3:57 p.m., 23/10/2026] Deportes: Aballe",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ABALLE'"
-    ],
-    "resultado": {
-      "jugada": "ABALLE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 123,
-    "raw": "Milwaukee NBA ML 6000",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_NBA'",
-      "      ├─ Nombre extraído: 'MILWAUKEE NBA' | Sanitizado: 'MILWAUKEE NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (60% < Umbral 70%). Mejor intento: 'MILWOKE'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE_NBA' | Monto: 6000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE_NBA",
-      "monto": 6000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 124,
-    "raw": "[4:04 p.m., 23/10/2026] Deportes: Titi",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'TITI'"
-    ],
-    "resultado": {
-      "jugada": "TITI",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 126,
-    "raw": "Atlético Grau 2500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLÉTICO_GRAU'",
-      "      ├─ Nombre extraído: 'ATLÉTICO GRAU' | Sanitizado: 'ATLETICO GRAU'",
-      "      └─ ✅ MATCH EXACTO: 'ATLETICO GRAU' ──> 'ATLETICO GRAU' | Final: 'ATLETICO GRAU'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLETICO GRAU' | Monto: 2500.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLETICO GRAU",
-      "monto": 2500.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 127,
-    "raw": "Atlético Grau alta 2500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLÉTICO_GRAU_ALTA'",
-      "      ├─ Nombre extraído: 'ATLÉTICO GRAU' | Sanitizado: 'ATLETICO GRAU'",
-      "      └─ ✅ MATCH EXACTO: 'ATLETICO GRAU' ──> 'ATLETICO GRAU' | Final: 'ATLETICO GRAU_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLETICO GRAU_ALTA' | Monto: 2500.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLETICO GRAU_ALTA",
-      "monto": 2500.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 128,
-    "raw": "[4:20 p.m., 23/10/2026] Deportes: Titi",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'TITI'"
-    ],
-    "resultado": {
-      "jugada": "TITI",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 130,
-    "raw": "Independiente del  valle 5000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'INDEPENDIENTE_DEL_VALLE'",
-      "      ├─ Nombre extraído: 'INDEPENDIENTE DEL VALLE' | Sanitizado: 'INDEPENDIENTE DEL VALLE'",
-      "      └─ ✅ MATCH EXACTO: 'INDEPENDIENTE DEL VALLE' ──> 'INDEPENDIENTE DEL VALLE' | Final: 'INDEPENDIENTE DEL VALLE'",
-      "📊 RESULTADO FINAL -> Jugada: 'INDEPENDIENTE DEL VALLE' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "INDEPENDIENTE DEL VALLE",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 131,
-    "raw": "Independiente del valle alta 5000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'INDEPENDIENTE_DEL_VALLE_ALTA'",
-      "      ├─ Nombre extraído: 'INDEPENDIENTE DEL VALLE' | Sanitizado: 'INDEPENDIENTE DEL VALLE'",
-      "      └─ ✅ MATCH EXACTO: 'INDEPENDIENTE DEL VALLE' ──> 'INDEPENDIENTE DEL VALLE' | Final: 'INDEPENDIENTE DEL VALLE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'INDEPENDIENTE DEL VALLE_ALTA' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "INDEPENDIENTE DEL VALLE_ALTA",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 132,
-    "raw": "[4:22 p.m., 23/10/2026] Deportes: Danley",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
-    ],
-    "resultado": {
-      "jugada": "DANLEY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 133,
-    "raw": "Universidad Católica alta 2000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'UNIVERSIDAD_CATÓLICA_ALTA'",
-      "      ├─ Nombre extraído: 'UNIVERSIDAD CATÓLICA' | Sanitizado: 'UNIVERSIDAD CATOLICA'",
-      "      └─ ✅ MATCH EXACTO: 'UNIVERSIDAD CATOLICA' ──> 'UNIVERSIDAD CATOLICA' | Final: 'UNIVERSIDAD CATOLICA_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'UNIVERSIDAD CATOLICA_ALTA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "UNIVERSIDAD CATOLICA_ALTA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 134,
-    "raw": "[4:22 p.m., 23/10/2026] Deportes: Omar",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'OMAR'"
-    ],
-    "resultado": {
-      "jugada": "OMAR",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 135,
-    "raw": "Milwaukee 10 000 ml mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 10.0 | Línea: 000"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 10.0,
-      "linea": "000"
-    }
-  },
-  {
-    "fila": 136,
-    "raw": "Milwaukee 10 000 rl mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 10.0 | Línea: 000"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 10.0,
-      "linea": "000"
-    }
-  },
-  {
-    "fila": 137,
-    "raw": "[4:46 p.m., 23/10/2026] Deportes: Danley",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
-    ],
-    "resultado": {
-      "jugada": "DANLEY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 138,
-    "raw": "Cuarteto 2mil",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'CUARTETO'",
-      "      ├─ Nombre extraído: 'CUARTETO' | Sanitizado: 'CUARTETO'",
-      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'CHARLTON'",
-      "📊 RESULTADO FINAL -> Jugada: 'CUARTETO' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CUARTETO",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 139,
-    "raw": "Platense",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PLATENSE'",
-      "      ├─ Nombre extraído: 'PLATENSE' | Sanitizado: 'PLATENSE'",
-      "      └─ ✅ MATCH EXACTO: 'PLATENSE' ──> 'PLATENSE' | Final: 'PLATENSE'",
-      "📊 RESULTADO FINAL -> Jugada: 'PLATENSE' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PLATENSE",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 140,
-    "raw": "Platense alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PLATENSE_ALTA'",
-      "      ├─ Nombre extraído: 'PLATENSE' | Sanitizado: 'PLATENSE'",
-      "      └─ ✅ MATCH EXACTO: 'PLATENSE' ──> 'PLATENSE' | Final: 'PLATENSE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'PLATENSE_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PLATENSE_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 141,
-    "raw": "Sarmiento Junín",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SARMIENTO_JUNÍN'",
-      "      ├─ Nombre extraído: 'SARMIENTO JUNÍN' | Sanitizado: 'SARMIENTO JUNIN'",
-      "      └─ ✅ MATCH EXACTO: 'SARMIENTO JUNIN' ──> 'SARMIENTO JUNIN' | Final: 'SARMIENTO JUNIN'",
-      "📊 RESULTADO FINAL -> Jugada: 'SARMIENTO JUNIN' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SARMIENTO JUNIN",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 142,
-    "raw": "Sarmiento Junín alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SARMIENTO_JUNÍN_ALTA'",
-      "      ├─ Nombre extraído: 'SARMIENTO JUNÍN' | Sanitizado: 'SARMIENTO JUNIN'",
-      "      └─ ✅ MATCH EXACTO: 'SARMIENTO JUNIN' ──> 'SARMIENTO JUNIN' | Final: 'SARMIENTO JUNIN_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'SARMIENTO JUNIN_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SARMIENTO JUNIN_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 143,
-    "raw": "[4:48 p.m., 23/10/2026] Deportes: Emilio",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
-    ],
-    "resultado": {
-      "jugada": "EMILIO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 145,
-    "raw": "Sarmientos baja 2 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SARMIENTOS_BAJA'",
-      "      ├─ Nombre extraído: 'SARMIENTOS' | Sanitizado: 'SARMIENTOS'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'SANTOS' ──> Oficial 'SANTOS' | Final: 'SANTOS_BAJA'",
-      "📊 RESULTADO FINAL -> Jugada: 'SANTOS_BAJA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SANTOS_BAJA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 146,
-    "raw": "[4:57 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 147,
-    "raw": "Platense 50000 futbol.",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PLATENSE_FC.'",
-      "      ├─ Nombre extraído: 'PLATENSE FC.' | Sanitizado: 'PLATENSE FC'",
-      "      └─ 🎯 FUZZY MATCH (84%): Match 'PLATENSE' ──> Oficial 'PLATENSE' | Final: 'PLATENSE'",
-      "📊 RESULTADO FINAL -> Jugada: 'PLATENSE' | Monto: 50000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PLATENSE",
-      "monto": 50000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 148,
-    "raw": "[4:57 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 149,
-    "raw": "Platense 50000 alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PLATENSE_ALTA'",
-      "      ├─ Nombre extraído: 'PLATENSE' | Sanitizado: 'PLATENSE'",
-      "      └─ ✅ MATCH EXACTO: 'PLATENSE' ──> 'PLATENSE' | Final: 'PLATENSE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'PLATENSE_ALTA' | Monto: 50000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PLATENSE_ALTA",
-      "monto": 50000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 150,
-    "raw": "[5:01 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 151,
-    "raw": "Sarmiento junin 50000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SARMIENTO_JUNIN'",
-      "      ├─ Nombre extraído: 'SARMIENTO JUNIN' | Sanitizado: 'SARMIENTO JUNIN'",
-      "      └─ ✅ MATCH EXACTO: 'SARMIENTO JUNIN' ──> 'SARMIENTO JUNIN' | Final: 'SARMIENTO JUNIN'",
-      "📊 RESULTADO FINAL -> Jugada: 'SARMIENTO JUNIN' | Monto: 50000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SARMIENTO JUNIN",
-      "monto": 50000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 152,
-    "raw": "[5:01 p.m., 23/10/2026] Deportes: Ale",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ALE'"
-    ],
-    "resultado": {
-      "jugada": "ALE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 153,
-    "raw": "Sarmiento junin 50000 alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SARMIENTO_JUNIN_ALTA'",
-      "      ├─ Nombre extraído: 'SARMIENTO JUNIN' | Sanitizado: 'SARMIENTO JUNIN'",
-      "      └─ ✅ MATCH EXACTO: 'SARMIENTO JUNIN' ──> 'SARMIENTO JUNIN' | Final: 'SARMIENTO JUNIN_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'SARMIENTO JUNIN_ALTA' | Monto: 50000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SARMIENTO JUNIN_ALTA",
-      "monto": 50000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 154,
-    "raw": "[5:25 p.m., 23/10/2026] Deportes: Emilio",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
-    ],
-    "resultado": {
-      "jugada": "EMILIO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 156,
-    "raw": "Platense baja 2 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PLATENSE_BAJA'",
-      "      ├─ Nombre extraído: 'PLATENSE' | Sanitizado: 'PLATENSE'",
-      "      └─ ✅ MATCH EXACTO: 'PLATENSE' ──> 'PLATENSE' | Final: 'PLATENSE_BAJA'",
-      "📊 RESULTADO FINAL -> Jugada: 'PLATENSE_BAJA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PLATENSE_BAJA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 157,
-    "raw": "[6:37 p.m., 23/10/2026] Deportes: Pepino",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'PEPINO'"
-    ],
-    "resultado": {
-      "jugada": "PEPINO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 158,
-    "raw": "Boston 10 mil ml nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BOSTON_NBA'",
-      "      ├─ Nombre extraído: 'BOSTON NBA' | Sanitizado: 'BOSTON NBA'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'BOSTON' ──> Oficial 'BOSTON RED SOX' | Final: 'BOSTON RED SOX'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOSTON RED SOX' | Monto: 10000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "BOSTON RED SOX",
-      "monto": 10000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 159,
-    "raw": "[6:38 p.m., 23/10/2026] Deportes: Carlitos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
-    ],
-    "resultado": {
-      "jugada": "CARLITOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 160,
-    "raw": "Milwake mlb 20mil ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAKE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAKE' | Sanitizado: 'MILWAKE'",
-      "      └─ 🎯 FUZZY MATCH (86%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 20000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 20000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 161,
-    "raw": "[6:39 p.m., 23/10/2026] Deportes: Juaquin",
+    "raw": "[6:33 p.m., 19/11/2026] Deportes: Juaquin",
     "tipo": "CLIENTE",
     "detalles": [
       "👤 ENCABEZADO DETECTADO: Jugador 'JUAQUIN'"
@@ -2262,869 +1078,117 @@
     }
   },
   {
-    "fila": 162,
-    "raw": "Tripleta 500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 500.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 500.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 163,
-    "raw": "Milwaukee  mlb ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 164,
-    "raw": "Atlanta Nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLANTA_NBA'",
-      "      ├─ Nombre extraído: 'ATLANTA NBA' | Sanitizado: 'ATLANTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'ATLANTA BRAVES' ──> Oficial 'ATLANTA BRAVES' | Final: 'ATLANTA BRAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTA BRAVES' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLANTA BRAVES",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 165,
-    "raw": "Toronto Nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORONTO_NBA'",
-      "      ├─ Nombre extraído: 'TORONTO NBA' | Sanitizado: 'TORONTO NBA'",
-      "      └─ 🎯 FUZZY MATCH (78%): Match 'TORONTO' ──> Oficial 'TORONTO BLUE JAYS' | Final: 'TORONTO BLUE JAYS'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORONTO BLUE JAYS' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TORONTO BLUE JAYS",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 166,
-    "raw": "Indiana Nba",
+    "fila": 74,
+    "raw": "Tripleta500",
     "tipo": "ADVERTENCIA",
     "detalles": [
-      "   🔍 Normalizando: 'INDIANA_NBA'",
-      "      ├─ Nombre extraído: 'INDIANA NBA' | Sanitizado: 'INDIANA NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'INDIA'",
-      "📊 RESULTADO FINAL -> Jugada: 'INDIANA_NBA' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'TRIPLETA'",
+      "      ├─ Nombre extraído: 'TRIPLETA' | Sanitizado: 'TRIPLETA'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'RECOLETA'",
+      "📊 RESULTADO FINAL -> Jugada: 'TRIPLETA' | Monto: nan | Línea: 500"
     ],
     "resultado": {
-      "jugada": "INDIANA_NBA",
+      "jugada": "TRIPLETA",
+      "monto": "",
+      "linea": "500"
+    }
+  },
+  {
+    "fila": 75,
+    "raw": "Menfhis  Nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MENFHIS'",
+      "      ├─ Nombre extraído: 'MENFHIS' | Sanitizado: 'MENFHIS'",
+      "      └─ ✅ MATCH EXACTO: 'MENFHIS' ──> 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MEMPHIS GRIZZLIES",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 167,
-    "raw": "Milwaukee mlb 2000",
+    "fila": 76,
+    "raw": "New York  nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 2000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'NEW_YORK'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 2000.0,
+      "jugada": "NEW YORK KNICKS",
+      "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 168,
-    "raw": "[6:41 p.m., 23/10/2026] Deportes: Royler",
+    "fila": 77,
+    "raw": "Portland  nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PORTLAND'",
+      "      ├─ Nombre extraído: 'PORTLAND' | Sanitizado: 'PORTLAND'",
+      "      └─ ✅ MATCH EXACTO: 'PORTLAND' ──> 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PORTLAND TRAIL BLAZERS",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 78,
+    "raw": "Baja  New York  nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEW_YORK_BAJA'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS_BAJA'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS_BAJA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS_BAJA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 79,
+    "raw": "Menfhis  nba 1000",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MENFHIS'",
+      "      ├─ Nombre extraído: 'MENFHIS' | Sanitizado: 'MENFHIS'",
+      "      └─ ✅ MATCH EXACTO: 'MENFHIS' ──> 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: 1000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": 1000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 80,
+    "raw": "[6:34 p.m., 19/11/2026] Deportes: Mario",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ROYLER'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'MARIO'"
     ],
     "resultado": {
-      "jugada": "ROYLER",
+      "jugada": "MARIO",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 169,
-    "raw": "Tripleta 600",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 600.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 600.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 170,
-    "raw": "Brewers MLB ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BREWERS_MLB'",
-      "      ├─ Nombre extraído: 'BREWERS' | Sanitizado: 'BREWERS'",
-      "      └─ ✅ MATCH EXACTO: 'BREWERS' ──> 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 171,
-    "raw": "Nicks NBA",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'NICKS_NBA'",
-      "      ├─ Nombre extraído: 'NICKS NBA' | Sanitizado: 'NICKS NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (57% < Umbral 70%). Mejor intento: 'BOCA JUNIORS'",
-      "📊 RESULTADO FINAL -> Jugada: 'NICKS_NBA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "NICKS_NBA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 172,
-    "raw": "Atlanta NBA ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLANTA_NBA'",
-      "      ├─ Nombre extraído: 'ATLANTA NBA' | Sanitizado: 'ATLANTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'ATLANTA BRAVES' ──> Oficial 'ATLANTA BRAVES' | Final: 'ATLANTA BRAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTA BRAVES' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "ATLANTA BRAVES",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 173,
-    "raw": "Minesota NBA",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MINESOTA_NBA'",
-      "      ├─ Nombre extraído: 'MINESOTA NBA' | Sanitizado: 'MINESOTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MINESOTA' ──> Oficial 'MINNESOTA TWINS' | Final: 'MINNESOTA TWINS'",
-      "📊 RESULTADO FINAL -> Jugada: 'MINNESOTA TWINS' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MINNESOTA TWINS",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 174,
-    "raw": "Wizards NBA",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'WIZARDS_NBA'",
-      "      ├─ Nombre extraído: 'WIZARDS NBA' | Sanitizado: 'WIZARDS NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (56% < Umbral 70%). Mejor intento: 'AL WASL'",
-      "📊 RESULTADO FINAL -> Jugada: 'WIZARDS_NBA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "WIZARDS_NBA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 175,
-    "raw": "Dallas NBA",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'DALLAS_NBA'",
-      "      ├─ Nombre extraído: 'DALLAS NBA' | Sanitizado: 'DALLAS NBA'",
-      "      └─ 🎯 FUZZY MATCH (74%): Match 'FC DALLAS' ──> Oficial 'FC DALLAS' | Final: 'FC DALLAS'",
-      "📊 RESULTADO FINAL -> Jugada: 'FC DALLAS' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "FC DALLAS",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 176,
-    "raw": "[6:43 p.m., 23/10/2026] Deportes: papito",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'PAPITO'"
-    ],
-    "resultado": {
-      "jugada": "PAPITO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 177,
-    "raw": "Milwaukee 6000 MLB",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 6000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 6000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 178,
-    "raw": "[6:51 p.m., 23/10/2026] Deportes: Reinier",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'REINIER'"
-    ],
-    "resultado": {
-      "jugada": "REINIER",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 180,
-    "raw": "Milwaukee baja 5000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_BAJA'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_BAJA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_BAJA' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_BAJA",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 181,
-    "raw": "[6:51 p.m., 23/10/2026] Deportes: Aballe",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ABALLE'"
-    ],
-    "resultado": {
-      "jugada": "ABALLE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 182,
-    "raw": "Milwuakee MLB ML 10000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWUAKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWUAKEE' | Sanitizado: 'MILWUAKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 10000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 10000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 183,
-    "raw": "Milwuakee MLB 4000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWUAKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWUAKEE' | Sanitizado: 'MILWUAKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 4000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 4000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 184,
-    "raw": "[6:52 p.m., 23/10/2026] Deportes: Elder",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ELDER'"
-    ],
-    "resultado": {
-      "jugada": "ELDER",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 185,
-    "raw": "Baja de tampa bay 10 000 mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'DE_TAMPA_BAY_MLB_BAJA'",
-      "      ├─ Nombre extraído: 'DE TAMPA BAY' | Sanitizado: 'DE TAMPA BAY'",
-      "      └─ 🎯 FUZZY MATCH (83%): Match 'TAMPA BAY RL' ──> Oficial 'TAMPA BAY RAYS' | Final: 'TAMPA BAY RAYS_MLB_BAJA'",
-      "📊 RESULTADO FINAL -> Jugada: 'TAMPA BAY RAYS_MLB_BAJA' | Monto: 10.0 | Línea: 000"
-    ],
-    "resultado": {
-      "jugada": "TAMPA BAY RAYS_MLB_BAJA",
-      "monto": 10.0,
-      "linea": "000"
-    }
-  },
-  {
-    "fila": 186,
-    "raw": "[6:53 p.m., 23/10/2026] Deportes: Yasel",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'YASEL'"
-    ],
-    "resultado": {
-      "jugada": "YASEL",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 187,
-    "raw": "Sesteta 500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 500.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 500.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 188,
-    "raw": "Boston ml nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BOSTON_NBA'",
-      "      ├─ Nombre extraído: 'BOSTON NBA' | Sanitizado: 'BOSTON NBA'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'BOSTON' ──> Oficial 'BOSTON RED SOX' | Final: 'BOSTON RED SOX'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOSTON RED SOX' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "BOSTON RED SOX",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 189,
-    "raw": "Indiana ml nba",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'INDIANA_NBA'",
-      "      ├─ Nombre extraído: 'INDIANA NBA' | Sanitizado: 'INDIANA NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'INDIA'",
-      "📊 RESULTADO FINAL -> Jugada: 'INDIANA_NBA' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "INDIANA_NBA",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 190,
-    "raw": "Indiana alta nba",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'INDIANA_NBA_ALTA'",
-      "      ├─ Nombre extraído: 'INDIANA NBA' | Sanitizado: 'INDIANA NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'INDIA'",
-      "📊 RESULTADO FINAL -> Jugada: 'INDIANA_NBA_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "INDIANA_NBA_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 191,
-    "raw": "Washinton nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'WASHINTON_NBA'",
-      "      ├─ Nombre extraído: 'WASHINTON NBA' | Sanitizado: 'WASHINTON NBA'",
-      "      └─ 🎯 FUZZY MATCH (78%): Match 'WASHINGTON' ──> Oficial 'WASHINGTON NATIONALS' | Final: 'WASHINGTON NATIONALS'",
-      "📊 RESULTADO FINAL -> Jugada: 'WASHINGTON NATIONALS' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "WASHINGTON NATIONALS",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 192,
-    "raw": "Washinton alta nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'WASHINTON_NBA_ALTA'",
-      "      ├─ Nombre extraído: 'WASHINTON NBA' | Sanitizado: 'WASHINTON NBA'",
-      "      └─ 🎯 FUZZY MATCH (78%): Match 'WASHINGTON' ──> Oficial 'WASHINGTON NATIONALS' | Final: 'WASHINGTON NATIONALS_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'WASHINGTON NATIONALS_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "WASHINGTON NATIONALS_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 193,
-    "raw": "Atletico san luis futbol",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLETICO_SAN_LUIS_FC'",
-      "      ├─ Nombre extraído: 'ATLETICO SAN LUIS FC' | Sanitizado: 'ATLETICO SAN LUIS FC'",
-      "      └─ 🎯 FUZZY MATCH (92%): Match 'ATLETICO SAN LUIS' ──> Oficial 'ATLETICO SAN LUIS' | Final: 'ATLETICO SAN LUIS'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLETICO SAN LUIS' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLETICO SAN LUIS",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 194,
-    "raw": "Chicago star w alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'CHICAGO_STAR_W_ALTA'",
-      "      ├─ Nombre extraído: 'CHICAGO STAR W' | Sanitizado: 'CHICAGO STAR W'",
-      "      └─ 🎯 FUZZY MATCH (71%): Match 'CHICAGO WHITE SOX' ──> Oficial 'CHICAGO WHITE SOX' | Final: 'CHICAGO WHITE SOX_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'CHICAGO WHITE SOX_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CHICAGO WHITE SOX_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 195,
-    "raw": "Uthat royal w alta futbol",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'UTHAT_ROYAL_W_FC_ALTA'",
-      "      ├─ Nombre extraído: 'UTHAT ROYAL W FC' | Sanitizado: 'UTHAT ROYAL W FC'",
-      "      └─ ⚠️ NO RECONOCIDO (54% < Umbral 70%). Mejor intento: 'FC UTRECHT'",
-      "📊 RESULTADO FINAL -> Jugada: 'UTHAT_ROYAL_W_FC_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "UTHAT_ROYAL_W_FC_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 196,
-    "raw": "Porland thorn w alta futbol",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'PORLAND_THORN_W_FC_ALTA'",
-      "      ├─ Nombre extraído: 'PORLAND THORN W FC' | Sanitizado: 'PORLAND THORN W FC'",
-      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'FC PORTO'",
-      "📊 RESULTADO FINAL -> Jugada: 'PORLAND_THORN_W_FC_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PORLAND_THORN_W_FC_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 197,
-    "raw": "Milwokecml mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWOKECML_MLB'",
-      "      ├─ Nombre extraído: 'MILWOKECML' | Sanitizado: 'MILWOKECML'",
-      "      └─ 🎯 FUZZY MATCH (82%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 198,
-    "raw": "[6:53 p.m., 23/10/2026] Deportes: Aballe",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ABALLE'"
-    ],
-    "resultado": {
-      "jugada": "ABALLE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 199,
-    "raw": "Boston NBA ML 5000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'BOSTON_NBA'",
-      "      ├─ Nombre extraído: 'BOSTON NBA' | Sanitizado: 'BOSTON NBA'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'BOSTON' ──> Oficial 'BOSTON RED SOX' | Final: 'BOSTON RED SOX'",
-      "📊 RESULTADO FINAL -> Jugada: 'BOSTON RED SOX' | Monto: 5000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "BOSTON RED SOX",
-      "monto": 5000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 200,
-    "raw": "[6:53 p.m., 23/10/2026] Deportes: Aballe",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ABALLE'"
-    ],
-    "resultado": {
-      "jugada": "ABALLE",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 201,
-    "raw": "Indiana NBA ML 5000",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'INDIANA_NBA'",
-      "      ├─ Nombre extraído: 'INDIANA NBA' | Sanitizado: 'INDIANA NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'INDIA'",
-      "📊 RESULTADO FINAL -> Jugada: 'INDIANA_NBA' | Monto: 5000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "INDIANA_NBA",
-      "monto": 5000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 202,
-    "raw": "[7:04 p.m., 23/10/2026] Deportes: Emilio",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
-    ],
-    "resultado": {
-      "jugada": "EMILIO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 204,
-    "raw": "Pacers 2 mil",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'PACERS'",
-      "      ├─ Nombre extraído: 'PACERS' | Sanitizado: 'PACERS'",
-      "      └─ ⚠️ NO RECONOCIDO (67% < Umbral 70%). Mejor intento: 'PALMEIRAS'",
-      "📊 RESULTADO FINAL -> Jugada: 'PACERS' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PACERS",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 205,
-    "raw": "[7:04 p.m., 23/10/2026] Deportes: Juan Carlos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JUAN CARLOS'"
-    ],
-    "resultado": {
-      "jugada": "JUAN CARLOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 206,
-    "raw": "Tripleta 500",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 500.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 500.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 207,
-    "raw": "Milwaukee ML MLB",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 208,
-    "raw": "Atlanta ML NBA",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLANTA_NBA'",
-      "      ├─ Nombre extraído: 'ATLANTA NBA' | Sanitizado: 'ATLANTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'ATLANTA BRAVES' ──> Oficial 'ATLANTA BRAVES' | Final: 'ATLANTA BRAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTA BRAVES' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "ATLANTA BRAVES",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 209,
-    "raw": "Toronto alta NBA",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORONTO_NBA_ALTA'",
-      "      ├─ Nombre extraído: 'TORONTO NBA' | Sanitizado: 'TORONTO NBA'",
-      "      └─ 🎯 FUZZY MATCH (78%): Match 'TORONTO' ──> Oficial 'TORONTO BLUE JAYS' | Final: 'TORONTO BLUE JAYS_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORONTO BLUE JAYS_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TORONTO BLUE JAYS_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 210,
-    "raw": "[7:04 p.m., 23/10/2026] Deportes: Danley",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
-    ],
-    "resultado": {
-      "jugada": "DANLEY",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 211,
-    "raw": "Quinteta 1800",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 1800.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 1800.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 212,
-    "raw": "Tampa bays mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TAMPA_BAYS_MLB'",
-      "      ├─ Nombre extraído: 'TAMPA BAYS' | Sanitizado: 'TAMPA BAYS'",
-      "      └─ 🎯 FUZZY MATCH (83%): Match 'TAMPA BAY RAYS' ──> Oficial 'TAMPA BAY RAYS' | Final: 'TAMPA BAY RAYS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'TAMPA BAY RAYS_MLB' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TAMPA BAY RAYS_MLB",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 213,
-    "raw": "Tampa bays mlb alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TAMPA_BAYS_MLB_ALTA'",
-      "      ├─ Nombre extraído: 'TAMPA BAYS' | Sanitizado: 'TAMPA BAYS'",
-      "      └─ 🎯 FUZZY MATCH (83%): Match 'TAMPA BAY RAYS' ──> Oficial 'TAMPA BAY RAYS' | Final: 'TAMPA BAY RAYS_MLB_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'TAMPA BAY RAYS_MLB_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TAMPA BAY RAYS_MLB_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 214,
-    "raw": "Atlante alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLANTE_ALTA'",
-      "      ├─ Nombre extraído: 'ATLANTE' | Sanitizado: 'ATLANTE'",
-      "      └─ ✅ MATCH EXACTO: 'ATLANTE' ──> 'ATLANTE' | Final: 'ATLANTE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTE_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLANTE_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 215,
-    "raw": "Chicago Stars W alta",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'CHICAGO_STARS_W_ALTA'",
-      "      ├─ Nombre extraído: 'CHICAGO STARS W' | Sanitizado: 'CHICAGO STARS W'",
-      "      └─ ⚠️ NO RECONOCIDO (69% < Umbral 70%). Mejor intento: 'CHICAGO WAISOP'",
-      "📊 RESULTADO FINAL -> Jugada: 'CHICAGO_STARS_W_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CHICAGO_STARS_W_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 216,
-    "raw": "Seattle reign W",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SEATTLE_REIGN_W'",
-      "      ├─ Nombre extraído: 'SEATTLE REIGN W' | Sanitizado: 'SEATTLE REIGN W'",
-      "      └─ 🎯 FUZZY MATCH (71%): Match 'SEATTLE MARINERS' ──> Oficial 'SEATTLE MARINERS' | Final: 'SEATTLE MARINERS'",
-      "📊 RESULTADO FINAL -> Jugada: 'SEATTLE MARINERS' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SEATTLE MARINERS",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 217,
-    "raw": "[7:07 p.m., 23/10/2026] Deportes: Carlitos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
-    ],
-    "resultado": {
-      "jugada": "CARLITOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 218,
-    "raw": "Atlanta nba 20mil ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLANTA_NBA'",
-      "      ├─ Nombre extraído: 'ATLANTA NBA' | Sanitizado: 'ATLANTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'ATLANTA BRAVES' ──> Oficial 'ATLANTA BRAVES' | Final: 'ATLANTA BRAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTA BRAVES' | Monto: 20000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "ATLANTA BRAVES",
-      "monto": 20000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 219,
-    "raw": "Minnesota nba 20mil RL",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MINNESOTA_NBA'",
-      "      ├─ Nombre extraído: 'MINNESOTA NBA' | Sanitizado: 'MINNESOTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (79%): Match 'MINNESOTA TWINS' ──> Oficial 'MINNESOTA TWINS' | Final: 'MINNESOTA TWINS'",
-      "📊 RESULTADO FINAL -> Jugada: 'MINNESOTA TWINS' | Monto: 20000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MINNESOTA TWINS",
-      "monto": 20000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 220,
-    "raw": "Toronto nba 20mil ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TORONTO_NBA'",
-      "      ├─ Nombre extraído: 'TORONTO NBA' | Sanitizado: 'TORONTO NBA'",
-      "      └─ 🎯 FUZZY MATCH (78%): Match 'TORONTO' ──> Oficial 'TORONTO BLUE JAYS' | Final: 'TORONTO BLUE JAYS'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORONTO BLUE JAYS' | Monto: 20000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "TORONTO BLUE JAYS",
-      "monto": 20000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 221,
-    "raw": "Tripleta 10 mil",
+    "fila": 81,
+    "raw": "Cuarteta 10000",
     "tipo": "NORMALIZADO",
     "detalles": [
       "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 10000.0 | Línea: nan"
@@ -3136,56 +1200,101 @@
     }
   },
   {
-    "fila": 222,
-    "raw": "Toronto ml nba",
+    "fila": 82,
+    "raw": "San Antonio NBA",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'TORONTO_NBA'",
-      "      ├─ Nombre extraído: 'TORONTO NBA' | Sanitizado: 'TORONTO NBA'",
-      "      └─ 🎯 FUZZY MATCH (78%): Match 'TORONTO' ──> Oficial 'TORONTO BLUE JAYS' | Final: 'TORONTO BLUE JAYS'",
-      "📊 RESULTADO FINAL -> Jugada: 'TORONTO BLUE JAYS' | Monto: nan | Línea: ML"
+      "   🔍 Normalizando: 'SAN_ANTONIO'",
+      "      ├─ Nombre extraído: 'SAN ANTONIO' | Sanitizado: 'SAN ANTONIO'",
+      "      └─ 🎯 FUZZY MATCH (79%): Match 'SAN ANTONIO SPURS' ──> Oficial 'SAN ANTONIO SPURS' | Final: 'SAN ANTONIO SPURS'",
+      "📊 RESULTADO FINAL -> Jugada: 'SAN ANTONIO SPURS' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "TORONTO BLUE JAYS",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 223,
-    "raw": "Milwauke ml mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MILWAUKE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKE' | Sanitizado: 'MILWAUKE'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 224,
-    "raw": "Minesota rl nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'MINESOTA_NBA'",
-      "      ├─ Nombre extraído: 'MINESOTA NBA' | Sanitizado: 'MINESOTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MINESOTA' ──> Oficial 'MINNESOTA TWINS' | Final: 'MINNESOTA TWINS'",
-      "📊 RESULTADO FINAL -> Jugada: 'MINNESOTA TWINS' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MINNESOTA TWINS",
+      "jugada": "SAN ANTONIO SPURS",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 225,
-    "raw": "[7:08 p.m., 23/10/2026] Deportes: Danley",
+    "fila": 83,
+    "raw": "San Antonio Alta NBA",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'SAN_ANTONIO_ALTA'",
+      "      ├─ Nombre extraído: 'SAN ANTONIO' | Sanitizado: 'SAN ANTONIO'",
+      "      └─ 🎯 FUZZY MATCH (79%): Match 'SAN ANTONIO SPURS' ──> Oficial 'SAN ANTONIO SPURS' | Final: 'SAN ANTONIO SPURS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'SAN ANTONIO SPURS_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "SAN ANTONIO SPURS_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 84,
+    "raw": "New York Baja NBA",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEW_YORK_BAJA'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS_BAJA'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS_BAJA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS_BAJA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 85,
+    "raw": "Orlando City SC Alta fútbol",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'ORLANDO_CITY_SC_FC_ALTA'",
+      "      ├─ Nombre extraído: 'ORLANDO CITY SC FC' | Sanitizado: 'ORLANDO CITY SC FC'",
+      "      └─ 🎯 FUZZY MATCH (80%): Match 'ORLANDO CITY' ──> Oficial 'ORLANDO CITY' | Final: 'ORLANDO CITY_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'ORLANDO CITY_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "ORLANDO CITY_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 86,
+    "raw": "[6:39 p.m., 19/11/2026] Deportes: Juan Carlos",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'JUAN CARLOS'"
+    ],
+    "resultado": {
+      "jugada": "JUAN CARLOS",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 87,
+    "raw": "Minessota RL 500 NBA",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MINESSOTA'",
+      "      ├─ Nombre extraído: 'MINESSOTA' | Sanitizado: 'MINESSOTA'",
+      "      └─ ✅ MATCH EXACTO: 'MINESSOTA' ──> 'MINNESOTA TIMBERWOLVES' | Final: 'MINNESOTA TIMBERWOLVES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MINNESOTA TIMBERWOLVES' | Monto: 500.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MINNESOTA TIMBERWOLVES",
+      "monto": 500.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 88,
+    "raw": "[6:42 p.m., 19/11/2026] Deportes: Danley",
     "tipo": "CLIENTE",
     "detalles": [
       "👤 ENCABEZADO DETECTADO: Jugador 'DANLEY'"
@@ -3197,200 +1306,514 @@
     }
   },
   {
-    "fila": 226,
-    "raw": "Tripleta 1500",
-    "tipo": "NORMALIZADO",
+    "fila": 89,
+    "raw": "Sexteto 1350",
+    "tipo": "ADVERTENCIA",
     "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 1500.0 | Línea: nan"
+      "   🔍 Normalizando: 'SEXTETO'",
+      "      ├─ Nombre extraído: 'SEXTETO' | Sanitizado: 'SEXTETO'",
+      "      └─ ⚠️ NO RECONOCIDO (57% < Umbral 70%). Mejor intento: 'SEATTLE'",
+      "📊 RESULTADO FINAL -> Jugada: 'SEXTETO' | Monto: 1350.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "PARLEY",
-      "monto": 1500.0,
-      "linea": ""
+      "jugada": "SEXTETO",
+      "monto": 1350.0,
+      "linea": "0.0"
     }
   },
   {
-    "fila": 227,
-    "raw": "Milwaukee mlb",
+    "fila": 90,
+    "raw": "Seattle alta",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'SEATTLE_ALTA'",
+      "      ├─ Nombre extraído: 'SEATTLE' | Sanitizado: 'SEATTLE'",
+      "      └─ ✅ MATCH EXACTO: 'SEATTLE' ──> 'SEATTLE' | Final: 'SEATTLE_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'SEATTLE_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
+      "jugada": "SEATTLE_ALTA",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 228,
-    "raw": "Milwaukee mlb alta",
+    "fila": 91,
+    "raw": "Memphis nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB_ALTA'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB_ALTA' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'MEMPHIS'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB_ALTA",
+      "jugada": "MEMPHIS GRIZZLIES",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 229,
+    "fila": 92,
+    "raw": "Memphis nba alta",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MEMPHIS_ALTA'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MEMPHIS GRIZZLIES_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 93,
     "raw": "New York nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'NEW_YORK_NBA'",
-      "      ├─ Nombre extraído: 'NEW YORK NBA' | Sanitizado: 'NEW YORK NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'NEW YORK' ──> Oficial 'NEW YORK' | Final: 'NEW YORK'",
-      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'NEW_YORK'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "NEW YORK",
+      "jugada": "NEW YORK KNICKS",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 230,
-    "raw": "Atlanta nba",
+    "fila": 94,
+    "raw": "Portland nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'ATLANTA_NBA'",
-      "      ├─ Nombre extraído: 'ATLANTA NBA' | Sanitizado: 'ATLANTA NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'ATLANTA BRAVES' ──> Oficial 'ATLANTA BRAVES' | Final: 'ATLANTA BRAVES'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTA BRAVES' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'PORTLAND'",
+      "      ├─ Nombre extraído: 'PORTLAND' | Sanitizado: 'PORTLAND'",
+      "      └─ ✅ MATCH EXACTO: 'PORTLAND' ──> 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "ATLANTA BRAVES",
+      "jugada": "PORTLAND TRAIL BLAZERS",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 231,
-    "raw": "Milwaukee mlb 1500",
+    "fila": 95,
+    "raw": "San Antonio nba alta",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 1500.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'SAN_ANTONIO_ALTA'",
+      "      ├─ Nombre extraído: 'SAN ANTONIO' | Sanitizado: 'SAN ANTONIO'",
+      "      └─ 🎯 FUZZY MATCH (79%): Match 'SAN ANTONIO SPURS' ──> Oficial 'SAN ANTONIO SPURS' | Final: 'SAN ANTONIO SPURS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'SAN ANTONIO SPURS_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 1500.0,
+      "jugada": "SAN ANTONIO SPURS_ALTA",
+      "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 232,
-    "raw": "[7:09 p.m., 23/10/2026] Deportes: Iraykel",
+    "fila": 96,
+    "raw": "Cuarteto 500",
+    "tipo": "ADVERTENCIA",
+    "detalles": [
+      "   🔍 Normalizando: 'CUARTETO'",
+      "      ├─ Nombre extraído: 'CUARTETO' | Sanitizado: 'CUARTETO'",
+      "      └─ ⚠️ NO RECONOCIDO (62% < Umbral 70%). Mejor intento: 'CHARLTON'",
+      "📊 RESULTADO FINAL -> Jugada: 'CUARTETO' | Monto: 500.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "CUARTETO",
+      "monto": 500.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 97,
+    "raw": "Seattle alta",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'SEATTLE_ALTA'",
+      "      ├─ Nombre extraído: 'SEATTLE' | Sanitizado: 'SEATTLE'",
+      "      └─ ✅ MATCH EXACTO: 'SEATTLE' ──> 'SEATTLE' | Final: 'SEATTLE_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'SEATTLE_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "SEATTLE_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 98,
+    "raw": "Memphis nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MEMPHIS'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 99,
+    "raw": "New York nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEW_YORK'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 100,
+    "raw": "Portland nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PORTLAND'",
+      "      ├─ Nombre extraído: 'PORTLAND' | Sanitizado: 'PORTLAND'",
+      "      └─ ✅ MATCH EXACTO: 'PORTLAND' ──> 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PORTLAND TRAIL BLAZERS",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 101,
+    "raw": "[6:51 p.m., 19/11/2026] Deportes: Luisito fútbol",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'IRAYKEL'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'LUISITO FÚTBOL'"
     ],
     "resultado": {
-      "jugada": "IRAYKEL",
+      "jugada": "LUISITO FÚTBOL",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 233,
-    "raw": "Tampa Bay ML 2000 mlb",
+    "fila": 102,
+    "raw": "Fluminense pi alta 2000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'TAMPA_BAY_MLB'",
-      "      ├─ Nombre extraído: 'TAMPA BAY' | Sanitizado: 'TAMPA BAY'",
-      "      └─ 🎯 FUZZY MATCH (86%): Match 'TAMPA BAY RL' ──> Oficial 'TAMPA BAY RAYS' | Final: 'TAMPA BAY RAYS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'TAMPA BAY RAYS_MLB' | Monto: 2000.0 | Línea: ML"
+      "   🔍 Normalizando: 'FLUMINENSE_PI_ALTA'",
+      "      ├─ Nombre extraído: 'FLUMINENSE PI' | Sanitizado: 'FLUMINENSE PI'",
+      "      └─ ✅ MATCH EXACTO: 'FLUMINENSE PI' ──> 'FLUMINENSE PI' | Final: 'FLUMINENSE PI_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'FLUMINENSE PI_ALTA' | Monto: 2000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "TAMPA BAY RAYS_MLB",
+      "jugada": "FLUMINENSE PI_ALTA",
       "monto": 2000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 103,
+    "raw": "[6:52 p.m., 19/11/2026] Deportes: Yasel",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'YASEL'"
+    ],
+    "resultado": {
+      "jugada": "YASEL",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 104,
+    "raw": "Sesteta 800",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 800.0 | Línea: nan"
+    ],
+    "resultado": {
+      "jugada": "PARLEY",
+      "monto": 800.0,
+      "linea": ""
+    }
+  },
+  {
+    "fila": 105,
+    "raw": "Newyork ml nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEWYORK'",
+      "      ├─ Nombre extraído: 'NEWYORK' | Sanitizado: 'NEWYORK'",
+      "      └─ 🎯 FUZZY MATCH (93%): Match 'NEW YORK' ──> Oficial 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS' | Monto: nan | Línea: ML"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS",
+      "monto": "",
       "linea": "ML"
     }
   },
   {
-    "fila": 234,
-    "raw": "[7:09 p.m., 23/10/2026] Deportes: Rolandito",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ROLANDITO'"
-    ],
-    "resultado": {
-      "jugada": "ROLANDITO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 235,
-    "raw": "Milwaukee 10mil RL MLB",
+    "fila": 106,
+    "raw": "Newyork alta nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE_MLB'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 10000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'NEWYORK_ALTA'",
+      "      ├─ Nombre extraído: 'NEWYORK' | Sanitizado: 'NEWYORK'",
+      "      └─ 🎯 FUZZY MATCH (93%): Match 'NEW YORK' ──> Oficial 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 10000.0,
+      "jugada": "NEW YORK KNICKS_ALTA",
+      "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 236,
-    "raw": "[7:15 p.m., 23/10/2026] Deportes: Lester",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'LESTER'"
-    ],
-    "resultado": {
-      "jugada": "LESTER",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 238,
-    "raw": "Milwaukee 8 mil",
+    "fila": 107,
+    "raw": "Cliper nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWAUKEE'",
-      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS' | Monto: 8000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'CLIPER'",
+      "      ├─ Nombre extraído: 'CLIPER' | Sanitizado: 'CLIPER'",
+      "      └─ 🎯 FUZZY MATCH (86%): Match 'CLIPPERS' ──> Oficial 'LA CLIPPERS' | Final: 'LA CLIPPERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'LA CLIPPERS' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS",
-      "monto": 8000.0,
+      "jugada": "LA CLIPPERS",
+      "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 239,
-    "raw": "[7:18 p.m., 23/10/2026] Deportes: Pindi fútbol",
-    "tipo": "CLIENTE",
+    "fila": 108,
+    "raw": "Cliper alta nba",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'PINDI FÚTBOL'"
+      "   🔍 Normalizando: 'CLIPER_ALTA'",
+      "      ├─ Nombre extraído: 'CLIPER' | Sanitizado: 'CLIPER'",
+      "      └─ 🎯 FUZZY MATCH (86%): Match 'CLIPPERS' ──> Oficial 'LA CLIPPERS' | Final: 'LA CLIPPERS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'LA CLIPPERS_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "PINDI FÚTBOL",
+      "jugada": "LA CLIPPERS_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 109,
+    "raw": "Menfis nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MENFIS'",
+      "      ├─ Nombre extraído: 'MENFIS' | Sanitizado: 'MENFIS'",
+      "      └─ ✅ MATCH EXACTO: 'MENFIS' ──> 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 110,
+    "raw": "Menfis alta nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MENFIS_ALTA'",
+      "      ├─ Nombre extraído: 'MENFIS' | Sanitizado: 'MENFIS'",
+      "      └─ ✅ MATCH EXACTO: 'MENFIS' ──> 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MEMPHIS GRIZZLIES_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 111,
+    "raw": "Porland nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PORLAND'",
+      "      ├─ Nombre extraído: 'PORLAND' | Sanitizado: 'PORLAND'",
+      "      └─ 🎯 FUZZY MATCH (93%): Match 'PORTLAND' ──> Oficial 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PORTLAND TRAIL BLAZERS",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 112,
+    "raw": "Porland alta nba",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PORLAND_ALTA'",
+      "      ├─ Nombre extraído: 'PORLAND' | Sanitizado: 'PORLAND'",
+      "      └─ 🎯 FUZZY MATCH (93%): Match 'PORTLAND' ──> Oficial 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS_ALTA' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PORTLAND TRAIL BLAZERS_ALTA",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 113,
+    "raw": "Fluminese futbol",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'FLUMINESE_FC'",
+      "      ├─ Nombre extraído: 'FLUMINESE FC' | Sanitizado: 'FLUMINESE FC'",
+      "      └─ 🎯 FUZZY MATCH (82%): Match 'FLUMINENSE' ──> Oficial 'FLUMINENSE' | Final: 'FLUMINENSE'",
+      "📊 RESULTADO FINAL -> Jugada: 'FLUMINENSE' | Monto: nan | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "FLUMINENSE",
+      "monto": "",
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 114,
+    "raw": "[6:53 p.m., 19/11/2026] Deportes: Carlitos",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
+    ],
+    "resultado": {
+      "jugada": "CARLITOS",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 240,
+    "fila": 115,
+    "raw": "New York nba 20mil baja",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEW_YORK_BAJA'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS_BAJA'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS_BAJA' | Monto: 20000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS_BAJA",
+      "monto": 20000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 116,
+    "raw": "New York nba 20mil ml",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'NEW_YORK'",
+      "      ├─ Nombre extraído: 'NEW YORK' | Sanitizado: 'NEW YORK'",
+      "      └─ ✅ MATCH EXACTO: 'NEW YORK' ──> 'NEW YORK KNICKS' | Final: 'NEW YORK KNICKS'",
+      "📊 RESULTADO FINAL -> Jugada: 'NEW YORK KNICKS' | Monto: 20000.0 | Línea: ML"
+    ],
+    "resultado": {
+      "jugada": "NEW YORK KNICKS",
+      "monto": 20000.0,
+      "linea": "ML"
+    }
+  },
+  {
+    "fila": 117,
+    "raw": "[6:53 p.m., 19/11/2026] Deportes: Carlitos",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
+    ],
+    "resultado": {
+      "jugada": "CARLITOS",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 118,
+    "raw": "La clipper nba 20mil rl",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'LA_CLIPPER'",
+      "      ├─ Nombre extraído: 'LA CLIPPER' | Sanitizado: 'LA CLIPPER'",
+      "      └─ 🎯 FUZZY MATCH (95%): Match 'LA CLIPPERS' ──> Oficial 'LA CLIPPERS' | Final: 'LA CLIPPERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'LA CLIPPERS' | Monto: 20000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "LA CLIPPERS",
+      "monto": 20000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 119,
+    "raw": "[7:00 p.m., 19/11/2026] Deportes: Alberto JC",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
+    ],
+    "resultado": {
+      "jugada": "ALBERTO JC",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 120,
+    "raw": "Menfis NBA 750",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'MENFIS'",
+      "      ├─ Nombre extraído: 'MENFIS' | Sanitizado: 'MENFIS'",
+      "      └─ ✅ MATCH EXACTO: 'MENFIS' ──> 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: 750.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": 750.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 121,
+    "raw": "[7:00 p.m., 19/11/2026] Deportes: Alberto JC",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
+    ],
+    "resultado": {
+      "jugada": "ALBERTO JC",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 122,
     "raw": "Tripleta 500",
     "tipo": "NORMALIZADO",
     "detalles": [
@@ -3403,127 +1826,127 @@
     }
   },
   {
-    "fila": 241,
-    "raw": "Juárez alta",
+    "fila": 123,
+    "raw": "Menfis NBA",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'JUÁREZ_ALTA'",
-      "      ├─ Nombre extraído: 'JUÁREZ' | Sanitizado: 'JUAREZ'",
-      "      └─ ✅ MATCH EXACTO: 'JUAREZ' ──> 'JUAREZ' | Final: 'JUAREZ_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'JUAREZ_ALTA' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'MENFIS'",
+      "      ├─ Nombre extraído: 'MENFIS' | Sanitizado: 'MENFIS'",
+      "      └─ ✅ MATCH EXACTO: 'MENFIS' ──> 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "JUAREZ_ALTA",
+      "jugada": "MEMPHIS GRIZZLIES",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 242,
-    "raw": "Atlante",
+    "fila": 124,
+    "raw": "Minesota NBA alta",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'ATLANTE'",
-      "      ├─ Nombre extraído: 'ATLANTE' | Sanitizado: 'ATLANTE'",
-      "      └─ ✅ MATCH EXACTO: 'ATLANTE' ──> 'ATLANTE' | Final: 'ATLANTE'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTE' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'MINESOTA_ALTA'",
+      "      ├─ Nombre extraído: 'MINESOTA' | Sanitizado: 'MINESOTA'",
+      "      └─ ✅ MATCH EXACTO: 'MINESOTA' ──> 'MINNESOTA TIMBERWOLVES' | Final: 'MINNESOTA TIMBERWOLVES_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'MINNESOTA TIMBERWOLVES_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "ATLANTE",
+      "jugada": "MINNESOTA TIMBERWOLVES_ALTA",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 243,
-    "raw": "Utah royals W",
-    "tipo": "ADVERTENCIA",
+    "fila": 125,
+    "raw": "Milwokue NBA alta",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'UTAH_ROYALS_W'",
-      "      ├─ Nombre extraído: 'UTAH ROYALS W' | Sanitizado: 'UTAH ROYALS W'",
-      "      └─ ⚠️ NO RECONOCIDO (63% < Umbral 70%). Mejor intento: 'ROYALS'",
-      "📊 RESULTADO FINAL -> Jugada: 'UTAH_ROYALS_W' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'MILWOKUE_ALTA'",
+      "      ├─ Nombre extraído: 'MILWOKUE' | Sanitizado: 'MILWOKUE'",
+      "      └─ ✅ MATCH EXACTO: 'MILWOKUE' ──> 'MILWAUKEE BUCKS' | Final: 'MILWAUKEE BUCKS_ALTA'",
+      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BUCKS_ALTA' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "UTAH_ROYALS_W",
+      "jugada": "MILWAUKEE BUCKS_ALTA",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 244,
-    "raw": "[7:29 p.m., 23/10/2026] Deportes: Emilio",
+    "fila": 126,
+    "raw": "[7:00 p.m., 19/11/2026] Deportes: Alberto JC",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'ALBERTO JC'"
     ],
     "resultado": {
-      "jugada": "EMILIO",
+      "jugada": "ALBERTO JC",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 246,
-    "raw": "Cerveceros 5 mil",
+    "fila": 127,
+    "raw": "Menfis 1000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'CERVECEROS'",
-      "      ├─ Nombre extraído: 'CERVECEROS' | Sanitizado: 'CERVECEROS'",
-      "      └─ ✅ MATCH EXACTO: 'CERVECEROS' ──> 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS' | Monto: 5000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'MENFIS'",
+      "      ├─ Nombre extraído: 'MENFIS' | Sanitizado: 'MENFIS'",
+      "      └─ ✅ MATCH EXACTO: 'MENFIS' ──> 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: 1000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS",
-      "monto": 5000.0,
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": 1000.0,
       "linea": "0.0"
     }
   },
   {
-    "fila": 247,
-    "raw": "[7:30 p.m., 23/10/2026] Deportes: Danielito",
+    "fila": 128,
+    "raw": "[7:00 p.m., 19/11/2026] Deportes: dariel",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'DANIELITO'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'DARIEL'"
     ],
     "resultado": {
-      "jugada": "DANIELITO",
+      "jugada": "DARIEL",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 248,
-    "raw": "10 mil parejo alos milwaukee mlb.",
+    "fila": 129,
+    "raw": "memphis nba 1000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'ALOS_MILWAUKEE_._MLB'",
-      "      ├─ Nombre extraído: 'ALOS MILWAUKEE .' | Sanitizado: 'ALOS MILWAUKEE'",
-      "      └─ 🎯 FUZZY MATCH (71%): Match 'MILWAUKEE BREWERS' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 10000.0 | Línea: ML"
+      "   🔍 Normalizando: 'MEMPHIS'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: 1000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 10000.0,
-      "linea": "ML"
+      "jugada": "MEMPHIS GRIZZLIES",
+      "monto": 1000.0,
+      "linea": "0.0"
     }
   },
   {
-    "fila": 249,
-    "raw": "[7:30 p.m., 23/10/2026] Deportes: Yasel",
+    "fila": 130,
+    "raw": "[7:00 p.m., 19/11/2026] Deportes: dariel",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'YASEL'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'DARIEL'"
     ],
     "resultado": {
-      "jugada": "YASEL",
+      "jugada": "DARIEL",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 250,
-    "raw": "Sesteta 500",
+    "fila": 131,
+    "raw": "tripleta 500",
     "tipo": "NORMALIZADO",
     "detalles": [
       "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 500.0 | Línea: nan"
@@ -3535,654 +1958,124 @@
     }
   },
   {
-    "fila": 251,
-    "raw": "Atletico san luis futbol",
+    "fila": 132,
+    "raw": "memphis nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'ATLETICO_SAN_LUIS_FC'",
-      "      ├─ Nombre extraído: 'ATLETICO SAN LUIS FC' | Sanitizado: 'ATLETICO SAN LUIS FC'",
-      "      └─ 🎯 FUZZY MATCH (92%): Match 'ATLETICO SAN LUIS' ──> Oficial 'ATLETICO SAN LUIS' | Final: 'ATLETICO SAN LUIS'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLETICO SAN LUIS' | Monto: nan | Línea: 0.0"
+      "   🔍 Normalizando: 'MEMPHIS'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "ATLETICO SAN LUIS",
+      "jugada": "MEMPHIS GRIZZLIES",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 252,
-    "raw": "Chicago star w alta futbol",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'CHICAGO_STAR_W_FC_ALTA'",
-      "      ├─ Nombre extraído: 'CHICAGO STAR W FC' | Sanitizado: 'CHICAGO STAR W FC'",
-      "      └─ ⚠️ NO RECONOCIDO (69% < Umbral 70%). Mejor intento: 'CHICAGO CUBS'",
-      "📊 RESULTADO FINAL -> Jugada: 'CHICAGO_STAR_W_FC_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "CHICAGO_STAR_W_FC_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 253,
-    "raw": "Uthat royal w alta",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'UTHAT_ROYAL_W_ALTA'",
-      "      ├─ Nombre extraído: 'UTHAT ROYAL W' | Sanitizado: 'UTHAT ROYAL W'",
-      "      └─ ⚠️ NO RECONOCIDO (56% < Umbral 70%). Mejor intento: 'ROYAL'",
-      "📊 RESULTADO FINAL -> Jugada: 'UTHAT_ROYAL_W_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "UTHAT_ROYAL_W_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 254,
-    "raw": "Porland thirn w alta futbol",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'PORLAND_THIRN_W_FC_ALTA'",
-      "      ├─ Nombre extraído: 'PORLAND THIRN W FC' | Sanitizado: 'PORLAND THIRN W FC'",
-      "      └─ ⚠️ NO RECONOCIDO (65% < Umbral 70%). Mejor intento: 'PORTLAND TIMBERS'",
-      "📊 RESULTADO FINAL -> Jugada: 'PORLAND_THIRN_W_FC_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PORLAND_THIRN_W_FC_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 255,
-    "raw": "Milwoke ml mlb",
+    "fila": 133,
+    "raw": "milwaukee nba",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWOKE_MLB'",
-      "      ├─ Nombre extraído: 'MILWOKE' | Sanitizado: 'MILWOKE'",
-      "      └─ ✅ MATCH EXACTO: 'MILWOKE' ──> 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: nan | Línea: ML"
+      "   🔍 Normalizando: 'MILWAUKEE'",
+      "      ├─ Nombre extraído: 'MILWAUKEE' | Sanitizado: 'MILWAUKEE'",
+      "      └─ 🎯 FUZZY MATCH (75%): Match 'MILWAUKEE BUCKS' ──> Oficial 'MILWAUKEE BUCKS' | Final: 'MILWAUKEE BUCKS'",
+      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BUCKS' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 256,
-    "raw": "Porland ml nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PORLAND_NBA'",
-      "      ├─ Nombre extraído: 'PORLAND NBA' | Sanitizado: 'PORLAND NBA'",
-      "      └─ 🎯 FUZZY MATCH (74%): Match 'PORTLAND' ──> Oficial 'PORTLAND' | Final: 'PORTLAND'",
-      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "PORTLAND",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 257,
-    "raw": "Porland alta nba",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PORLAND_NBA_ALTA'",
-      "      ├─ Nombre extraído: 'PORLAND NBA' | Sanitizado: 'PORLAND NBA'",
-      "      └─ 🎯 FUZZY MATCH (74%): Match 'PORTLAND' ──> Oficial 'PORTLAND' | Final: 'PORTLAND_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PORTLAND_ALTA",
+      "jugada": "MILWAUKEE BUCKS",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 258,
-    "raw": "Spurs ml nba",
-    "tipo": "ADVERTENCIA",
+    "fila": 134,
+    "raw": "minnesota nba",
+    "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'SPURS_NBA'",
-      "      ├─ Nombre extraído: 'SPURS NBA' | Sanitizado: 'SPURS NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (57% < Umbral 70%). Mejor intento: 'BOCA JUNIORS'",
-      "📊 RESULTADO FINAL -> Jugada: 'SPURS_NBA' | Monto: nan | Línea: ML"
+      "   🔍 Normalizando: 'MINNESOTA'",
+      "      ├─ Nombre extraído: 'MINNESOTA' | Sanitizado: 'MINNESOTA'",
+      "      └─ 🎯 FUZZY MATCH (94%): Match 'MINESOTA' ──> Oficial 'MINNESOTA TIMBERWOLVES' | Final: 'MINNESOTA TIMBERWOLVES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MINNESOTA TIMBERWOLVES' | Monto: nan | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "SPURS_NBA",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 259,
-    "raw": "Spurs alta nba",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'SPURS_NBA_ALTA'",
-      "      ├─ Nombre extraído: 'SPURS NBA' | Sanitizado: 'SPURS NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (57% < Umbral 70%). Mejor intento: 'BOCA JUNIORS'",
-      "📊 RESULTADO FINAL -> Jugada: 'SPURS_NBA_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "SPURS_NBA_ALTA",
+      "jugada": "MINNESOTA TIMBERWOLVES",
       "monto": "",
       "linea": "0.0"
     }
   },
   {
-    "fila": 260,
-    "raw": "Golden ml nba",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'GOLDEN_NBA'",
-      "      ├─ Nombre extraído: 'GOLDEN NBA' | Sanitizado: 'GOLDEN NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (64% < Umbral 70%). Mejor intento: 'NEMAN GRODNO.'",
-      "📊 RESULTADO FINAL -> Jugada: 'GOLDEN_NBA' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "GOLDEN_NBA",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 261,
-    "raw": "Laker ml nba",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'LAKER_NBA'",
-      "      ├─ Nombre extraído: 'LAKER NBA' | Sanitizado: 'LAKER NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (67% < Umbral 70%). Mejor intento: 'LA SERENA'",
-      "📊 RESULTADO FINAL -> Jugada: 'LAKER_NBA' | Monto: nan | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "LAKER_NBA",
-      "monto": "",
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 262,
-    "raw": "[7:33 p.m., 23/10/2026] Deportes: Jose cesar",
+    "fila": 135,
+    "raw": "[7:01 p.m., 19/11/2026] Deportes: Wilser",
     "tipo": "CLIENTE",
     "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JOSE CESAR'"
+      "👤 ENCABEZADO DETECTADO: Jugador 'WILSER'"
     ],
     "resultado": {
-      "jugada": "JOSE CESAR",
+      "jugada": "WILSER",
       "monto": "",
       "linea": ""
     }
   },
   {
-    "fila": 263,
-    "raw": "Milwoque mlb 2 mil",
+    "fila": 137,
+    "raw": "Memphis 5000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'MILWOQUE_MLB'",
-      "      ├─ Nombre extraído: 'MILWOQUE' | Sanitizado: 'MILWOQUE'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'MILWOKE' ──> Oficial 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS_MLB' | Monto: 2000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'MEMPHIS'",
+      "      ├─ Nombre extraído: 'MEMPHIS' | Sanitizado: 'MEMPHIS'",
+      "      └─ 🎯 FUZZY MATCH (71%): Match 'MENFHIS' ──> Oficial 'MEMPHIS GRIZZLIES' | Final: 'MEMPHIS GRIZZLIES'",
+      "📊 RESULTADO FINAL -> Jugada: 'MEMPHIS GRIZZLIES' | Monto: 5000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "MILWAUKEE BREWERS_MLB",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 264,
-    "raw": "[7:33 p.m., 23/10/2026] Deportes: Jose cesar",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JOSE CESAR'"
-    ],
-    "resultado": {
-      "jugada": "JOSE CESAR",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 265,
-    "raw": "Houston Rokest NBA alta 2 mil",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'HOUSTON_ROKEST_NBA_ALTA'",
-      "      ├─ Nombre extraído: 'HOUSTON ROKEST NBA' | Sanitizado: 'HOUSTON ROKEST NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (56% < Umbral 70%). Mejor intento: 'BOSTON RED SOX'",
-      "📊 RESULTADO FINAL -> Jugada: 'HOUSTON_ROKEST_NBA_ALTA' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "HOUSTON_ROKEST_NBA_ALTA",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 266,
-    "raw": "[7:33 p.m., 23/10/2026] Deportes: Jose cesar",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JOSE CESAR'"
-    ],
-    "resultado": {
-      "jugada": "JOSE CESAR",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 267,
-    "raw": "Golden state 2 mil",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'GOLDEN_STATE'",
-      "      ├─ Nombre extraído: 'GOLDEN STATE' | Sanitizado: 'GOLDEN STATE'",
-      "      └─ ⚠️ NO RECONOCIDO (67% < Umbral 70%). Mejor intento: 'ST.GALLEN'",
-      "📊 RESULTADO FINAL -> Jugada: 'GOLDEN_STATE' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "GOLDEN_STATE",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 268,
-    "raw": "[7:36 p.m., 23/10/2026] Deportes: Luisito fútbol",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'LUISITO FÚTBOL'"
-    ],
-    "resultado": {
-      "jugada": "LUISITO FÚTBOL",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 269,
-    "raw": "Juárez alta 5000",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'JUÁREZ_ALTA'",
-      "      ├─ Nombre extraído: 'JUÁREZ' | Sanitizado: 'JUAREZ'",
-      "      └─ ✅ MATCH EXACTO: 'JUAREZ' ──> 'JUAREZ' | Final: 'JUAREZ_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'JUAREZ_ALTA' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "JUAREZ_ALTA",
+      "jugada": "MEMPHIS GRIZZLIES",
       "monto": 5000.0,
       "linea": "0.0"
     }
   },
   {
-    "fila": 270,
-    "raw": "Atlante alta 2000",
+    "fila": 138,
+    "raw": "Clippers 4000",
     "tipo": "NORMALIZADO",
     "detalles": [
-      "   🔍 Normalizando: 'ATLANTE_ALTA'",
-      "      ├─ Nombre extraído: 'ATLANTE' | Sanitizado: 'ATLANTE'",
-      "      └─ ✅ MATCH EXACTO: 'ATLANTE' ──> 'ATLANTE' | Final: 'ATLANTE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTE_ALTA' | Monto: 2000.0 | Línea: 0.0"
+      "   🔍 Normalizando: 'CLIPPERS'",
+      "      ├─ Nombre extraído: 'CLIPPERS' | Sanitizado: 'CLIPPERS'",
+      "      └─ ✅ MATCH EXACTO: 'CLIPPERS' ──> 'LA CLIPPERS' | Final: 'LA CLIPPERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'LA CLIPPERS' | Monto: 4000.0 | Línea: 0.0"
     ],
     "resultado": {
-      "jugada": "ATLANTE_ALTA",
+      "jugada": "LA CLIPPERS",
+      "monto": 4000.0,
+      "linea": "0.0"
+    }
+  },
+  {
+    "fila": 139,
+    "raw": "[7:01 p.m., 19/11/2026] Deportes: Wilser",
+    "tipo": "CLIENTE",
+    "detalles": [
+      "👤 ENCABEZADO DETECTADO: Jugador 'WILSER'"
+    ],
+    "resultado": {
+      "jugada": "WILSER",
+      "monto": "",
+      "linea": ""
+    }
+  },
+  {
+    "fila": 141,
+    "raw": "Portland 2000",
+    "tipo": "NORMALIZADO",
+    "detalles": [
+      "   🔍 Normalizando: 'PORTLAND'",
+      "      ├─ Nombre extraído: 'PORTLAND' | Sanitizado: 'PORTLAND'",
+      "      └─ ✅ MATCH EXACTO: 'PORTLAND' ──> 'PORTLAND TRAIL BLAZERS' | Final: 'PORTLAND TRAIL BLAZERS'",
+      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND TRAIL BLAZERS' | Monto: 2000.0 | Línea: 0.0"
+    ],
+    "resultado": {
+      "jugada": "PORTLAND TRAIL BLAZERS",
       "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 271,
-    "raw": "Tripleta 2600",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 2600.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 2600.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 272,
-    "raw": "Juárez",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'JUÁREZ'",
-      "      ├─ Nombre extraído: 'JUÁREZ' | Sanitizado: 'JUAREZ'",
-      "      └─ ✅ MATCH EXACTO: 'JUAREZ' ──> 'JUAREZ' | Final: 'JUAREZ'",
-      "📊 RESULTADO FINAL -> Jugada: 'JUAREZ' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "JUAREZ",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 273,
-    "raw": "Juárez alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'JUÁREZ_ALTA'",
-      "      ├─ Nombre extraído: 'JUÁREZ' | Sanitizado: 'JUAREZ'",
-      "      └─ ✅ MATCH EXACTO: 'JUAREZ' ──> 'JUAREZ' | Final: 'JUAREZ_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'JUAREZ_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "JUAREZ_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 274,
-    "raw": "Atlante",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLANTE'",
-      "      ├─ Nombre extraído: 'ATLANTE' | Sanitizado: 'ATLANTE'",
-      "      └─ ✅ MATCH EXACTO: 'ATLANTE' ──> 'ATLANTE' | Final: 'ATLANTE'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTE' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLANTE",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 275,
-    "raw": "Atlante alta",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'ATLANTE_ALTA'",
-      "      ├─ Nombre extraído: 'ATLANTE' | Sanitizado: 'ATLANTE'",
-      "      └─ ✅ MATCH EXACTO: 'ATLANTE' ──> 'ATLANTE' | Final: 'ATLANTE_ALTA'",
-      "📊 RESULTADO FINAL -> Jugada: 'ATLANTE_ALTA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "ATLANTE_ALTA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 276,
-    "raw": "[7:42 p.m., 23/10/2026] Deportes: Emilio",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'EMILIO'"
-    ],
-    "resultado": {
-      "jugada": "EMILIO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 278,
-    "raw": "Cerveceros 2 mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'CERVECEROS'",
-      "      ├─ Nombre extraído: 'CERVECEROS' | Sanitizado: 'CERVECEROS'",
-      "      └─ ✅ MATCH EXACTO: 'CERVECEROS' ──> 'MILWAUKEE BREWERS' | Final: 'MILWAUKEE BREWERS'",
-      "📊 RESULTADO FINAL -> Jugada: 'MILWAUKEE BREWERS' | Monto: 2000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "MILWAUKEE BREWERS",
-      "monto": 2000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 279,
-    "raw": "[7:53 p.m., 23/10/2026] Deportes: Julito",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'JULITO'"
-    ],
-    "resultado": {
-      "jugada": "JULITO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 280,
-    "raw": "Tampa mlb 20mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TAMPA_MLB'",
-      "      ├─ Nombre extraído: 'TAMPA' | Sanitizado: 'TAMPA'",
-      "      └─ ✅ MATCH EXACTO: 'TAMPA' ──> 'TAMPA BAY RAYS' | Final: 'TAMPA BAY RAYS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'TAMPA BAY RAYS_MLB' | Monto: 20000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "TAMPA BAY RAYS_MLB",
-      "monto": 20000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 281,
-    "raw": "[7:55 p.m., 23/10/2026] Deportes: Manuel",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'MANUEL'"
-    ],
-    "resultado": {
-      "jugada": "MANUEL",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 282,
-    "raw": "Tampa 500 ml Mlb",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'TAMPA_MLB'",
-      "      ├─ Nombre extraído: 'TAMPA' | Sanitizado: 'TAMPA'",
-      "      └─ ✅ MATCH EXACTO: 'TAMPA' ──> 'TAMPA BAY RAYS' | Final: 'TAMPA BAY RAYS_MLB'",
-      "📊 RESULTADO FINAL -> Jugada: 'TAMPA BAY RAYS_MLB' | Monto: 500.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "TAMPA BAY RAYS_MLB",
-      "monto": 500.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 283,
-    "raw": "[7:56 p.m., 23/10/2026] Deportes: Carlitos",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'CARLITOS'"
-    ],
-    "resultado": {
-      "jugada": "CARLITOS",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 284,
-    "raw": "San Antonio nba 20mil ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'SAN_ANTONIO_NBA'",
-      "      ├─ Nombre extraído: 'SAN ANTONIO NBA' | Sanitizado: 'SAN ANTONIO NBA'",
-      "      └─ 🎯 FUZZY MATCH (83%): Match 'SAN ANTONIO FC' ──> Oficial 'SAN ANTONIO FC' | Final: 'SAN ANTONIO FC'",
-      "📊 RESULTADO FINAL -> Jugada: 'SAN ANTONIO FC' | Monto: 20000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "SAN ANTONIO FC",
-      "monto": 20000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 285,
-    "raw": "Portland nba 20mil ml",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PORTLAND_NBA'",
-      "      ├─ Nombre extraído: 'PORTLAND NBA' | Sanitizado: 'PORTLAND NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'PORTLAND' ──> Oficial 'PORTLAND' | Final: 'PORTLAND'",
-      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND' | Monto: 20000.0 | Línea: ML"
-    ],
-    "resultado": {
-      "jugada": "PORTLAND",
-      "monto": 20000.0,
-      "linea": "ML"
-    }
-  },
-  {
-    "fila": 286,
-    "raw": "[8:00 p.m., 23/10/2026] Deportes: Rolandito",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ROLANDITO'"
-    ],
-    "resultado": {
-      "jugada": "ROLANDITO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 287,
-    "raw": "Golden state 5mil RL NBA",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'GOLDEN_STATE_NBA'",
-      "      ├─ Nombre extraído: 'GOLDEN STATE NBA' | Sanitizado: 'GOLDEN STATE NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (57% < Umbral 70%). Mejor intento: 'STADE RENNES'",
-      "📊 RESULTADO FINAL -> Jugada: 'GOLDEN_STATE_NBA' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "GOLDEN_STATE_NBA",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 288,
-    "raw": "Portland 5mil RL NBA",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PORTLAND_NBA'",
-      "      ├─ Nombre extraído: 'PORTLAND NBA' | Sanitizado: 'PORTLAND NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'PORTLAND' ──> Oficial 'PORTLAND' | Final: 'PORTLAND'",
-      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PORTLAND",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 289,
-    "raw": "Lakers 5mil RL NBA",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'LAKERS_NBA'",
-      "      ├─ Nombre extraído: 'LAKERS NBA' | Sanitizado: 'LAKERS NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (63% < Umbral 70%). Mejor intento: 'LA SERENA'",
-      "📊 RESULTADO FINAL -> Jugada: 'LAKERS_NBA' | Monto: 5000.0 | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "LAKERS_NBA",
-      "monto": 5000.0,
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 290,
-    "raw": "[8:00 p.m., 23/10/2026] Deportes: Rolandito",
-    "tipo": "CLIENTE",
-    "detalles": [
-      "👤 ENCABEZADO DETECTADO: Jugador 'ROLANDITO'"
-    ],
-    "resultado": {
-      "jugada": "ROLANDITO",
-      "monto": "",
-      "linea": ""
-    }
-  },
-  {
-    "fila": 291,
-    "raw": "Tripleta 5mil",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "📊 RESULTADO FINAL -> Jugada: 'PARLEY' | Monto: 5000.0 | Línea: nan"
-    ],
-    "resultado": {
-      "jugada": "PARLEY",
-      "monto": 5000.0,
-      "linea": ""
-    }
-  },
-  {
-    "fila": 292,
-    "raw": "Golden state RL NBA",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'GOLDEN_STATE_NBA'",
-      "      ├─ Nombre extraído: 'GOLDEN STATE NBA' | Sanitizado: 'GOLDEN STATE NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (57% < Umbral 70%). Mejor intento: 'STADE RENNES'",
-      "📊 RESULTADO FINAL -> Jugada: 'GOLDEN_STATE_NBA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "GOLDEN_STATE_NBA",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 293,
-    "raw": "Portland RL NBA",
-    "tipo": "NORMALIZADO",
-    "detalles": [
-      "   🔍 Normalizando: 'PORTLAND_NBA'",
-      "      ├─ Nombre extraído: 'PORTLAND NBA' | Sanitizado: 'PORTLAND NBA'",
-      "      └─ 🎯 FUZZY MATCH (80%): Match 'PORTLAND' ──> Oficial 'PORTLAND' | Final: 'PORTLAND'",
-      "📊 RESULTADO FINAL -> Jugada: 'PORTLAND' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "PORTLAND",
-      "monto": "",
-      "linea": "0.0"
-    }
-  },
-  {
-    "fila": 294,
-    "raw": "Lakers RL NBA",
-    "tipo": "ADVERTENCIA",
-    "detalles": [
-      "   🔍 Normalizando: 'LAKERS_NBA'",
-      "      ├─ Nombre extraído: 'LAKERS NBA' | Sanitizado: 'LAKERS NBA'",
-      "      └─ ⚠️ NO RECONOCIDO (63% < Umbral 70%). Mejor intento: 'LA SERENA'",
-      "📊 RESULTADO FINAL -> Jugada: 'LAKERS_NBA' | Monto: nan | Línea: 0.0"
-    ],
-    "resultado": {
-      "jugada": "LAKERS_NBA",
-      "monto": "",
       "linea": "0.0"
     }
   }
