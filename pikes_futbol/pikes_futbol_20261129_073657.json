@@ -1,0 +1,1063 @@
+{
+    "fecha_actualizacion": "2026-11-29 07:36:57",
+    "deporte": "FUTBOL",
+    "total_partidos": 66,
+    "partidos": [
+        {
+            "local": {
+                "id": "2022",
+                "equipo": "Parma",
+                "pike1": "3.5",
+                "pike2": "-125",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "8612",
+                "equipo": "Frosinone",
+                "pike1": "-1.5",
+                "pike2": "-105",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "19374",
+                "equipo": "Union Berlin",
+                "pike1": "3",
+                "pike2": "115",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "4378",
+                "equipo": "Fsv Mainz 05",
+                "pike1": "-1",
+                "pike2": "-145",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "34939",
+                "equipo": "Elversberg",
+                "pike1": "3",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "4377",
+                "equipo": "Fc Cologne",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "2633",
+                "equipo": "Bayern Munich",
+                "pike1": "-1.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "3382",
+                "equipo": "Hamburg Sv",
+                "pike1": "3.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "3184",
+                "equipo": "Schalke 04",
+                "pike1": "-0.5",
+                "pike2": "160",
+                "pike3": "-105"
+            },
+            "visitante": {
+                "id": "19373",
+                "equipo": "SC Paderborn 07",
+                "pike1": "3",
+                "pike2": "-190",
+                "pike3": "-125"
+            }
+        },
+        {
+            "local": {
+                "id": "25670",
+                "equipo": "Brentford",
+                "pike1": "3",
+                "pike2": "-160",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "2003",
+                "equipo": "Manchester United",
+                "pike1": "-0.5",
+                "pike2": "130",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "37129",
+                "equipo": "Coventry",
+                "pike1": "3",
+                "pike2": "-105",
+                "pike3": "105"
+            },
+            "visitante": {
+                "id": "23033",
+                "equipo": "Leeds United",
+                "pike1": "-1",
+                "pike2": "-125",
+                "pike3": "-135"
+            }
+        },
+        {
+            "local": {
+                "id": "3029",
+                "equipo": "Ath Bilbao",
+                "pike1": "-0.5",
+                "pike2": "-135",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "3034",
+                "equipo": "Malaga",
+                "pike1": "2.5",
+                "pike2": "105",
+                "pike3": "-110"
+            }
+        },
+        {
+            "local": {
+                "id": "33131",
+                "equipo": "Lens1",
+                "pike1": "-0.5",
+                "pike2": "-145",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "8596",
+                "equipo": "Angers Sco",
+                "pike1": "3",
+                "pike2": "115",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "2019",
+                "equipo": "Lazio",
+                "pike1": "-0.5",
+                "pike2": "110",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "2027",
+                "equipo": "Torino",
+                "pike1": "2.5",
+                "pike2": "-140",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "1992",
+                "equipo": "Aston Villa",
+                "pike1": "-0.5",
+                "pike2": "105",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "33556",
+                "equipo": "Ipswich Town",
+                "pike1": "3",
+                "pike2": "-135",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "4376",
+                "equipo": "Eintracht Frankfurt",
+                "pike1": "4",
+                "pike2": "-105",
+                "pike3": "100"
+            },
+            "visitante": {
+                "id": "3681",
+                "equipo": "Vfb Stuttgart",
+                "pike1": "-0.5",
+                "pike2": "-125",
+                "pike3": "-130"
+            }
+        },
+        {
+            "local": {
+                "id": "3024",
+                "equipo": "Atletico Madrid",
+                "pike1": "-1",
+                "pike2": "-125",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "5550",
+                "equipo": "Elche",
+                "pike1": "2.5",
+                "pike2": "-105",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "7244",
+                "equipo": "Hellas Verona",
+                "pike1": "-0.5",
+                "pike2": "-125",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "15560",
+                "equipo": "Empoli",
+                "pike1": "2.5",
+                "pike2": "-105",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "9740",
+                "equipo": "Virtus Entella",
+                "pike1": "2.5",
+                "pike2": "110",
+                "pike3": "-110"
+            },
+            "visitante": {
+                "id": "9739",
+                "equipo": "Ascoli Picchio",
+                "pike1": "-0.5",
+                "pike2": "-140",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "19713",
+                "equipo": "Juve Stabia",
+                "pike1": "2.5",
+                "pike2": "-135",
+                "pike3": "-110"
+            },
+            "visitante": {
+                "id": "33771",
+                "equipo": "Carrarese",
+                "pike1": "-0.5",
+                "pike2": "105",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "31760",
+                "equipo": "Leyton Orient",
+                "pike1": "3",
+                "pike2": "-120",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "33665",
+                "equipo": "Stockport County",
+                "pike1": "-1.5",
+                "pike2": "-120",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "6754",
+                "equipo": "Oxford Utd",
+                "pike1": "3",
+                "pike2": "110",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "17510",
+                "equipo": "Luton Town",
+                "pike1": "-0.5",
+                "pike2": "-140",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "5407",
+                "equipo": "Burton Albion",
+                "pike1": "2.5",
+                "pike2": "-160",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "37158",
+                "equipo": "Bromley",
+                "pike1": "-0.5",
+                "pike2": "130",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "3801",
+                "equipo": "Barnsley",
+                "pike1": "-0.5",
+                "pike2": "125",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "6728",
+                "equipo": "Afc Wimbledon",
+                "pike1": "3",
+                "pike2": "-155",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "14788",
+                "equipo": "Plymouth Argyle",
+                "pike1": "2.5",
+                "pike2": "-160",
+                "pike3": "-140"
+            },
+            "visitante": {
+                "id": "3154",
+                "equipo": "Wigan Athletic",
+                "pike1": "-0.5",
+                "pike2": "130",
+                "pike3": "110"
+            }
+        },
+        {
+            "local": {
+                "id": "5193",
+                "equipo": "Blackpool",
+                "pike1": "2.5",
+                "pike2": "-110",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "31761",
+                "equipo": "Stevenage",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "33661",
+                "equipo": "Mansfield Town",
+                "pike1": "3.5",
+                "pike2": "-150",
+                "pike3": "-110"
+            },
+            "visitante": {
+                "id": "37156",
+                "equipo": "Leicester",
+                "pike1": "-1.5",
+                "pike2": "120",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "2615",
+                "equipo": "Bradford",
+                "pike1": "2.5",
+                "pike2": "-170",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "17511",
+                "equipo": "Wycombe Wanderers",
+                "pike1": "-0.5",
+                "pike2": "140",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "8844",
+                "equipo": "Newport County",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "105"
+            },
+            "visitante": {
+                "id": "14794",
+                "equipo": "Port Vale",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-135"
+            }
+        },
+        {
+            "local": {
+                "id": "14792",
+                "equipo": "Chesterfield",
+                "pike1": "-1",
+                "pike2": "-105",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "14791",
+                "equipo": "Swindon Town",
+                "pike1": "3",
+                "pike2": "-125",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "6089",
+                "equipo": "Cheltenham Town.",
+                "pike1": "2.5",
+                "pike2": "-105",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "35228",
+                "equipo": "Shrewsbury",
+                "pike1": "-0.5",
+                "pike2": "-125",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "6755",
+                "equipo": "Accrington",
+                "pike1": "2.5",
+                "pike2": "-145",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "33669",
+                "equipo": "Fleetwood Town",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "17514",
+                "equipo": "Oldham Athletic",
+                "pike1": "-0.5",
+                "pike2": "150",
+                "pike3": "-110"
+            },
+            "visitante": {
+                "id": "37159",
+                "equipo": "Rotherham",
+                "pike1": "2.5",
+                "pike2": "-180",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "29234",
+                "equipo": "Gillingham",
+                "pike1": "3",
+                "pike2": "-105",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "19335",
+                "equipo": "Salford City",
+                "pike1": "-1",
+                "pike2": "-125",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "19458",
+                "equipo": "Yeovil Town",
+                "pike1": "3",
+                "pike2": "110",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "17613",
+                "equipo": "Harrogate Town",
+                "pike1": "-0.5",
+                "pike2": "-140",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "7509",
+                "equipo": "Kidderminster Harriers",
+                "pike1": "2.5",
+                "pike2": "-145",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "33775",
+                "equipo": "Boston United",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "9864",
+                "equipo": "Girona",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "31788",
+                "equipo": "Eldense",
+                "pike1": "2.5",
+                "pike2": "-145",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "9861",
+                "equipo": "Tenerife",
+                "pike1": "2.5",
+                "pike2": "-145",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "9859",
+                "equipo": "Albacete",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "34918",
+                "equipo": "Telstar",
+                "pike1": "2.5",
+                "pike2": "-145",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "5177",
+                "equipo": "Excelsior Rotterdam",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "5173",
+                "equipo": "Cesena",
+                "pike1": "-0.5",
+                "pike2": "165",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "9724",
+                "equipo": "Vicenza",
+                "pike1": "2.5",
+                "pike2": "-195",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "35603",
+                "equipo": "Southend United",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "15071",
+                "equipo": "Hartlepool United",
+                "pike1": "3",
+                "pike2": "-120",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "25768",
+                "equipo": "Burgos",
+                "pike1": "2.5",
+                "pike2": "-110",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "25766",
+                "equipo": "Eibar",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "7212",
+                "equipo": "Go Ahead Eagles",
+                "pike1": "4",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "2984",
+                "equipo": "Psv Eindhoven",
+                "pike1": "-2",
+                "pike2": "-120",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "10811",
+                "equipo": "Amiens Sc",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "105"
+            },
+            "visitante": {
+                "id": "13645",
+                "equipo": "Epinal",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "-135"
+            }
+        },
+        {
+            "local": {
+                "id": "33667",
+                "equipo": "Portsmouth",
+                "pike1": "2",
+                "pike2": "-150",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "35226",
+                "equipo": "Wrexham",
+                "pike1": "-0.5",
+                "pike2": "120",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "17569",
+                "equipo": "Stoke City",
+                "pike1": "2.5",
+                "pike2": "115",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "37155",
+                "equipo": "West Ham",
+                "pike1": "-0.5",
+                "pike2": "-145",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "1995",
+                "equipo": "Bolton",
+                "pike1": "3",
+                "pike2": "110",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "1993",
+                "equipo": "Birmingham City",
+                "pike1": "-1",
+                "pike2": "-140",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "6082",
+                "equipo": "Bristol City",
+                "pike1": "2.5",
+                "pike2": "105",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "17567",
+                "equipo": "West Bromwich Albion",
+                "pike1": "-0.5",
+                "pike2": "-135",
+                "pike3": "-110"
+            }
+        },
+        {
+            "local": {
+                "id": "4355",
+                "equipo": "Burnley Fc",
+                "pike1": "3",
+                "pike2": "-140",
+                "pike3": "105"
+            },
+            "visitante": {
+                "id": "14785",
+                "equipo": "Millwall",
+                "pike1": "-0.5",
+                "pike2": "110",
+                "pike3": "-135"
+            }
+        },
+        {
+            "local": {
+                "id": "23113",
+                "equipo": "Watford1",
+                "pike1": "2.5",
+                "pike2": "-155",
+                "pike3": "-105"
+            },
+            "visitante": {
+                "id": "2116",
+                "equipo": "Derby County",
+                "pike1": "-0.5",
+                "pike2": "125",
+                "pike3": "-125"
+            }
+        },
+        {
+            "local": {
+                "id": "14786",
+                "equipo": "Sheffield United",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "5544",
+                "equipo": "Queens Park",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "10853",
+                "equipo": "Avranches",
+                "pike1": "2.5",
+                "pike2": "-160",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "10719",
+                "equipo": "Chambly",
+                "pike1": "-0.5",
+                "pike2": "130",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "3177",
+                "equipo": "Lille",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "37051",
+                "equipo": "Le Mans",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "6521",
+                "equipo": "Troyes",
+                "pike1": "2.5",
+                "pike2": "-105",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "4367",
+                "equipo": "Nice",
+                "pike1": "-0.5",
+                "pike2": "-125",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "14690",
+                "equipo": "Strasbourg",
+                "pike1": "-0.5",
+                "pike2": "120",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "33130",
+                "equipo": "Le Havre",
+                "pike1": "2.5",
+                "pike2": "-150",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "4364",
+                "equipo": "Lorient",
+                "pike1": "3",
+                "pike2": "-120",
+                "pike3": "-140"
+            },
+            "visitante": {
+                "id": "2990",
+                "equipo": "Paris St Germain",
+                "pike1": "-2",
+                "pike2": "-120",
+                "pike3": "110"
+            }
+        },
+        {
+            "local": {
+                "id": "3653",
+                "equipo": "Genoa",
+                "pike1": "3",
+                "pike2": "-105",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "2017",
+                "equipo": "Inter Milan",
+                "pike1": "-1.5",
+                "pike2": "-125",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "9849",
+                "equipo": "Deportivo Alaves",
+                "pike1": "3.5",
+                "pike2": "-140",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "2719",
+                "equipo": "Real Madrid",
+                "pike1": "-2.5",
+                "pike2": "110",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "4852",
+                "equipo": "Palmeiras",
+                "pike1": "-0.5",
+                "pike2": "110",
+                "pike3": "-110"
+            },
+            "visitante": {
+                "id": "4827",
+                "equipo": "Estudiantes",
+                "pike1": "2",
+                "pike2": "-140",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "10914",
+                "equipo": "Benevento",
+                "pike1": "3",
+                "pike2": "-120",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "15556",
+                "equipo": "Palermo",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "4379",
+                "equipo": "Hannover 96",
+                "pike1": "-0.5",
+                "pike2": "130",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "19375",
+                "equipo": "Osnabruck",
+                "pike1": "2.5",
+                "pike2": "-160",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "10972",
+                "equipo": "Sparta Rotterdam.",
+                "pike1": "3.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "7213",
+                "equipo": "Cambuur Leewarden",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "25767",
+                "equipo": "Real Sociedad II",
+                "pike1": "2.5",
+                "pike2": "-105",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "9853",
+                "equipo": "Real Valladolid",
+                "pike1": "-0.5",
+                "pike2": "-125",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "20487",
+                "equipo": "Nashville Sc",
+                "pike1": "-0.5",
+                "pike2": "105",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "18554",
+                "equipo": "FC Cincinnati",
+                "pike1": "3",
+                "pike2": "-135",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "22957",
+                "equipo": "Atletico Morelia",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "29181",
+                "equipo": "CA La Paz",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "3007",
+                "equipo": "Monterrey",
+                "pike1": "2.5",
+                "pike2": "-145",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "4865",
+                "equipo": "Club America",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "-110"
+            }
+        },
+        {
+            "local": {
+                "id": "4881",
+                "equipo": "Toluca",
+                "pike1": "-0.5",
+                "pike2": "120",
+                "pike3": "-140"
+            },
+            "visitante": {
+                "id": "4867",
+                "equipo": "Atlas",
+                "pike1": "3",
+                "pike2": "-150",
+                "pike3": "110"
+            }
+        },
+        {
+            "local": {
+                "id": "14166",
+                "equipo": "Bahia",
+                "pike1": "3",
+                "pike2": "-125",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "9573",
+                "equipo": "Botafogo",
+                "pike1": "-0.5",
+                "pike2": "-105",
+                "pike3": "-110"
+            }
+        },
+        {
+            "local": {
+                "id": "10853",
+                "equipo": "Avranches",
+                "pike1": "2.5",
+                "pike2": "-160",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "10719",
+                "equipo": "Chambly",
+                "pike1": "-0.5",
+                "pike2": "130",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "10832",
+                "equipo": "Concarneau Us",
+                "pike1": "-0.5",
+                "pike2": "110",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "13629",
+                "equipo": "Vannes",
+                "pike1": "3",
+                "pike2": "-140",
+                "pike3": "-140"
+            }
+        }
+    ]
+}

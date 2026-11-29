@@ -73,9 +73,29 @@ def cargar_peleadores_ufc():
     return cargar_json_seguro(JSON_UFC_PATH)
 
 
-# Preparación global del índice de búsqueda para thefuzz
+CONFIG_DEPORTES = {
+    "mlb": {
+        "json_path": JSON_MLB_PATH,
+        "ruta_equivalencia": "/agregar_equivalencia",
+        "estado_key": "mlb",
+    },
+    "nba": {
+        "json_path": JSON_NBA_PATH,
+        "ruta_equivalencia": "/agregar_equivalencia_nba",
+        "estado_key": "nba",
+    },
+    "futbol": {
+        "json_path": JSON_FUTBOL_PATH,
+        "ruta_equivalencia": "/agregar_equivalencia_futbol",
+        "estado_key": "futbol",
+    },
+}
+
+# Preparación global del índice de búsqueda para thefuzz (por deporte y combinado)
 alias_to_oficial = {}
 candidatos_busqueda = []
+alias_por_deporte = {"MLB": {}, "NBA": {}, "FUTBOL": {}}
+candidatos_por_deporte = {"MLB": [], "NBA": [], "FUTBOL": []}
 
 ESTADO_DEPORTES_PATH = 'estado_deportes.json'
 
@@ -84,6 +104,7 @@ DEPORTES_ACTIVOS_DEFAULT = {
     "nba": True,     # Encendido para la temporada NBA
     "futbol": True   # Encendido para fútbol
 }
+
 
 def cargar_estado_deportes():
     estado = DEPORTES_ACTIVOS_DEFAULT.copy()
@@ -99,53 +120,62 @@ def cargar_estado_deportes():
             pass
     return estado
 
+
 def guardar_estado_deportes(estado):
     with open(ESTADO_DEPORTES_PATH, 'w', encoding='utf-8') as f:
         json.dump(estado, f, ensure_ascii=False, indent=4)
 
+
 estado_deportes_actual = cargar_estado_deportes()
+
 
 def inicializar_indice_normalizador():
     global alias_to_oficial, candidatos_busqueda, estado_deportes_actual
+    global alias_por_deporte, candidatos_por_deporte
 
     estado_deportes_actual = cargar_estado_deportes()
-    todas_entidades = []
-
-    if estado_deportes_actual.get("mlb", False):
-        todas_entidades.extend(cargar_equipos_mlb())
-    if estado_deportes_actual.get("nba", True):
-        todas_entidades.extend(cargar_equipos_nba())
-    if estado_deportes_actual.get("futbol", True):
-        todas_entidades.extend(cargar_equipos_futbol())
-
     alias_to_oficial.clear()
     candidatos_tmp = set()
 
-    for item in todas_entidades:
-        if not isinstance(item, dict):
-            continue
+    for dep_key, cfg in CONFIG_DEPORTES.items():
+        dep_upper = dep_key.upper()
+        mapa_dep = {}
+        set_dep = set()
 
-        nombre_oficial = str(item.get("nombre_oficial") or "").strip().upper()
-        if not nombre_oficial:
-            continue
+        if estado_deportes_actual.get(cfg["estado_key"], False):
+            entidades = cargar_json_seguro(cfg["json_path"])
+            for item in entidades:
+                if not isinstance(item, dict):
+                    continue
 
-        aliases = item.get("aliases") or []
-        nombres_asociados = {nombre_oficial}
-        if isinstance(aliases, list):
-            for a in aliases:
-                if a:
-                    nombres_asociados.add(str(a).strip().upper())
+                nombre_oficial = str(item.get("nombre_oficial") or "").strip().upper()
+                if not nombre_oficial:
+                    continue
 
-        for alias_clean in nombres_asociados:
-            if alias_clean:
-                alias_to_oficial[alias_clean] = nombre_oficial
-                candidatos_tmp.add(alias_clean)
+                aliases = item.get("aliases") or []
+                nombres_asociados = {nombre_oficial}
+                if isinstance(aliases, list):
+                    for a in aliases:
+                        if a:
+                            nombres_asociados.add(str(a).strip().upper())
+
+                for alias_clean in nombres_asociados:
+                    if alias_clean:
+                        mapa_dep[alias_clean] = nombre_oficial
+                        set_dep.add(alias_clean)
+                        alias_to_oficial[alias_clean] = nombre_oficial
+                        candidatos_tmp.add(alias_clean)
+
+        alias_por_deporte[dep_upper] = mapa_dep
+        candidatos_por_deporte[dep_upper] = list(set_dep)
 
     candidatos_busqueda = list(candidatos_tmp)
+
 
 inicializar_indice_normalizador()
 
 SUFIJOS_MERCADO = ["ALTA", "BAJA", "RL", "MLB", "NBA", "PARLEY", "DIRECTA", "ML", "PAREJO"]
+
 
 def sanitizar_texto_equipo(texto: str) -> str:
     """
@@ -177,18 +207,70 @@ def sanitizar_texto_equipo(texto: str) -> str:
     return re.sub(r'\s+', ' ', texto_limpio).strip()
 
 
-def normalizar_linea_apuesta(cadena_raw: str, umbral: int = 70, logs_list: list = None) -> str:
+def detectar_deporte_linea(texto: str, linea_val=None):
     """
-    Normaliza el nombre del equipo usando un pipeline multi-capa:
-    1. Filtro exacto / Mapa directo de alias (Alias -> Oficial)
-    2. Limpieza de ruido, acentos y sufijos de mercado
-    3. Fuzzy matching con thefuzz como fallback
+    Detecta el deporte explícito o probable a partir del texto de la jugada y su línea.
+    """
+    t = (texto or "").upper()
+    if re.search(r'\b(MLB|PELOTA|BEISBOL|BÉISBOL|RL)\b', t):
+        return "MLB"
+    if re.search(r'\b(NBA|BASKET|BASKETBALL)\b', t):
+        return "NBA"
+    if re.search(r'\b(FUTBOL|FÚTBOL|FC)\b', t):
+        return "FUTBOL"
+
+    try:
+        if linea_val is not None and str(linea_val).replace('.', '', 1).lstrip('+-').isdigit():
+            if abs(float(linea_val)) >= 150:
+                return "NBA"
+    except Exception:
+        pass
+
+    return None
+
+
+def _buscar_en_pool(nombre_limpio: str, mapa_alias: dict, pool_candidatos: list, umbral: int):
+    """
+    Busca primero coincidencia exacta y luego fuzzy dentro de un pool de deporte.
+    Aplica un umbral más exigente en nombres cortos para evitar cruces erróneos.
+    """
+    if not nombre_limpio or not pool_candidatos:
+        return None, 0, None
+
+    if nombre_limpio in mapa_alias:
+        return mapa_alias[nombre_limpio], 100, nombre_limpio
+
+    umbral_efectivo = max(umbral, 88) if len(nombre_limpio) <= 6 else umbral
+
+    match, score = process.extractOne(
+        nombre_limpio,
+        pool_candidatos,
+        scorer=fuzz.token_sort_ratio
+    )
+    if match and score >= umbral_efectivo:
+        return mapa_alias[match], score, match
+
+    return None, score, match
+
+
+def normalizar_linea_apuesta(
+    cadena_raw: str,
+    umbral: int = 75,
+    logs_list: list = None,
+    deporte_pista: str = None,
+    forzar_deporte: bool = False
+) -> str:
+    """
+    Normaliza el nombre del equipo usando un pipeline multi-capa filtrado por deporte:
+1. Filtro exacto / Mapa directo de alias (Alias -> Oficial)
+2. Limpieza de ruido, acentos y sufijos de mercado
+3. Fuzzy matching con thefuzz priorizando el deporte detectado
     """
     def log(msg):
         if logs_list is not None:
             logs_list.append(msg)
 
-    log(f"   🔍 Normalizando: '{cadena_raw}'")
+    log(f"   🔍 Normalizando: '{cadena_raw}' (pista={deporte_pista or 'auto'}, forzar={forzar_deporte})")
 
     if not cadena_raw or cadena_raw.upper() == "PARLEY" or not candidatos_busqueda:
         log("      └─ ⏭️ Se omite normalización (Vacío, PARLEY o sin candidatos).")
@@ -206,7 +288,7 @@ def normalizar_linea_apuesta(cadena_raw: str, umbral: int = 70, logs_list: list 
             partes_equipo.append(p)
 
     nombre_bruto = " ".join(partes_equipo).strip()
-    
+
     # --- PASO 2: Sanitización de Texto ---
     nombre_limpio = sanitizar_texto_equipo(nombre_bruto)
     log(f"      ├─ Nombre extraído: '{nombre_bruto}' | Sanitizado: '{nombre_limpio}'")
@@ -215,55 +297,123 @@ def normalizar_linea_apuesta(cadena_raw: str, umbral: int = 70, logs_list: list 
         log("      └─ ⚠️ Nombre limpio vacío, se conserva original.")
         return cadena_raw
 
-    # --- PASO 3: Búsqueda Exacta Directa en Alias ---
-    if nombre_limpio in alias_to_oficial:
-        nombre_oficial = alias_to_oficial[nombre_limpio]
-        resultado = f"{nombre_oficial}_{'_'.join(partes_sufijo)}" if partes_sufijo else nombre_oficial
-        log(f"      └─ ✅ MATCH EXACTO: '{nombre_limpio}' ──> '{nombre_oficial}' | Final: '{resultado}'")
-        return resultado
+    deporte_detectado = (deporte_pista or detectar_deporte_linea(cadena_raw) or "").upper()
+    sufijo_str = f"_{'_'.join(partes_sufijo)}" if partes_sufijo else ""
 
-    # --- PASO 4: Fallback con TheFuzz (Fuzzy Matching) ---
-    match, score = process.extractOne(
-        nombre_limpio, 
-        candidatos_busqueda, 
-        scorer=fuzz.token_sort_ratio
-    )
+    # --- PASO 3: Buscar primero en el deporte detectado si existe ---
+    if deporte_detectado in alias_por_deporte:
+        oficial, score, match = _buscar_en_pool(
+            nombre_limpio,
+            alias_por_deporte[deporte_detectado],
+            candidatos_por_deporte[deporte_detectado],
+            umbral
+        )
+        if oficial:
+            resultado = f"{oficial}{sufijo_str}"
+            log(f"      └─ ✅ MATCH [{deporte_detectado}] ({score}%): '{match}' ──> '{oficial}' | Final: '{resultado}'")
+            return resultado
 
-    if score >= umbral:
-        nombre_oficial = alias_to_oficial[match]
-        resultado = f"{nombre_oficial}_{'_'.join(partes_sufijo)}" if partes_sufijo else nombre_oficial
-        log(f"      └─ 🎯 FUZZY MATCH ({score}%): Match '{match}' ──> Oficial '{nombre_oficial}' | Final: '{resultado}'")
-        return resultado
+    # --- PASO 4: Buscar en los demás deportes activos (solo si no se forzó deporte explícito) ---
+    if not forzar_deporte:
+        mejor_match = (None, 0, None, None)
+        for dep in ("MLB", "NBA", "FUTBOL"):
+            if dep == deporte_detectado:
+                continue
+            oficial, score, match = _buscar_en_pool(
+                nombre_limpio,
+                alias_por_deporte[dep],
+                candidatos_por_deporte[dep],
+                umbral
+            )
+            if oficial and score > mejor_match[1]:
+                mejor_match = (oficial, score, match, dep)
 
-    log(f"      └─ ⚠️ NO RECONOCIDO ({score}% < Umbral {umbral}%). Mejor intento: '{match}'")
+        if mejor_match[0]:
+            oficial, score, match, dep = mejor_match
+            resultado = f"{oficial}{sufijo_str}"
+            log(f"      └─ 🎯 MATCH [{dep}] ({score}%): '{match}' ──> '{oficial}' | Final: '{resultado}'")
+            return resultado
+    else:
+        log(f"      ├─ 🔒 Deporte '{deporte_detectado}' forzado por etiqueta explícita: no se busca en otros deportes.")
+
+    log(f"      └─ ⚠️ NO RECONOCIDO (Umbral {umbral}%).")
     return cadena_raw
 
 
 # ==============================================================================
 # 3. FUNCIONES DE LÓGICA INTERNA (OCR, LIMPIEZA Y MANEJO DE DATOS)
 # ==============================================================================
-# Lista de palabras clave que representan separadores de deporte/categoría en el Excel
-SEPARADORES_DEPORTE = [
-    "FUTBOL", "FÚTBOL", "FC", "MLB", "PELOTA", "BEISBOL", "BÉISBOL", 
-    "BASKETBALL", "BASKET", "NBA", "UFC", "BOXEO","Futboll"
-]
-def limpiar_jugadas(texto_crudo, logs_list: list = None):
+MAPA_SEPARADORES_DEPORTE = {
+    "FUTBOL": "FUTBOL",
+    "FÚTBOL": "FUTBOL",
+    "FUTBOLL": "FUTBOL",
+    "FC": "FUTBOL",
+    "MLB": "MLB",
+    "PELOTA": "MLB",
+    "BEISBOL": "MLB",
+    "BÉISBOL": "MLB",
+    "BASKETBALL": "NBA",
+    "BASKET": "NBA",
+    "NBA": "NBA",
+}
+SEPARADORES_DEPORTE = list(MAPA_SEPARADORES_DEPORTE.keys()) + ["UFC", "BOXEO"]
+
+
+def _detectar_separador_deporte(texto: str):
+    """Si el texto es un separador de deporte/categoría, devuelve el deporte ('NBA', 'MLB', 'FUTBOL') o 'IGNORAR'."""
+    if not texto:
+        return None
+    texto_limpio = re.sub(r'[^A-Za-zÁÉÍÓÚáéíóúÑñ]', '', str(texto)).upper()
+    if texto_limpio in MAPA_SEPARADORES_DEPORTE:
+        return MAPA_SEPARADORES_DEPORTE[texto_limpio]
+    if texto_limpio in SEPARADORES_DEPORTE:
+        return "IGNORAR"
+    return None
+
+
+def detectar_deporte_linea(texto: str, linea_val=None, deporte_bloque: str = None):
+    """
+    Detecta el deporte de la jugada según las reglas de la casa:
+    1. Si la propia línea indica MLB, NBA o FUTBOL/FC, manda la línea.
+    2. Si no trae MLB ni NBA, respeta deporte_bloque como pista (ej. bloque NBA/MLB),
+       y si no hay pista de MLB/NBA, deja libre/fútbol (donde no es obligatorio poner FUTBOL).
+    """
+    t = (texto or "").upper()
+    if re.search(r'\b(MLB|PELOTA|BEISBOL|BÉISBOL|RL)\b', t):
+        return "MLB"
+    if re.search(r'\b(NBA|BASKET|BASKETBALL)\b', t):
+        return "NBA"
+    if re.search(r'\b(FUTBOL|FÚTBOL|FC)\b', t):
+        return "FUTBOL"
+
+    if deporte_bloque and str(deporte_bloque).upper() in {"MLB", "NBA", "FUTBOL"}:
+        return str(deporte_bloque).upper()
+
+    try:
+        if linea_val is not None and str(linea_val).replace('.', '', 1).lstrip('+-').isdigit():
+            if abs(float(linea_val)) >= 150:
+                return "NBA"
+    except Exception:
+        pass
+
+    return "FUTBOL"
+
+
+def limpiar_jugadas(texto_crudo, logs_list: list = None, deporte_bloque: str = None):
     def log(msg):
         if logs_list is not None:
             logs_list.append(msg)
 
     if pd.isna(texto_crudo) or str(texto_crudo).strip() == '' or str(texto_crudo).strip().lower() == 'nan':
-        return pd.Series([np.nan, np.nan, np.nan, np.nan, "Pendiente", False])
+        return pd.Series([np.nan, np.nan, np.nan, np.nan, "Pendiente", False, None])
 
     texto = str(texto_crudo).strip()
 
-    # --- OMITIR SEPARADORES DE DEPORTE/CATEGORÍA ---
-    # Limpiamos emojis y caracteres especiales para evaluar solo el texto puro
-    texto_solo_letras = re.sub(r'[^A-Za-zÁÉÍÓÚáéíóúÑñ]', '', texto).upper()
-    
-    if texto_solo_letras in SEPARADORES_DEPORTE:
-        log(f"🏷️ SEPARADOR DE DEPORTE DETECTADO ('{texto}'): Se omite el procesamiento.")
-        return pd.Series([np.nan, np.nan, np.nan, np.nan, "Ignorado", True])
+    # --- SEPARADORES DE DEPORTE/CATEGORÍA ---
+    sep_deporte = _detectar_separador_deporte(texto)
+    if sep_deporte:
+        log(f"🏷️ SEPARADOR DE DEPORTE DETECTADO ('{texto}' -> {sep_deporte}).")
+        return pd.Series([np.nan, np.nan, np.nan, np.nan, "Ignorado", True, sep_deporte])
 
     # 1. Detección de Encabezado (Nombre de Cliente/Jugador)
     match_header = re.search(r'\]\s*Deportes:\s*(.*)', texto, re.IGNORECASE)
@@ -271,7 +421,7 @@ def limpiar_jugadas(texto_crudo, logs_list: list = None):
         nombre = match_header.group(1).strip().upper()
         nombre = re.sub(r'[^\w\s]', '', nombre).strip()
         log(f"👤 ENCABEZADO DETECTADO: Jugador '{nombre}'")
-        return pd.Series([nombre, np.nan, np.nan, np.nan, "Pendiente", True])
+        return pd.Series([nombre, np.nan, np.nan, np.nan, "Pendiente", True, "RESET_BLOQUE"])
 
     # 2. Reemplazo de palabras clave de montos
     texto_modificado = re.sub(r'(?i)(\d+)\s*mil\b', r'\g<1>000', texto)
@@ -296,7 +446,11 @@ def limpiar_jugadas(texto_crudo, logs_list: list = None):
                 break
 
     # 5. Identificación de Parley / Jugadas Múltiples y Extracción de Pikes (Línea)
-    es_parley = re.search(r'\b(TRIPLE|TRIPLETE|SESTETA|TRIPLETA|QUINTETO|TRIPLETAS|TIPLETA|TRIPLETA|CUARTETA|CUARTETAS|QUINTETA|QUINTETAS|SEXTETA|SEXTETAS|QUINTA|\d+\s*CON)\b', jugada, re.IGNORECASE)
+    es_parley = re.search(
+        r'\b(TRIPLE|TRIPLETE|SESTETA|TRIPLETA|QUINTETO|TRIPLETAS|TIPLETA|CUARTETA|CUARTETAS|QUINTETA|QUINTETAS|SEXTETA|SEXTETAS|QUINTA|\d+\s*CON)\b',
+        jugada,
+        re.IGNORECASE
+    )
     if es_parley:
         jugada = "PARLEY"
         linea = np.nan
@@ -327,12 +481,23 @@ def limpiar_jugadas(texto_crudo, logs_list: list = None):
         if tipo_ab:
             jugada = f"{jugada}_{tipo_ab}" if jugada else tipo_ab
 
-        # Normalización con Fuzzy Matching (thefuzz)
-        jugada = normalizar_linea_apuesta(jugada, logs_list=logs_list)
+        deporte_pista = detectar_deporte_linea(texto, linea, deporte_bloque=deporte_bloque)
+        jugada_normalizada = normalizar_linea_apuesta(jugada, logs_list=logs_list, deporte_pista=deporte_pista)
+
+        # Si venía con un deporte_bloque (ej. NBA) pero no hizo match ahí (ej. equipo de fútbol),
+        # reintenta sin forzar el bloque
+        if (
+            jugada_normalizada == jugada
+            and deporte_bloque
+            and not re.search(r'\b(MLB|NBA|BASKET|BASKETBALL)\b', jugada, re.IGNORECASE)
+        ):
+            pista_sin_bloque = detectar_deporte_linea(texto, linea, deporte_bloque=None)
+            jugada_normalizada = normalizar_linea_apuesta(jugada, logs_list=logs_list, deporte_pista=pista_sin_bloque)
+
+        jugada = jugada_normalizada
 
     log(f"📊 RESULTADO FINAL -> Jugada: '{jugada}' | Monto: {monto} | Línea: {linea}")
-    return pd.Series([jugada, monto, linea, np.nan, "Pendiente", False])
-
+    return pd.Series([jugada, monto, linea, np.nan, "Pendiente", False, None])
 
 # ==============================================================================
 # 4. RUTAS Y ENDPOINTS DE LA APLICACIÓN
@@ -379,6 +544,7 @@ def index():
             df = pd.read_excel(file)
             primera_columna = df.columns[0]
             jugador_actual = ""
+            deporte_bloque_actual = None
 
             for i, row in df.iterrows():
                 # 1. Asignación garantizada de texto_raw al inicio del bucle
@@ -389,9 +555,13 @@ def index():
                     continue
 
                 logs_fila = []
-                
-                # 3. Procesar jugada y extraer serie limpia
-                serie_limpia = limpiar_jugadas(texto_raw, logs_list=logs_fila)
+
+                # 3. Procesar jugada y extraer serie limpia considerando el bloque activo
+                serie_limpia = limpiar_jugadas(
+                    texto_raw,
+                    logs_list=logs_fila,
+                    deporte_bloque=deporte_bloque_actual
+                )
 
                 jugada_limpia = serie_limpia[0]
                 monto_extraido = serie_limpia[1] if pd.notna(serie_limpia[1]) else ''
@@ -399,9 +569,14 @@ def index():
                 logro_extraido = serie_limpia[3] if pd.notna(serie_limpia[3]) else ''
                 resultado_estado = serie_limpia[4] if pd.notna(serie_limpia[4]) else 'Pendiente'
                 es_encabezado = serie_limpia[5]
+                marca_bloque = serie_limpia[6] if len(serie_limpia) > 6 else None
 
-                # 4. Descarte de separadores de deporte (Si es separador, no guarda en el reporte)
+                # 4. Separadores de deporte: actualizan el bloque y no se agregan como jugada
                 if es_encabezado and pd.isna(jugada_limpia):
+                    if marca_bloque in {"NBA", "MLB", "FUTBOL"}:
+                        deporte_bloque_actual = marca_bloque
+                    elif marca_bloque == "IGNORAR":
+                        deporte_bloque_actual = None
                     continue
 
                 # 5. Categorización del evento para la vista de reportes
@@ -426,8 +601,10 @@ def index():
                     }
                 })
 
-                # 7. Lógica de asignación a la tabla principal
+                # 7. Lógica de asignación a la tabla principal y reinicio de bloque al cambiar cliente
                 if es_encabezado:
+                    if marca_bloque == "RESET_BLOQUE":
+                        deporte_bloque_actual = None
                     jugador_actual = jugada_limpia
                     jugadas.append({
                         'jugador': jugador_actual,
@@ -472,7 +649,6 @@ def index():
         nombres_nba=nombres_nba,
         estado_deportes=cargar_estado_deportes()
     )
-
 
 @app.route('/favicon.ico')
 def favicon():
@@ -551,116 +727,68 @@ def listas_guardadas():
                            deporte_activo=deporte_activo, 
                            conteos=conteos)
 
-@app.route('/agregar_equivalencia', methods=['POST'])
-def agregar_equivalencia():
+def _guardar_equivalencia_deporte(deporte_key: str):
+    cfg = CONFIG_DEPORTES.get(deporte_key)
+    if not cfg:
+        return jsonify({"success": False, "mensaje": "Deporte no configurado."}), 400
+
     try:
         data = request.json or {}
-        oficial = data.get('oficial', '').strip().upper()
-        alias = data.get('alias', '').strip().upper()
+        oficial = str(data.get('oficial', '')).strip().upper()
+        alias = str(data.get('alias', '')).strip().upper()
 
         if not oficial or not alias:
             return jsonify({"success": False, "mensaje": "Faltan datos (equipo oficial o alias)."}), 400
 
-        equipos = cargar_equipos_mlb()
-        encontrado = False
+        ruta_json = cfg["json_path"]
+        equipos = cargar_json_seguro(ruta_json)
 
         for equipo in equipos:
-            if equipo.get('nombre_oficial', '').upper() == oficial:
-                aliases = equipo.get('aliases', [])
-                if alias not in [a.upper() for a in aliases]:
-                    aliases.append(alias)
-                    equipo['aliases'] = aliases
-                    encontrado = True
-                else:
-                    return jsonify({"success": True, "mensaje": f"El alias '{alias}' ya existía para {oficial}."})
-                break
+            if str(equipo.get('nombre_oficial', '')).strip().upper() == oficial:
+                aliases = equipo.get('aliases') or []
+                aliases_upper = {str(a).strip().upper() for a in aliases if a}
 
-        if encontrado:
-            with open(JSON_MLB_PATH, 'w', encoding='utf-8') as f:
-                json.dump(equipos, f, ensure_ascii=False, indent=4)
-            
-            inicializar_indice_normalizador()
-            return jsonify({"success": True, "mensaje": f"Alias '{alias}' guardado exitosamente para {oficial}."})
-        else:
-            return jsonify({"success": False, "mensaje": f"No se encontró el equipo oficial '{oficial}'."}), 404
+                if alias in aliases_upper:
+                    return jsonify({
+                        "success": True,
+                        "mensaje": f"El alias '{alias}' ya existía para {oficial}."
+                    })
+
+                aliases.append(alias)
+                equipo['aliases'] = aliases
+
+                with open(ruta_json, 'w', encoding='utf-8') as f:
+                    json.dump(equipos, f, ensure_ascii=False, indent=4)
+
+                inicializar_indice_normalizador()
+                return jsonify({
+                    "success": True,
+                    "mensaje": f"Alias '{alias}' guardado exitosamente para {oficial}."
+                })
+
+        return jsonify({
+            "success": False,
+            "mensaje": f"No se encontró el equipo oficial '{oficial}'."
+        }), 404
 
     except Exception as e:
-        print(f"❌ Error en /agregar_equivalencia: {e}")
+        print(f"❌ Error en equivalencia ({deporte_key}): {e}")
         return jsonify({"success": False, "mensaje": str(e)}), 500
+
+
+@app.route('/agregar_equivalencia', methods=['POST'])
+def agregar_equivalencia():
+    return _guardar_equivalencia_deporte("mlb")
+
 
 @app.route('/agregar_equivalencia_futbol', methods=['POST'])
 def agregar_equivalencia_futbol():
-    try:
-        data = request.json or {}
-        oficial = data.get('oficial', '').strip().upper()
-        alias = data.get('alias', '').strip().upper()
+    return _guardar_equivalencia_deporte("futbol")
 
-        if not oficial or not alias:
-            return jsonify({"success": False, "mensaje": "Faltan datos (equipo oficial o alias)."}), 400
-
-        equipos = cargar_equipos_futbol()
-        encontrado = False
-
-        for equipo in equipos:
-            if equipo.get('nombre_oficial', '').upper() == oficial:
-                aliases = equipo.get('aliases', [])
-                if alias not in [a.upper() for a in aliases]:
-                    aliases.append(alias)
-                    equipo['aliases'] = aliases
-                    encontrado = True
-                else:
-                    return jsonify({"success": True, "mensaje": f"El alias '{alias}' ya existía para {oficial}."})
-                break
-
-        if encontrado:
-            with open(JSON_FUTBOL_PATH, 'w', encoding='utf-8') as f:
-                json.dump(equipos, f, ensure_ascii=False, indent=4)
-            
-            inicializar_indice_normalizador()
-            return jsonify({"success": True, "mensaje": f"Alias '{alias}' guardado para {oficial}."})
-        else:
-            return jsonify({"success": False, "mensaje": f"No se encontró el equipo oficial '{oficial}'."}), 404
-
-    except Exception as e:
-        print(f"❌ Error en /agregar_equivalencia_futbol: {e}")
-        return jsonify({"success": False, "mensaje": str(e)}), 500
 
 @app.route('/agregar_equivalencia_nba', methods=['POST'])
 def agregar_equivalencia_nba():
-    try:
-        data = request.json or {}
-        oficial = data.get('oficial', '').strip().upper()
-        alias = data.get('alias', '').strip().upper()
-
-        if not oficial or not alias:
-            return jsonify({"success": False, "mensaje": "Faltan datos (equipo oficial o alias)."}), 400
-
-        equipos = cargar_equipos_nba()
-        encontrado = False
-
-        for equipo in equipos:
-            if equipo.get('nombre_oficial', '').upper() == oficial:
-                aliases = equipo.get('aliases', [])
-                if alias not in [a.upper() for a in aliases]:
-                    aliases.append(alias)
-                    equipo['aliases'] = aliases
-                    encontrado = True
-                else:
-                    return jsonify({"success": True, "mensaje": f"El alias '{alias}' ya existía para {oficial}."})
-                break
-
-        if encontrado:
-            with open(JSON_NBA_PATH, 'w', encoding='utf-8') as f:
-                json.dump(equipos, f, ensure_ascii=False, indent=4)
-            
-            inicializar_indice_normalizador()
-            return jsonify({"success": True, "mensaje": f"Alias '{alias}' guardado exitosamente para {oficial}."})
-        else:
-            return jsonify({"success": False, "mensaje": f"No se encontró el equipo oficial '{oficial}'."}), 404
-
-    except Exception as e:
-        print(f"❌ Error en /agregar_equivalencia_nba: {e}")
-        return jsonify({"success": False, "mensaje": str(e)}), 500
+    return _guardar_equivalencia_deporte("nba")
 
 @app.route('/importar_raw_futbol', methods=['POST'])
 def importar_raw_futbol():
@@ -768,10 +896,18 @@ def obtener_resultados_mlb(fecha_str, logs_audit=None):
             if not raw_away or not raw_home:
                 continue
 
-            # Normalización segura
+            # Normalización segura priorizando MLB
             try:
-                away_team = normalizar_linea_apuesta(raw_away) if 'normalizar_linea_apuesta' in globals() else raw_away.upper()
-                home_team = normalizar_linea_apuesta(raw_home) if 'normalizar_linea_apuesta' in globals() else raw_home.upper()
+                away_team = (
+                    normalizar_linea_apuesta(raw_away, deporte_pista="MLB")
+                    if "normalizar_linea_apuesta" in globals()
+                    else raw_away.upper()
+                )
+                home_team = (
+                    normalizar_linea_apuesta(raw_home, deporte_pista="MLB")
+                    if "normalizar_linea_apuesta" in globals()
+                    else raw_home.upper()
+                )
             except Exception:
                 away_team = raw_away.upper()
                 home_team = raw_home.upper()
@@ -782,6 +918,7 @@ def obtener_resultados_mlb(fecha_str, logs_audit=None):
             texto_juego = f"{away_team} {away_score} - {home_score} {home_team} ({status})"
 
             objeto_resultado = {
+                "deporte": "MLB",
                 "juego": texto_juego,
                 "estado": status,
                 "equipo1": away_team,
@@ -859,8 +996,16 @@ def obtener_resultados_nba(fecha_str, logs_audit=None, usar_cache_si_existe=Fals
                 continue
 
             try:
-                away_team = normalizar_linea_apuesta(raw_away) if "normalizar_linea_apuesta" in globals() else raw_away.upper()
-                home_team = normalizar_linea_apuesta(raw_home) if "normalizar_linea_apuesta" in globals() else raw_home.upper()
+                away_team = (
+                    normalizar_linea_apuesta(raw_away, deporte_pista="NBA")
+                    if "normalizar_linea_apuesta" in globals()
+                    else raw_away.upper()
+                )
+                home_team = (
+                    normalizar_linea_apuesta(raw_home, deporte_pista="NBA")
+                    if "normalizar_linea_apuesta" in globals()
+                    else raw_home.upper()
+                )
             except Exception:
                 away_team = raw_away.upper()
                 home_team = raw_home.upper()
@@ -871,6 +1016,7 @@ def obtener_resultados_nba(fecha_str, logs_audit=None, usar_cache_si_existe=Fals
             texto_juego = f"{away_team} {away_score} - {home_score} {home_team} ({status})"
 
             objeto_resultado = {
+                "deporte": "NBA",
                 "juego": texto_juego,
                 "estado": status,
                 "equipo1": away_team,
@@ -982,51 +1128,64 @@ def guardar_marcadores_api():
 
 
 def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=None):
-    if logs_audit is None: logs_audit = []
-    if partidos_audit is None: partidos_audit = []
+    if logs_audit is None:
+        logs_audit = []
+    if partidos_audit is None:
+        partidos_audit = []
 
     marcadores = {}
     API_KEY = "d9eb8586e665d04f6dd5338bedcad974"
     url = "https://v3.football.api-sports.io/fixtures"
-    
+
     headers = {"x-apisports-key": API_KEY}
     params = {"date": fecha_str}
 
-    # 🛑 LISTA BLANCA DE LIGAS PRINCIPALES (Evita la basura de 1200 partidos)
+    # Lista blanca ordenada de menor a mayor por ID (verificada con ligas_futbol_api.json)
     LIGAS_PERMITIDAS = {
-        39,   # Premier League (Inglaterra)
-        40,   # Championship / Segunda División (Inglaterra)
-        45,   # FA Cup (Inglaterra)
-        140,  # La Liga (España)
-        141,  # Segunda División / LaLiga 2 (España)
-        143,  # Copa del Rey (España)
-        135,  # Serie A (Italia)
-        78,   # Bundesliga (Alemania)
-        61,   # Ligue 1 (Francia)
-        2,    # UEFA Champions League
-        3,    # UEFA Europa League
-        262,  # Liga MX (México)
-        128,  # Liga Profesional Argentina
-        13,   # Copa Libertadores
-        14,   # Copa Sudamericana
-        71,   # Brasileirao (Brasil)
-        253,  # MLS (Estados Unidos)
-        94,  # Primera Liga (Portugal)
-        204,  # Ssuper Liga (turkia)
-        119,  # Ssuper Liga (demark)
-        120,  # Primera Liga (Demark)
-        1141,  # Brasileirao serie B (Brasil)
-        46,  # EFL Trophy (ENGLAND)
-        40,  # Championship (ENGLAND)
-        45,  #FA Cup(ENGLAND)
-        143,  #COPA DEL REY (ESPÑA)
-        81,  #supercopa de alemania (germany)
-        529,  #COPA  (germany)
-        90,  #KNVB Beker  (netherland)
-        203,  #super liga  (turkia)
-        252,  #Division Profesional - Clausura  (paraguay)
-        5,  # UEFA NATIONAL LEAGUE
-        10,  # AMISTOSOS INTERNACIONALES
+        2,     # UEFA Champions League (World)
+        3,     # UEFA Europa League (World)
+        5,     # UEFA Nations League (World)
+        10,    # Friendlies / Amistosos Internacionales (World)
+        11,    # CONMEBOL Sudamericana (World)
+        13,    # CONMEBOL Libertadores (World)
+        14,    # UEFA Youth League (World)
+        39,    # Premier League (England)
+        40,    # Championship (England)
+        41,    # League One (England)
+        42,    # League Two (England)
+        43,    # National League (England)
+        45,    # FA Cup (England)
+        46,    # EFL Trophy (England)
+        61,    # Ligue 1 (France)
+        62,    # Ligue 2 (France)
+        71,    # Serie A / Brasileirao (Brazil)
+        72,    # Serie B / Brasileirao Serie B (Brazil)
+        78,    # Bundesliga (Germany)
+        81,    # DFB Pokal (Germany)
+        88,    # Eredivisie (Netherlands)
+        90,    # KNVB Beker (Netherlands)
+        94,    # Primeira Liga (Portugal)
+        110,   # Premier League (Wales)
+        119,   # Superliga (Denmark)
+        120,   # 1. Division (Denmark)
+        128,   # Liga Profesional Argentina (Argentina)
+        129,   # Primera Nacional (Argentina)
+        135,   # Serie A (Italy)
+        136,   # Serie B (Italy)
+        140,   # La Liga (Spain)
+        141,   # Segunda División (Spain)
+        143,   # Copa del Rey (Spain)
+        203,   # Süper Lig (Turkey)
+        204,   # 1. Lig (Turkey)
+        239,   # Primera A (Colombia)
+        252,   # Division Profesional - Clausura (Paraguay)
+        253,   # Major League Soccer / MLS (USA)
+        262,   # Liga MX (Mexico)
+        263,   # Liga de Expansión MX (Mexico)
+        332,   # Super Liga (Slovakia)
+        408,   # Premiership (Northern Ireland)
+        529,   # Super Cup (Germany)
+        1078,   # SWF Scottish Cup
     }
 
     try:
@@ -1062,7 +1221,7 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
                 partidos_filtrados += 1
                 teams = item.get("teams", {})
                 goals = item.get("goals", {})
-                
+
                 raw_home = teams.get("home", {}).get("name", "")
                 raw_away = teams.get("away", {}).get("name", "")
 
@@ -1074,12 +1233,21 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
                 liga_nombre = league.get("name", "Fútbol General")
 
                 func_normalizar = globals().get('normalizar_linea_apuesta')
-                home_team = func_normalizar(raw_home) if callable(func_normalizar) else raw_home.upper()
-                away_team = func_normalizar(raw_away) if callable(func_normalizar) else raw_away.upper()
+                home_team = (
+                    func_normalizar(raw_home, deporte_pista="FUTBOL")
+                    if callable(func_normalizar)
+                    else raw_home.upper()
+                )
+                away_team = (
+                    func_normalizar(raw_away, deporte_pista="FUTBOL")
+                    if callable(func_normalizar)
+                    else raw_away.upper()
+                )
 
                 texto_juego = f"{away_team} {away_score} - {home_score} {home_team} (Final)"
 
                 objeto_resultado = {
+                    "deporte": "FUTBOL",
                     "juego": texto_juego,
                     "estado": "Final",
                     "equipo1": away_team,
@@ -1091,7 +1259,6 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
                 marcadores[away_team] = {"jugada": away_team, **objeto_resultado}
                 marcadores[home_team] = {"jugada": home_team, **objeto_resultado}
 
-                # ✅ AGREGAR AUDITORÍA PARA QUE APAREZCA EL DESGLOSE EN LA VISTA WEB
                 partidos_audit.append({
                     "index": partidos_filtrados,
                     "fixture_id": fixture.get("id"),
@@ -1104,7 +1271,7 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
                     "estado_evaluado": "Final"
                 })
 
-            except Exception as inner_e:
+            except Exception:
                 continue
 
         logs_audit.append(f"✅ Partidos filtrados de ligas principales procesados: {partidos_filtrados}")
@@ -1137,11 +1304,13 @@ def evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido):
 
     jugada_upper = str(jugada_raw).upper().strip()
 
+    match_linea = re.search(r'([+-]?\d+(?:\.\d+)?)', str(linea_raw or ""))
+    tiene_linea_valida = match_linea is not None
     try:
-        match_linea = re.search(r'([+-]?\d+(?:\.\d+)?)', str(linea_raw))
         val_linea = float(match_linea.group(1)) if match_linea else 0.0
     except (ValueError, TypeError):
         val_linea = 0.0
+        tiene_linea_valida = False
 
     try:
         eq1 = str(datos_partido.get("equipo1", "")).strip().upper()
@@ -1158,6 +1327,8 @@ def evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido):
     if re.search(r'(^|[\s_])(ALTA|OVER|A)([\s_]|$)', jugada_upper) or any(
         kw in jugada_upper for kw in ["ALTA", "OVER", "_A"]
     ):
+        if not tiene_linea_valida or val_linea <= 0:
+            return "Revisar"
         if total_puntos > val_linea:
             return "G"
         elif total_puntos < val_linea:
@@ -1169,6 +1340,8 @@ def evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido):
     if re.search(r'(^|[\s_])(BAJA|UNDER|B)([\s_]|$)', jugada_upper) or any(
         kw in jugada_upper for kw in ["BAJA", "UNDER", "_B"]
     ):
+        if not tiene_linea_valida or val_linea <= 0:
+            return "Revisar"
         if total_puntos < val_linea:
             return "G"
         elif total_puntos > val_linea:
@@ -1194,39 +1367,94 @@ def evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido):
     else:
         return "T"
 
-
-def _buscar_datos_partido(equipo_limpio, mapa_resultados):
+def _buscar_datos_partido(equipo_limpio, mapa_resultados, deporte_pista=None):
     if not equipo_limpio or not mapa_resultados:
         return None
 
-    if equipo_limpio in mapa_resultados:
-        return mapa_resultados[equipo_limpio]
+    eq_norm = re.sub(r'\s+', ' ', str(equipo_limpio)).strip().upper()
+    if not eq_norm:
+        return None
 
-    # Coincidencia exacta por subcadena ignorando espacios dobles
-    eq_norm = re.sub(r'\s+', ' ', equipo_limpio).strip()
+    pista = (deporte_pista or "").strip().upper() or None
+    es_corto = len(eq_norm) <= 6
+
+    prioritarios = []
+    otros = []
+
     for eq_key, datos in mapa_resultados.items():
+        if not isinstance(datos, dict):
+            continue
         key_norm = re.sub(r'\s+', ' ', str(eq_key)).strip().upper()
-        if key_norm and (key_norm == eq_norm or (len(key_norm) >= 4 and key_norm in eq_norm) or (len(eq_norm) >= 4 and eq_norm in key_norm)):
-            return datos
+        if not key_norm:
+            continue
 
-    # Respaldo opcional con thefuzz si está disponible en el proyecto
-    try:
-        from thefuzz import fuzz
+        dep_partido = str(datos.get("deporte") or "").strip().upper()
+        if not dep_partido:
+            dep_partido = (detectar_deporte_linea(f"{key_norm} {datos.get('juego', '')}") or "").upper()
+
+        if pista and dep_partido == pista:
+            prioritarios.append((key_norm, datos))
+        else:
+            otros.append((key_norm, datos))
+
+    grupos = [prioritarios, otros] if pista else [prioritarios + otros]
+
+    for grupo in grupos:
+        if not grupo:
+            continue
+
+        # 1. Coincidencia exacta
+        for key_norm, datos in grupo:
+            if key_norm == eq_norm:
+                return datos
+
+        # 2. Subcadena / palabra completa (más estricto si el nombre es corto)
+        for key_norm, datos in grupo:
+            if es_corto:
+                if re.search(rf'\b{re.escape(eq_norm)}\b', key_norm):
+                    return datos
+            elif len(key_norm) >= 4 and (key_norm in eq_norm or eq_norm in key_norm):
+                return datos
+
+        # 3. Respaldo con thefuzz con umbral más alto en nombres cortos
+        umbral_busqueda = 90 if es_corto else 85
         mejor_score = 0
         mejor_datos = None
-        for eq_key, datos in mapa_resultados.items():
-            key_norm = re.sub(r'\s+', ' ', str(eq_key)).strip().upper()
+
+        for key_norm, datos in grupo:
             score = fuzz.token_set_ratio(eq_norm, key_norm)
             if score > mejor_score:
                 mejor_score = score
                 mejor_datos = datos
-        if mejor_score >= 85:
+
+        if mejor_datos and mejor_score >= umbral_busqueda:
             return mejor_datos
-    except Exception:
-        pass
 
     return None
 
+def limpiar_nombre_equipo_evaluacion(jugada_texto: str) -> str:
+    """
+    Limpia guiones bajos y palabras de relleno ('FUTBOL', 'FUBOL', 'FC', etc.)
+    en cualquier posición para obtener el nombre base del equipo al buscar el partido,
+    sin alterar 'ALTA' ni 'BAJA' en la jugada original.
+    """
+    if not jugada_texto:
+        return ""
+
+    texto = str(jugada_texto).upper().replace("_", " ")
+
+    texto_nfkd = unicodedata.normalize("NFD", texto)
+    texto = "".join(c for c in texto_nfkd if unicodedata.category(c) != "Mn")
+
+    etiquetas_ruido = [
+        r"\bFUTBOL\b", r"\bFUBOL\b", r"\bBEISBOL\b", r"\bFC\b",
+        r"\bMLB\b", r"\bNBA\b",
+        r"\bML\b", r"\bRL\b", r"\bSPREAD\b", r"\bPAREJO\b"
+    ]
+    for patron in etiquetas_ruido:
+        texto = re.sub(patron, " ", texto, flags=re.IGNORECASE)
+
+    return re.sub(r"\s+", " ", texto).strip()
 
 @app.route('/pintar_resultados_tabla', methods=['POST'])
 def pintar_resultados_tabla():
@@ -1258,7 +1486,6 @@ def pintar_resultados_tabla():
             if not isinstance(contenido, dict):
                 continue
 
-            # Soporte para estructura cruda de BallDontLie {"data": [...]} si se lee su caché
             if "data" in contenido and isinstance(contenido["data"], list) and not any(
                 isinstance(v, dict) and ("marcador_equipo1" in v or "estado" in v)
                 for v in contenido.values()
@@ -1271,8 +1498,8 @@ def pintar_resultados_tabla():
                         continue
 
                     try:
-                        eq1 = normalizar_linea_apuesta(visitor) if "normalizar_linea_apuesta" in globals() else visitor.strip().upper()
-                        eq2 = normalizar_linea_apuesta(home) if "normalizar_linea_apuesta" in globals() else home.strip().upper()
+                        eq1 = normalizar_linea_apuesta(visitor, deporte_pista="NBA") if "normalizar_linea_apuesta" in globals() else visitor.strip().upper()
+                        eq2 = normalizar_linea_apuesta(home, deporte_pista="NBA") if "normalizar_linea_apuesta" in globals() else home.strip().upper()
                     except Exception:
                         eq1 = visitor.strip().upper()
                         eq2 = home.strip().upper()
@@ -1280,6 +1507,7 @@ def pintar_resultados_tabla():
                     sc1 = str(0 if g.get("visitor_team_score") is None else g.get("visitor_team_score"))
                     sc2 = str(0 if g.get("home_team_score") is None else g.get("home_team_score"))
                     obj = {
+                        "deporte": "NBA",
                         "juego": f"{eq1} {sc1} - {sc2} {eq2} ({status})",
                         "estado": status,
                         "equipo1": eq1,
@@ -1291,12 +1519,19 @@ def pintar_resultados_tabla():
                     mapa_combinado.setdefault(eq2, {"jugada": eq2, **obj})
                 archivos_cargados += 1
             else:
-                # marcadores_guardados.json: si se lee primero, tiene prioridad sobre respaldos
                 for k, v in contenido.items():
                     if isinstance(v, dict):
                         clave = str(k).strip().upper()
                         if clave not in mapa_combinado:
-                            mapa_combinado[clave] = v
+                            item = dict(v)
+                            if not item.get("deporte"):
+                                if "nba" in nombre_archivo.lower():
+                                    item["deporte"] = "NBA"
+                                else:
+                                    dep_inferido = detectar_deporte_linea(f"{clave} {item.get('juego', '')}")
+                                    if dep_inferido:
+                                        item["deporte"] = dep_inferido
+                            mapa_combinado[clave] = item
                 archivos_cargados += 1
 
         if archivos_cargados == 0 or not mapa_combinado:
@@ -1314,18 +1549,30 @@ def pintar_resultados_tabla():
             jugada_raw = str(fila.get('jugada', '')).strip().upper()
             linea_raw = str(fila.get('linea', '0.0')).strip()
 
-            if jugada_raw in etiquetas_ignorar:
+            # Ignorar etiquetas conocidas o líneas que no contienen letras (ej. '⚽')
+            if jugada_raw in etiquetas_ignorar or not re.search(r'[A-ZÁÉÍÓÚÑ]', jugada_raw):
                 fila['resultado'] = "-"
                 continue
 
-            equipo_limpio = re.sub(
-                r'(_|\s+)(MLB|NBA|FUTBOL|FÚTBOL|BÉISBOL|ALTA|BAJA|OVER|UNDER|ML|RL|SPREAD|A|B)$',
+            equipo_limpio = limpiar_nombre_equipo_evaluacion(jugada_raw)
+            equipo_busqueda = re.sub(
+                r'\b(ALTA|BAJA|OVER|UNDER)\b',
                 '',
-                jugada_raw,
+                equipo_limpio,
                 flags=re.IGNORECASE
-            ).strip()
+            )
+            equipo_busqueda = re.sub(r'\s+', ' ', equipo_busqueda).strip()
 
-            datos_partido = _buscar_datos_partido(equipo_limpio, mapa_combinado)
+            if not equipo_busqueda:
+                fila['resultado'] = "-"
+                continue
+
+            deporte_pista = detectar_deporte_linea(f"{jugada_raw} {equipo_busqueda}", linea_raw)
+            datos_partido = _buscar_datos_partido(
+                equipo_busqueda,
+                mapa_combinado,
+                deporte_pista=deporte_pista
+            )
 
             if datos_partido:
                 fila['resultado'] = evaluar_resultado_jugada(jugada_raw, linea_raw, datos_partido)

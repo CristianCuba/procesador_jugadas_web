@@ -1,0 +1,32 @@
+{
+    "fecha_actualizacion": "2026-11-29 07:35:48",
+    "total_partidos": 1,
+    "partidos": [
+        {
+            "total": "216.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "315",
+                "nombre": "ORLANDO",
+                "nombre_ocr": "Orlando",
+                "rol": "favorito",
+                "ml": "-225",
+                "rl_linea": "-6",
+                "rl_cuota": "-110",
+                "total": "216.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "312",
+                "nombre": "WASHINGTON",
+                "nombre_ocr": "Washington",
+                "rol": "hembra",
+                "ml": "+189",
+                "rl_linea": "+6",
+                "rl_cuota": "-110",
+                "total": "216.5",
+                "total_cuota": "-110"
+            }
+        }
+    ]
+}

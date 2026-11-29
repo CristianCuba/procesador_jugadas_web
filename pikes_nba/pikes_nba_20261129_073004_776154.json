@@ -1,0 +1,110 @@
+{
+    "fecha_actualizacion": "2026-11-29 07:30:04",
+    "total_partidos": 4,
+    "partidos": [
+        {
+            "total": "212.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "311",
+                "nombre": "BROOKLYN",
+                "nombre_ocr": "Brooklyn",
+                "rol": "hembra",
+                "ml": "+211",
+                "rl_linea": "+6.5",
+                "rl_cuota": "-110",
+                "total": "212.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "2884",
+                "nombre": "CHARLOTTE",
+                "nombre_ocr": "Charlotte",
+                "rol": "favorito",
+                "ml": "-255",
+                "rl_linea": "-6.5",
+                "rl_cuota": "-110",
+                "total": "212.5",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "222.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "3877",
+                "nombre": "OKLAHOMA CITY",
+                "nombre_ocr": "Oklahoma City",
+                "rol": "favorito",
+                "ml": "",
+                "rl_linea": "-13",
+                "rl_cuota": "-110",
+                "total": "222.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "320",
+                "nombre": "MILWAUKEE",
+                "nombre_ocr": "Milwaukee",
+                "rol": "hembra",
+                "ml": "",
+                "rl_linea": "+13",
+                "rl_cuota": "-110",
+                "total": "222.5",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "231",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "319",
+                "nombre": "INDIANA",
+                "nombre_ocr": "Indiana",
+                "rol": "favorito",
+                "ml": "-120",
+                "rl_linea": "-1.5",
+                "rl_cuota": "-110",
+                "total": "231",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "322",
+                "nombre": "CHICAGO",
+                "nombre_ocr": "Chicago",
+                "rol": "hembra",
+                "ml": "+100",
+                "rl_linea": "+1.5",
+                "rl_cuota": "-110",
+                "total": "231",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "220.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "316",
+                "nombre": "PHILADELPHIA",
+                "nombre_ocr": "Philadelphia",
+                "rol": "hembra",
+                "ml": "",
+                "rl_linea": "+13.5",
+                "rl_cuota": "-110",
+                "total": "220.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "326",
+                "nombre": "HOUSTON",
+                "nombre_ocr": "Houston",
+                "rol": "favorito",
+                "ml": "",
+                "rl_linea": "-13.5",
+                "rl_cuota": "-110",
+                "total": "220.5",
+                "total_cuota": "-110"
+            }
+        }
+    ]
+}

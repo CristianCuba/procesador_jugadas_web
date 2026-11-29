@@ -1,182 +1,2322 @@
 {
-    "BOTAFOGO": {
-        "jugada": "BOTAFOGO",
-        "juego": "BOTAFOGO 0 - 4 CORINTHIANS (Final)",
+    "SANTA FE BOGOTA": {
+        "jugada": "SANTA FE BOGOTA",
+        "deporte": "FUTBOL",
+        "juego": "SANTA FE BOGOTA 1 - 0 DEPORTIVO MORON (Final)",
         "estado": "Final",
-        "equipo1": "BOTAFOGO",
-        "marcador_equipo1": "0",
-        "equipo2": "CORINTHIANS",
-        "marcador_equipo2": "4"
-    },
-    "CORINTHIANS": {
-        "jugada": "CORINTHIANS",
-        "juego": "BOTAFOGO 0 - 4 CORINTHIANS (Final)",
-        "estado": "Final",
-        "equipo1": "BOTAFOGO",
-        "marcador_equipo1": "0",
-        "equipo2": "CORINTHIANS",
-        "marcador_equipo2": "4"
-    },
-    "BAHIA": {
-        "jugada": "BAHIA",
-        "juego": "BAHIA 0 - 0 GREMIO (Final)",
-        "estado": "Final",
-        "equipo1": "BAHIA",
-        "marcador_equipo1": "0",
-        "equipo2": "GREMIO",
+        "equipo1": "SANTA FE BOGOTA",
+        "marcador_equipo1": "1",
+        "equipo2": "DEPORTIVO MORON",
         "marcador_equipo2": "0"
     },
-    "GREMIO": {
-        "jugada": "GREMIO",
-        "juego": "BAHIA 0 - 0 GREMIO (Final)",
+    "DEPORTIVO MORON": {
+        "jugada": "DEPORTIVO MORON",
+        "deporte": "FUTBOL",
+        "juego": "SANTA FE BOGOTA 1 - 0 DEPORTIVO MORON (Final)",
         "estado": "Final",
-        "equipo1": "BAHIA",
-        "marcador_equipo1": "0",
-        "equipo2": "GREMIO",
+        "equipo1": "SANTA FE BOGOTA",
+        "marcador_equipo1": "1",
+        "equipo2": "DEPORTIVO MORON",
         "marcador_equipo2": "0"
     },
-    "Czechia U17": {
-        "jugada": "Czechia U17",
-        "juego": "Czechia U17 0 - 4 Switzerland U17 (Final)",
+    "GIMNASIA Y TIRO": {
+        "jugada": "GIMNASIA Y TIRO",
+        "deporte": "FUTBOL",
+        "juego": "GIMNASIA Y TIRO 1 - 1 TRISTAN SUAREZ (Final)",
         "estado": "Final",
-        "equipo1": "Czechia U17",
-        "marcador_equipo1": "0",
-        "equipo2": "Switzerland U17",
-        "marcador_equipo2": "4"
+        "equipo1": "GIMNASIA Y TIRO",
+        "marcador_equipo1": "1",
+        "equipo2": "TRISTAN SUAREZ",
+        "marcador_equipo2": "1"
     },
-    "Switzerland U17": {
-        "jugada": "Switzerland U17",
-        "juego": "Czechia U17 0 - 4 Switzerland U17 (Final)",
+    "TRISTAN SUAREZ": {
+        "jugada": "TRISTAN SUAREZ",
+        "deporte": "FUTBOL",
+        "juego": "GIMNASIA Y TIRO 1 - 1 TRISTAN SUAREZ (Final)",
         "estado": "Final",
-        "equipo1": "Czechia U17",
+        "equipo1": "GIMNASIA Y TIRO",
+        "marcador_equipo1": "1",
+        "equipo2": "TRISTAN SUAREZ",
+        "marcador_equipo2": "1"
+    },
+    "INTER MIAMI": {
+        "jugada": "INTER MIAMI",
+        "deporte": "FUTBOL",
+        "juego": "INTER MIAMI 0 - 1 COLUMBUS CREW (Final)",
+        "estado": "Final",
+        "equipo1": "INTER MIAMI",
         "marcador_equipo1": "0",
-        "equipo2": "Switzerland U17",
-        "marcador_equipo2": "4"
+        "equipo2": "COLUMBUS CREW",
+        "marcador_equipo2": "1"
+    },
+    "COLUMBUS CREW": {
+        "jugada": "COLUMBUS CREW",
+        "deporte": "FUTBOL",
+        "juego": "INTER MIAMI 0 - 1 COLUMBUS CREW (Final)",
+        "estado": "Final",
+        "equipo1": "INTER MIAMI",
+        "marcador_equipo1": "0",
+        "equipo2": "COLUMBUS CREW",
+        "marcador_equipo2": "1"
+    },
+    "AMERICA DE CALI": {
+        "jugada": "AMERICA DE CALI",
+        "deporte": "FUTBOL",
+        "juego": "AMERICA DE CALI 0 - 0 MILLONARIOS (Final)",
+        "estado": "Final",
+        "equipo1": "AMERICA DE CALI",
+        "marcador_equipo1": "0",
+        "equipo2": "MILLONARIOS",
+        "marcador_equipo2": "0"
+    },
+    "MILLONARIOS": {
+        "jugada": "MILLONARIOS",
+        "deporte": "FUTBOL",
+        "juego": "AMERICA DE CALI 0 - 0 MILLONARIOS (Final)",
+        "estado": "Final",
+        "equipo1": "AMERICA DE CALI",
+        "marcador_equipo1": "0",
+        "equipo2": "MILLONARIOS",
+        "marcador_equipo2": "0"
+    },
+    "VANCOUVER WHITECAPS": {
+        "jugada": "VANCOUVER WHITECAPS",
+        "deporte": "FUTBOL",
+        "juego": "VANCOUVER WHITECAPS 1 - 0 REAL SALT LAKE (Final)",
+        "estado": "Final",
+        "equipo1": "VANCOUVER WHITECAPS",
+        "marcador_equipo1": "1",
+        "equipo2": "REAL SALT LAKE",
+        "marcador_equipo2": "0"
+    },
+    "REAL SALT LAKE": {
+        "jugada": "REAL SALT LAKE",
+        "deporte": "FUTBOL",
+        "juego": "VANCOUVER WHITECAPS 1 - 0 REAL SALT LAKE (Final)",
+        "estado": "Final",
+        "equipo1": "VANCOUVER WHITECAPS",
+        "marcador_equipo1": "1",
+        "equipo2": "REAL SALT LAKE",
+        "marcador_equipo2": "0"
+    },
+    "Batman Petrolspor": {
+        "jugada": "Batman Petrolspor",
+        "deporte": "FUTBOL",
+        "juego": "Batman Petrolspor 4 - 1 Bandırmaspor (Final)",
+        "estado": "Final",
+        "equipo1": "Batman Petrolspor",
+        "marcador_equipo1": "4",
+        "equipo2": "Bandırmaspor",
+        "marcador_equipo2": "1"
+    },
+    "Bandırmaspor": {
+        "jugada": "Bandırmaspor",
+        "deporte": "FUTBOL",
+        "juego": "Batman Petrolspor 4 - 1 Bandırmaspor (Final)",
+        "estado": "Final",
+        "equipo1": "Batman Petrolspor",
+        "marcador_equipo1": "4",
+        "equipo2": "Bandırmaspor",
+        "marcador_equipo2": "1"
+    },
+    "Bodrum FK": {
+        "jugada": "Bodrum FK",
+        "deporte": "FUTBOL",
+        "juego": "Bodrum FK 4 - 0 Sivasspor (Final)",
+        "estado": "Final",
+        "equipo1": "Bodrum FK",
+        "marcador_equipo1": "4",
+        "equipo2": "Sivasspor",
+        "marcador_equipo2": "0"
+    },
+    "Sivasspor": {
+        "jugada": "Sivasspor",
+        "deporte": "FUTBOL",
+        "juego": "Bodrum FK 4 - 0 Sivasspor (Final)",
+        "estado": "Final",
+        "equipo1": "Bodrum FK",
+        "marcador_equipo1": "4",
+        "equipo2": "Sivasspor",
+        "marcador_equipo2": "0"
+    },
+    "Vendsyssel FF": {
+        "jugada": "Vendsyssel FF",
+        "deporte": "FUTBOL",
+        "juego": "Vendsyssel FF 1 - 1 Hillerød (Final)",
+        "estado": "Final",
+        "equipo1": "Vendsyssel FF",
+        "marcador_equipo1": "1",
+        "equipo2": "Hillerød",
+        "marcador_equipo2": "1"
     },
     "Hillerød": {
         "jugada": "Hillerød",
-        "juego": "Hillerød 1 - 4 FC Fredericia (Final)",
+        "deporte": "FUTBOL",
+        "juego": "Vendsyssel FF 1 - 1 Hillerød (Final)",
         "estado": "Final",
-        "equipo1": "Hillerød",
+        "equipo1": "Vendsyssel FF",
         "marcador_equipo1": "1",
-        "equipo2": "FC Fredericia",
-        "marcador_equipo2": "4"
+        "equipo2": "Hillerød",
+        "marcador_equipo2": "1"
     },
-    "FC Fredericia": {
-        "jugada": "FC Fredericia",
-        "juego": "Hillerød 1 - 4 FC Fredericia (Final)",
+    "Aarhus Fremad": {
+        "jugada": "Aarhus Fremad",
+        "deporte": "FUTBOL",
+        "juego": "Aarhus Fremad 0 - 1 HB Koge (Final)",
         "estado": "Final",
-        "equipo1": "Hillerød",
-        "marcador_equipo1": "1",
-        "equipo2": "FC Fredericia",
-        "marcador_equipo2": "4"
+        "equipo1": "Aarhus Fremad",
+        "marcador_equipo1": "0",
+        "equipo2": "HB Koge",
+        "marcador_equipo2": "1"
     },
-    "INTERNACIONAL": {
-        "jugada": "INTERNACIONAL",
-        "juego": "INTERNACIONAL 1 - 2 VASCO DA GAMA (Final)",
+    "HB Koge": {
+        "jugada": "HB Koge",
+        "deporte": "FUTBOL",
+        "juego": "Aarhus Fremad 0 - 1 HB Koge (Final)",
         "estado": "Final",
-        "equipo1": "INTERNACIONAL",
+        "equipo1": "Aarhus Fremad",
+        "marcador_equipo1": "0",
+        "equipo2": "HB Koge",
+        "marcador_equipo2": "1"
+    },
+    "CHARLTON": {
+        "jugada": "CHARLTON",
+        "deporte": "FUTBOL",
+        "juego": "CHARLTON 0 - 1 BLACKBURN (Final)",
+        "estado": "Final",
+        "equipo1": "CHARLTON",
+        "marcador_equipo1": "0",
+        "equipo2": "BLACKBURN",
+        "marcador_equipo2": "1"
+    },
+    "BLACKBURN": {
+        "jugada": "BLACKBURN",
+        "deporte": "FUTBOL",
+        "juego": "CHARLTON 0 - 1 BLACKBURN (Final)",
+        "estado": "Final",
+        "equipo1": "CHARLTON",
+        "marcador_equipo1": "0",
+        "equipo2": "BLACKBURN",
+        "marcador_equipo2": "1"
+    },
+    "Wolves": {
+        "jugada": "Wolves",
+        "deporte": "FUTBOL",
+        "juego": "Wolves 0 - 0 LINCOLN (Final)",
+        "estado": "Final",
+        "equipo1": "Wolves",
+        "marcador_equipo1": "0",
+        "equipo2": "LINCOLN",
+        "marcador_equipo2": "0"
+    },
+    "LINCOLN": {
+        "jugada": "LINCOLN",
+        "deporte": "FUTBOL",
+        "juego": "Wolves 0 - 0 LINCOLN (Final)",
+        "estado": "Final",
+        "equipo1": "Wolves",
+        "marcador_equipo1": "0",
+        "equipo2": "LINCOLN",
+        "marcador_equipo2": "0"
+    },
+    "Norwich": {
+        "jugada": "Norwich",
+        "deporte": "FUTBOL",
+        "juego": "Norwich 1 - 1 PRESTON (Final)",
+        "estado": "Final",
+        "equipo1": "Norwich",
         "marcador_equipo1": "1",
-        "equipo2": "VASCO DA GAMA",
+        "equipo2": "PRESTON",
+        "marcador_equipo2": "1"
+    },
+    "PRESTON": {
+        "jugada": "PRESTON",
+        "deporte": "FUTBOL",
+        "juego": "Norwich 1 - 1 PRESTON (Final)",
+        "estado": "Final",
+        "equipo1": "Norwich",
+        "marcador_equipo1": "1",
+        "equipo2": "PRESTON",
+        "marcador_equipo2": "1"
+    },
+    "Tranmere": {
+        "jugada": "Tranmere",
+        "deporte": "FUTBOL",
+        "juego": "Tranmere 3 - 1 BRISTOL ROVERS (Final)",
+        "estado": "Final",
+        "equipo1": "Tranmere",
+        "marcador_equipo1": "3",
+        "equipo2": "BRISTOL ROVERS",
+        "marcador_equipo2": "1"
+    },
+    "BRISTOL ROVERS": {
+        "jugada": "BRISTOL ROVERS",
+        "deporte": "FUTBOL",
+        "juego": "Tranmere 3 - 1 BRISTOL ROVERS (Final)",
+        "estado": "Final",
+        "equipo1": "Tranmere",
+        "marcador_equipo1": "3",
+        "equipo2": "BRISTOL ROVERS",
+        "marcador_equipo2": "1"
+    },
+    "CRAWLEY TOWN": {
+        "jugada": "CRAWLEY TOWN",
+        "deporte": "FUTBOL",
+        "juego": "CRAWLEY TOWN 0 - 0 EXETER CITY (Final)",
+        "estado": "Final",
+        "equipo1": "CRAWLEY TOWN",
+        "marcador_equipo1": "0",
+        "equipo2": "EXETER CITY",
+        "marcador_equipo2": "0"
+    },
+    "EXETER CITY": {
+        "jugada": "EXETER CITY",
+        "deporte": "FUTBOL",
+        "juego": "CRAWLEY TOWN 0 - 0 EXETER CITY (Final)",
+        "estado": "Final",
+        "equipo1": "CRAWLEY TOWN",
+        "marcador_equipo1": "0",
+        "equipo2": "EXETER CITY",
+        "marcador_equipo2": "0"
+    },
+    "NOTTS COUNTY": {
+        "jugada": "NOTTS COUNTY",
+        "deporte": "FUTBOL",
+        "juego": "NOTTS COUNTY 0 - 0 MILTON KEYNES DONS (Final)",
+        "estado": "Final",
+        "equipo1": "NOTTS COUNTY",
+        "marcador_equipo1": "0",
+        "equipo2": "MILTON KEYNES DONS",
+        "marcador_equipo2": "0"
+    },
+    "MILTON KEYNES DONS": {
+        "jugada": "MILTON KEYNES DONS",
+        "deporte": "FUTBOL",
+        "juego": "NOTTS COUNTY 0 - 0 MILTON KEYNES DONS (Final)",
+        "estado": "Final",
+        "equipo1": "NOTTS COUNTY",
+        "marcador_equipo1": "0",
+        "equipo2": "MILTON KEYNES DONS",
+        "marcador_equipo2": "0"
+    },
+    "CAMBRIDGE UNITED": {
+        "jugada": "CAMBRIDGE UNITED",
+        "deporte": "FUTBOL",
+        "juego": "CAMBRIDGE UNITED 2 - 1 PETERBOROUGH (Final)",
+        "estado": "Final",
+        "equipo1": "CAMBRIDGE UNITED",
+        "marcador_equipo1": "2",
+        "equipo2": "PETERBOROUGH",
+        "marcador_equipo2": "1"
+    },
+    "PETERBOROUGH": {
+        "jugada": "PETERBOROUGH",
+        "deporte": "FUTBOL",
+        "juego": "CAMBRIDGE UNITED 2 - 1 PETERBOROUGH (Final)",
+        "estado": "Final",
+        "equipo1": "CAMBRIDGE UNITED",
+        "marcador_equipo1": "2",
+        "equipo2": "PETERBOROUGH",
+        "marcador_equipo2": "1"
+    },
+    "CAERNARFON TOWN": {
+        "jugada": "CAERNARFON TOWN",
+        "deporte": "FUTBOL",
+        "juego": "CAERNARFON TOWN 2 - 2 Barry Town (Final)",
+        "estado": "Final",
+        "equipo1": "CAERNARFON TOWN",
+        "marcador_equipo1": "2",
+        "equipo2": "Barry Town",
         "marcador_equipo2": "2"
     },
-    "VASCO DA GAMA": {
-        "jugada": "VASCO DA GAMA",
-        "juego": "INTERNACIONAL 1 - 2 VASCO DA GAMA (Final)",
+    "Barry Town": {
+        "jugada": "Barry Town",
+        "deporte": "FUTBOL",
+        "juego": "CAERNARFON TOWN 2 - 2 Barry Town (Final)",
         "estado": "Final",
-        "equipo1": "INTERNACIONAL",
-        "marcador_equipo1": "1",
-        "equipo2": "VASCO DA GAMA",
+        "equipo1": "CAERNARFON TOWN",
+        "marcador_equipo1": "2",
+        "equipo2": "Barry Town",
         "marcador_equipo2": "2"
     },
-    "RB BRAGANTINO": {
-        "jugada": "RB BRAGANTINO",
-        "juego": "RB BRAGANTINO 1 - 2 VITORIA (Final)",
+    "ALDERSHOT TOWN": {
+        "jugada": "ALDERSHOT TOWN",
+        "deporte": "FUTBOL",
+        "juego": "ALDERSHOT TOWN 1 - 0 AFC Fylde (Final)",
         "estado": "Final",
-        "equipo1": "RB BRAGANTINO",
+        "equipo1": "ALDERSHOT TOWN",
+        "marcador_equipo1": "1",
+        "equipo2": "AFC Fylde",
+        "marcador_equipo2": "0"
+    },
+    "AFC Fylde": {
+        "jugada": "AFC Fylde",
+        "deporte": "FUTBOL",
+        "juego": "ALDERSHOT TOWN 1 - 0 AFC Fylde (Final)",
+        "estado": "Final",
+        "equipo1": "ALDERSHOT TOWN",
+        "marcador_equipo1": "1",
+        "equipo2": "AFC Fylde",
+        "marcador_equipo2": "0"
+    },
+    "Barrow": {
+        "jugada": "Barrow",
+        "deporte": "FUTBOL",
+        "juego": "Barrow 2 - 1 Woking (Final)",
+        "estado": "Final",
+        "equipo1": "Barrow",
+        "marcador_equipo1": "2",
+        "equipo2": "Woking",
+        "marcador_equipo2": "1"
+    },
+    "Woking": {
+        "jugada": "Woking",
+        "deporte": "FUTBOL",
+        "juego": "Barrow 2 - 1 Woking (Final)",
+        "estado": "Final",
+        "equipo1": "Barrow",
+        "marcador_equipo1": "2",
+        "equipo2": "Woking",
+        "marcador_equipo2": "1"
+    },
+    "FC ANDORRA": {
+        "jugada": "FC ANDORRA",
+        "deporte": "FUTBOL",
+        "juego": "FC ANDORRA 1 - 4 LAS PALMAS (Final)",
+        "estado": "Final",
+        "equipo1": "FC ANDORRA",
+        "marcador_equipo1": "1",
+        "equipo2": "LAS PALMAS",
+        "marcador_equipo2": "4"
+    },
+    "LAS PALMAS": {
+        "jugada": "LAS PALMAS",
+        "deporte": "FUTBOL",
+        "juego": "FC ANDORRA 1 - 4 LAS PALMAS (Final)",
+        "estado": "Final",
+        "equipo1": "FC ANDORRA",
+        "marcador_equipo1": "1",
+        "equipo2": "LAS PALMAS",
+        "marcador_equipo2": "4"
+    },
+    "RAYO VALLECANO": {
+        "jugada": "RAYO VALLECANO",
+        "deporte": "FUTBOL",
+        "juego": "RAYO VALLECANO 1 - 0 BETIS (Final)",
+        "estado": "Final",
+        "equipo1": "RAYO VALLECANO",
+        "marcador_equipo1": "1",
+        "equipo2": "BETIS",
+        "marcador_equipo2": "0"
+    },
+    "BETIS": {
+        "jugada": "BETIS",
+        "deporte": "FUTBOL",
+        "juego": "RAYO VALLECANO 1 - 0 BETIS (Final)",
+        "estado": "Final",
+        "equipo1": "RAYO VALLECANO",
+        "marcador_equipo1": "1",
+        "equipo2": "BETIS",
+        "marcador_equipo2": "0"
+    },
+    "GENCLERBIRLIGI AN": {
+        "jugada": "GENCLERBIRLIGI AN",
+        "deporte": "FUTBOL",
+        "juego": "GENCLERBIRLIGI AN 1 - 3 SAMSUNSPOR (Final)",
+        "estado": "Final",
+        "equipo1": "GENCLERBIRLIGI AN",
+        "marcador_equipo1": "1",
+        "equipo2": "SAMSUNSPOR",
+        "marcador_equipo2": "3"
+    },
+    "SAMSUNSPOR": {
+        "jugada": "SAMSUNSPOR",
+        "deporte": "FUTBOL",
+        "juego": "GENCLERBIRLIGI AN 1 - 3 SAMSUNSPOR (Final)",
+        "estado": "Final",
+        "equipo1": "GENCLERBIRLIGI AN",
+        "marcador_equipo1": "1",
+        "equipo2": "SAMSUNSPOR",
+        "marcador_equipo2": "3"
+    },
+    "Bursaspor": {
+        "jugada": "Bursaspor",
+        "deporte": "FUTBOL",
+        "juego": "Bursaspor 1 - 1 Vanspor FK (Final)",
+        "estado": "Final",
+        "equipo1": "Bursaspor",
+        "marcador_equipo1": "1",
+        "equipo2": "Vanspor FK",
+        "marcador_equipo2": "1"
+    },
+    "Vanspor FK": {
+        "jugada": "Vanspor FK",
+        "deporte": "FUTBOL",
+        "juego": "Bursaspor 1 - 1 Vanspor FK (Final)",
+        "estado": "Final",
+        "equipo1": "Bursaspor",
+        "marcador_equipo1": "1",
+        "equipo2": "Vanspor FK",
+        "marcador_equipo2": "1"
+    },
+    "PARMA": {
+        "jugada": "PARMA",
+        "deporte": "FUTBOL",
+        "juego": "PARMA 0 - 3 FROSINONE (Final)",
+        "estado": "Final",
+        "equipo1": "PARMA",
+        "marcador_equipo1": "0",
+        "equipo2": "FROSINONE",
+        "marcador_equipo2": "3"
+    },
+    "FROSINONE": {
+        "jugada": "FROSINONE",
+        "deporte": "FUTBOL",
+        "juego": "PARMA 0 - 3 FROSINONE (Final)",
+        "estado": "Final",
+        "equipo1": "PARMA",
+        "marcador_equipo1": "0",
+        "equipo2": "FROSINONE",
+        "marcador_equipo2": "3"
+    },
+    "LINFIELD": {
+        "jugada": "LINFIELD",
+        "deporte": "FUTBOL",
+        "juego": "LINFIELD 3 - 0 CRUSADERS (Final)",
+        "estado": "Final",
+        "equipo1": "LINFIELD",
+        "marcador_equipo1": "3",
+        "equipo2": "CRUSADERS",
+        "marcador_equipo2": "0"
+    },
+    "CRUSADERS": {
+        "jugada": "CRUSADERS",
+        "deporte": "FUTBOL",
+        "juego": "LINFIELD 3 - 0 CRUSADERS (Final)",
+        "estado": "Final",
+        "equipo1": "LINFIELD",
+        "marcador_equipo1": "3",
+        "equipo2": "CRUSADERS",
+        "marcador_equipo2": "0"
+    },
+    "VIRTUS ENTELLA": {
+        "jugada": "VIRTUS ENTELLA",
+        "deporte": "FUTBOL",
+        "juego": "VIRTUS ENTELLA 0 - 2 Ascoli (Final)",
+        "estado": "Final",
+        "equipo1": "VIRTUS ENTELLA",
+        "marcador_equipo1": "0",
+        "equipo2": "Ascoli",
+        "marcador_equipo2": "2"
+    },
+    "Ascoli": {
+        "jugada": "Ascoli",
+        "deporte": "FUTBOL",
+        "juego": "VIRTUS ENTELLA 0 - 2 Ascoli (Final)",
+        "estado": "Final",
+        "equipo1": "VIRTUS ENTELLA",
+        "marcador_equipo1": "0",
+        "equipo2": "Ascoli",
+        "marcador_equipo2": "2"
+    },
+    "JUVE STABIA": {
+        "jugada": "JUVE STABIA",
+        "deporte": "FUTBOL",
+        "juego": "JUVE STABIA 1 - 3 CARRARESE (Final)",
+        "estado": "Final",
+        "equipo1": "JUVE STABIA",
+        "marcador_equipo1": "1",
+        "equipo2": "CARRARESE",
+        "marcador_equipo2": "3"
+    },
+    "CARRARESE": {
+        "jugada": "CARRARESE",
+        "deporte": "FUTBOL",
+        "juego": "JUVE STABIA 1 - 3 CARRARESE (Final)",
+        "estado": "Final",
+        "equipo1": "JUVE STABIA",
+        "marcador_equipo1": "1",
+        "equipo2": "CARRARESE",
+        "marcador_equipo2": "3"
+    },
+    "HELLAS VERONA": {
+        "jugada": "HELLAS VERONA",
+        "deporte": "FUTBOL",
+        "juego": "HELLAS VERONA 2 - 2 EMPOLI (Final)",
+        "estado": "Final",
+        "equipo1": "HELLAS VERONA",
+        "marcador_equipo1": "2",
+        "equipo2": "EMPOLI",
+        "marcador_equipo2": "2"
+    },
+    "EMPOLI": {
+        "jugada": "EMPOLI",
+        "deporte": "FUTBOL",
+        "juego": "HELLAS VERONA 2 - 2 EMPOLI (Final)",
+        "estado": "Final",
+        "equipo1": "HELLAS VERONA",
+        "marcador_equipo1": "2",
+        "equipo2": "EMPOLI",
+        "marcador_equipo2": "2"
+    },
+    "RUZOMBEROK": {
+        "jugada": "RUZOMBEROK",
+        "deporte": "FUTBOL",
+        "juego": "RUZOMBEROK 0 - 1 DUKLA BANSKA BYSTRICA (Final)",
+        "estado": "Final",
+        "equipo1": "RUZOMBEROK",
+        "marcador_equipo1": "0",
+        "equipo2": "DUKLA BANSKA BYSTRICA",
+        "marcador_equipo2": "1"
+    },
+    "DUKLA BANSKA BYSTRICA": {
+        "jugada": "DUKLA BANSKA BYSTRICA",
+        "deporte": "FUTBOL",
+        "juego": "RUZOMBEROK 0 - 1 DUKLA BANSKA BYSTRICA (Final)",
+        "estado": "Final",
+        "equipo1": "RUZOMBEROK",
+        "marcador_equipo1": "0",
+        "equipo2": "DUKLA BANSKA BYSTRICA",
+        "marcador_equipo2": "1"
+    },
+    "ZILINA": {
+        "jugada": "ZILINA",
+        "deporte": "FUTBOL",
+        "juego": "ZILINA 3 - 0 KOMARNO (Final)",
+        "estado": "Final",
+        "equipo1": "ZILINA",
+        "marcador_equipo1": "3",
+        "equipo2": "KOMARNO",
+        "marcador_equipo2": "0"
+    },
+    "KOMARNO": {
+        "jugada": "KOMARNO",
+        "deporte": "FUTBOL",
+        "juego": "ZILINA 3 - 0 KOMARNO (Final)",
+        "estado": "Final",
+        "equipo1": "ZILINA",
+        "marcador_equipo1": "3",
+        "equipo2": "KOMARNO",
+        "marcador_equipo2": "0"
+    },
+    "Dunajska Streda": {
+        "jugada": "Dunajska Streda",
+        "deporte": "FUTBOL",
+        "juego": "Dunajska Streda 1 - 1 PODBREZOVA (Final)",
+        "estado": "Final",
+        "equipo1": "Dunajska Streda",
+        "marcador_equipo1": "1",
+        "equipo2": "PODBREZOVA",
+        "marcador_equipo2": "1"
+    },
+    "PODBREZOVA": {
+        "jugada": "PODBREZOVA",
+        "deporte": "FUTBOL",
+        "juego": "Dunajska Streda 1 - 1 PODBREZOVA (Final)",
+        "estado": "Final",
+        "equipo1": "Dunajska Streda",
+        "marcador_equipo1": "1",
+        "equipo2": "PODBREZOVA",
+        "marcador_equipo2": "1"
+    },
+    "UNION BERLIN": {
+        "jugada": "UNION BERLIN",
+        "deporte": "FUTBOL",
+        "juego": "UNION BERLIN 1 - 2 FSV Mainz 05 (Final)",
+        "estado": "Final",
+        "equipo1": "UNION BERLIN",
+        "marcador_equipo1": "1",
+        "equipo2": "FSV Mainz 05",
+        "marcador_equipo2": "2"
+    },
+    "FSV Mainz 05": {
+        "jugada": "FSV Mainz 05",
+        "deporte": "FUTBOL",
+        "juego": "UNION BERLIN 1 - 2 FSV Mainz 05 (Final)",
+        "estado": "Final",
+        "equipo1": "UNION BERLIN",
+        "marcador_equipo1": "1",
+        "equipo2": "FSV Mainz 05",
+        "marcador_equipo2": "2"
+    },
+    "BAYERN MUNICH": {
+        "jugada": "BAYERN MUNICH",
+        "deporte": "FUTBOL",
+        "juego": "BAYERN MUNICH 0 - 0 HAMBURG SV (Final)",
+        "estado": "Final",
+        "equipo1": "BAYERN MUNICH",
+        "marcador_equipo1": "0",
+        "equipo2": "HAMBURG SV",
+        "marcador_equipo2": "0"
+    },
+    "HAMBURG SV": {
+        "jugada": "HAMBURG SV",
+        "deporte": "FUTBOL",
+        "juego": "BAYERN MUNICH 0 - 0 HAMBURG SV (Final)",
+        "estado": "Final",
+        "equipo1": "BAYERN MUNICH",
+        "marcador_equipo1": "0",
+        "equipo2": "HAMBURG SV",
+        "marcador_equipo2": "0"
+    },
+    "ELVERSBERG": {
+        "jugada": "ELVERSBERG",
+        "deporte": "FUTBOL",
+        "juego": "ELVERSBERG 0 - 5 1. FC Köln (Final)",
+        "estado": "Final",
+        "equipo1": "ELVERSBERG",
+        "marcador_equipo1": "0",
+        "equipo2": "1. FC Köln",
+        "marcador_equipo2": "5"
+    },
+    "1. FC Köln": {
+        "jugada": "1. FC Köln",
+        "deporte": "FUTBOL",
+        "juego": "ELVERSBERG 0 - 5 1. FC Köln (Final)",
+        "estado": "Final",
+        "equipo1": "ELVERSBERG",
+        "marcador_equipo1": "0",
+        "equipo2": "1. FC Köln",
+        "marcador_equipo2": "5"
+    },
+    "FC Schalke 04": {
+        "jugada": "FC Schalke 04",
+        "deporte": "FUTBOL",
+        "juego": "FC Schalke 04 1 - 8 SC Paderborn 07 (Final)",
+        "estado": "Final",
+        "equipo1": "FC Schalke 04",
+        "marcador_equipo1": "1",
+        "equipo2": "SC Paderborn 07",
+        "marcador_equipo2": "8"
+    },
+    "SC Paderborn 07": {
+        "jugada": "SC Paderborn 07",
+        "deporte": "FUTBOL",
+        "juego": "FC Schalke 04 1 - 8 SC Paderborn 07 (Final)",
+        "estado": "Final",
+        "equipo1": "FC Schalke 04",
+        "marcador_equipo1": "1",
+        "equipo2": "SC Paderborn 07",
+        "marcador_equipo2": "8"
+    },
+    "COVENTRY CITY": {
+        "jugada": "COVENTRY CITY",
+        "deporte": "FUTBOL",
+        "juego": "COVENTRY CITY 0 - 3 Leeds (Final)",
+        "estado": "Final",
+        "equipo1": "COVENTRY CITY",
+        "marcador_equipo1": "0",
+        "equipo2": "Leeds",
+        "marcador_equipo2": "3"
+    },
+    "Leeds": {
+        "jugada": "Leeds",
+        "deporte": "FUTBOL",
+        "juego": "COVENTRY CITY 0 - 3 Leeds (Final)",
+        "estado": "Final",
+        "equipo1": "COVENTRY CITY",
+        "marcador_equipo1": "0",
+        "equipo2": "Leeds",
+        "marcador_equipo2": "3"
+    },
+    "BRENTFORD": {
+        "jugada": "BRENTFORD",
+        "deporte": "FUTBOL",
+        "juego": "BRENTFORD 4 - 0 MANCHESTER UNITED (Final)",
+        "estado": "Final",
+        "equipo1": "BRENTFORD",
+        "marcador_equipo1": "4",
+        "equipo2": "MANCHESTER UNITED",
+        "marcador_equipo2": "0"
+    },
+    "MANCHESTER UNITED": {
+        "jugada": "MANCHESTER UNITED",
+        "deporte": "FUTBOL",
+        "juego": "BRENTFORD 4 - 0 MANCHESTER UNITED (Final)",
+        "estado": "Final",
+        "equipo1": "BRENTFORD",
+        "marcador_equipo1": "4",
+        "equipo2": "MANCHESTER UNITED",
+        "marcador_equipo2": "0"
+    },
+    "CARRICK RANGERS": {
+        "jugada": "CARRICK RANGERS",
+        "deporte": "FUTBOL",
+        "juego": "CARRICK RANGERS 2 - 1 BANGOR (Final)",
+        "estado": "Final",
+        "equipo1": "CARRICK RANGERS",
+        "marcador_equipo1": "2",
+        "equipo2": "BANGOR",
+        "marcador_equipo2": "1"
+    },
+    "BANGOR": {
+        "jugada": "BANGOR",
+        "deporte": "FUTBOL",
+        "juego": "CARRICK RANGERS 2 - 1 BANGOR (Final)",
+        "estado": "Final",
+        "equipo1": "CARRICK RANGERS",
+        "marcador_equipo1": "2",
+        "equipo2": "BANGOR",
+        "marcador_equipo2": "1"
+    },
+    "PORTADOWN": {
+        "jugada": "PORTADOWN",
+        "deporte": "FUTBOL",
+        "juego": "PORTADOWN 0 - 2 Limavady United (Final)",
+        "estado": "Final",
+        "equipo1": "PORTADOWN",
+        "marcador_equipo1": "0",
+        "equipo2": "Limavady United",
+        "marcador_equipo2": "2"
+    },
+    "Limavady United": {
+        "jugada": "Limavady United",
+        "deporte": "FUTBOL",
+        "juego": "PORTADOWN 0 - 2 Limavady United (Final)",
+        "estado": "Final",
+        "equipo1": "PORTADOWN",
+        "marcador_equipo1": "0",
+        "equipo2": "Limavady United",
+        "marcador_equipo2": "2"
+    },
+    "Bolton": {
+        "jugada": "Bolton",
+        "deporte": "FUTBOL",
+        "juego": "Bolton 4 - 2 BIRMINGHAM CITY (Final)",
+        "estado": "Final",
+        "equipo1": "Bolton",
+        "marcador_equipo1": "4",
+        "equipo2": "BIRMINGHAM CITY",
+        "marcador_equipo2": "2"
+    },
+    "BIRMINGHAM CITY": {
+        "jugada": "BIRMINGHAM CITY",
+        "deporte": "FUTBOL",
+        "juego": "Bolton 4 - 2 BIRMINGHAM CITY (Final)",
+        "estado": "Final",
+        "equipo1": "Bolton",
+        "marcador_equipo1": "4",
+        "equipo2": "BIRMINGHAM CITY",
+        "marcador_equipo2": "2"
+    },
+    "WATFORD": {
+        "jugada": "WATFORD",
+        "deporte": "FUTBOL",
+        "juego": "WATFORD 0 - 0 Derby (Final)",
+        "estado": "Final",
+        "equipo1": "WATFORD",
+        "marcador_equipo1": "0",
+        "equipo2": "Derby",
+        "marcador_equipo2": "0"
+    },
+    "Derby": {
+        "jugada": "Derby",
+        "deporte": "FUTBOL",
+        "juego": "WATFORD 0 - 0 Derby (Final)",
+        "estado": "Final",
+        "equipo1": "WATFORD",
+        "marcador_equipo1": "0",
+        "equipo2": "Derby",
+        "marcador_equipo2": "0"
+    },
+    "BURNLEY FC": {
+        "jugada": "BURNLEY FC",
+        "deporte": "FUTBOL",
+        "juego": "BURNLEY FC 1 - 0 MILLWALL (Final)",
+        "estado": "Final",
+        "equipo1": "BURNLEY FC",
+        "marcador_equipo1": "1",
+        "equipo2": "MILLWALL",
+        "marcador_equipo2": "0"
+    },
+    "MILLWALL": {
+        "jugada": "MILLWALL",
+        "deporte": "FUTBOL",
+        "juego": "BURNLEY FC 1 - 0 MILLWALL (Final)",
+        "estado": "Final",
+        "equipo1": "BURNLEY FC",
+        "marcador_equipo1": "1",
+        "equipo2": "MILLWALL",
+        "marcador_equipo2": "0"
+    },
+    "SHEFFIELD UTD": {
+        "jugada": "SHEFFIELD UTD",
+        "deporte": "FUTBOL",
+        "juego": "SHEFFIELD UTD 1 - 1 QPR (Final)",
+        "estado": "Final",
+        "equipo1": "SHEFFIELD UTD",
+        "marcador_equipo1": "1",
+        "equipo2": "QPR",
+        "marcador_equipo2": "1"
+    },
+    "QPR": {
+        "jugada": "QPR",
+        "deporte": "FUTBOL",
+        "juego": "SHEFFIELD UTD 1 - 1 QPR (Final)",
+        "estado": "Final",
+        "equipo1": "SHEFFIELD UTD",
+        "marcador_equipo1": "1",
+        "equipo2": "QPR",
+        "marcador_equipo2": "1"
+    },
+    "BRISTOL CITY": {
+        "jugada": "BRISTOL CITY",
+        "deporte": "FUTBOL",
+        "juego": "BRISTOL CITY 0 - 1 WEST BROMWICH (Final)",
+        "estado": "Final",
+        "equipo1": "BRISTOL CITY",
+        "marcador_equipo1": "0",
+        "equipo2": "WEST BROMWICH",
+        "marcador_equipo2": "1"
+    },
+    "WEST BROMWICH": {
+        "jugada": "WEST BROMWICH",
+        "deporte": "FUTBOL",
+        "juego": "BRISTOL CITY 0 - 1 WEST BROMWICH (Final)",
+        "estado": "Final",
+        "equipo1": "BRISTOL CITY",
+        "marcador_equipo1": "0",
+        "equipo2": "WEST BROMWICH",
+        "marcador_equipo2": "1"
+    },
+    "STOKE CITY": {
+        "jugada": "STOKE CITY",
+        "deporte": "FUTBOL",
+        "juego": "STOKE CITY 0 - 1 WEST HAM (Final)",
+        "estado": "Final",
+        "equipo1": "STOKE CITY",
+        "marcador_equipo1": "0",
+        "equipo2": "WEST HAM",
+        "marcador_equipo2": "1"
+    },
+    "WEST HAM": {
+        "jugada": "WEST HAM",
+        "deporte": "FUTBOL",
+        "juego": "STOKE CITY 0 - 1 WEST HAM (Final)",
+        "estado": "Final",
+        "equipo1": "STOKE CITY",
+        "marcador_equipo1": "0",
+        "equipo2": "WEST HAM",
+        "marcador_equipo2": "1"
+    },
+    "PORTSMOUTH": {
+        "jugada": "PORTSMOUTH",
+        "deporte": "FUTBOL",
+        "juego": "PORTSMOUTH 0 - 1 WREXHAM (Final)",
+        "estado": "Final",
+        "equipo1": "PORTSMOUTH",
+        "marcador_equipo1": "0",
+        "equipo2": "WREXHAM",
+        "marcador_equipo2": "1"
+    },
+    "WREXHAM": {
+        "jugada": "WREXHAM",
+        "deporte": "FUTBOL",
+        "juego": "PORTSMOUTH 0 - 1 WREXHAM (Final)",
+        "estado": "Final",
+        "equipo1": "PORTSMOUTH",
+        "marcador_equipo1": "0",
+        "equipo2": "WREXHAM",
+        "marcador_equipo2": "1"
+    },
+    "York": {
+        "jugada": "York",
+        "deporte": "FUTBOL",
+        "juego": "York 1 - 2 Colchester (Final)",
+        "estado": "Final",
+        "equipo1": "York",
+        "marcador_equipo1": "1",
+        "equipo2": "Colchester",
+        "marcador_equipo2": "2"
+    },
+    "Colchester": {
+        "jugada": "Colchester",
+        "deporte": "FUTBOL",
+        "juego": "York 1 - 2 Colchester (Final)",
+        "estado": "Final",
+        "equipo1": "York",
+        "marcador_equipo1": "1",
+        "equipo2": "Colchester",
+        "marcador_equipo2": "2"
+    },
+    "Grimsby": {
+        "jugada": "Grimsby",
+        "deporte": "FUTBOL",
+        "juego": "Grimsby 3 - 2 Crewe (Final)",
+        "estado": "Final",
+        "equipo1": "Grimsby",
+        "marcador_equipo1": "3",
+        "equipo2": "Crewe",
+        "marcador_equipo2": "2"
+    },
+    "Crewe": {
+        "jugada": "Crewe",
+        "deporte": "FUTBOL",
+        "juego": "Grimsby 3 - 2 Crewe (Final)",
+        "estado": "Final",
+        "equipo1": "Grimsby",
+        "marcador_equipo1": "3",
+        "equipo2": "Crewe",
+        "marcador_equipo2": "2"
+    },
+    "ACCRINGTON": {
+        "jugada": "ACCRINGTON",
+        "deporte": "FUTBOL",
+        "juego": "ACCRINGTON 1 - 1 FLEETWOOD TOWN (Final)",
+        "estado": "Final",
+        "equipo1": "ACCRINGTON",
+        "marcador_equipo1": "1",
+        "equipo2": "FLEETWOOD TOWN",
+        "marcador_equipo2": "1"
+    },
+    "FLEETWOOD TOWN": {
+        "jugada": "FLEETWOOD TOWN",
+        "deporte": "FUTBOL",
+        "juego": "ACCRINGTON 1 - 1 FLEETWOOD TOWN (Final)",
+        "estado": "Final",
+        "equipo1": "ACCRINGTON",
+        "marcador_equipo1": "1",
+        "equipo2": "FLEETWOOD TOWN",
+        "marcador_equipo2": "1"
+    },
+    "NEWPORT COUNTY": {
+        "jugada": "NEWPORT COUNTY",
+        "deporte": "FUTBOL",
+        "juego": "NEWPORT COUNTY 2 - 3 PORT VALE (Final)",
+        "estado": "Final",
+        "equipo1": "NEWPORT COUNTY",
+        "marcador_equipo1": "2",
+        "equipo2": "PORT VALE",
+        "marcador_equipo2": "3"
+    },
+    "PORT VALE": {
+        "jugada": "PORT VALE",
+        "deporte": "FUTBOL",
+        "juego": "NEWPORT COUNTY 2 - 3 PORT VALE (Final)",
+        "estado": "Final",
+        "equipo1": "NEWPORT COUNTY",
+        "marcador_equipo1": "2",
+        "equipo2": "PORT VALE",
+        "marcador_equipo2": "3"
+    },
+    "Barnet": {
+        "jugada": "Barnet",
+        "deporte": "FUTBOL",
+        "juego": "Barnet 1 - 2 ROCHDALE (Final)",
+        "estado": "Final",
+        "equipo1": "Barnet",
+        "marcador_equipo1": "1",
+        "equipo2": "ROCHDALE",
+        "marcador_equipo2": "2"
+    },
+    "ROCHDALE": {
+        "jugada": "ROCHDALE",
+        "deporte": "FUTBOL",
+        "juego": "Barnet 1 - 2 ROCHDALE (Final)",
+        "estado": "Final",
+        "equipo1": "Barnet",
+        "marcador_equipo1": "1",
+        "equipo2": "ROCHDALE",
+        "marcador_equipo2": "2"
+    },
+    "Oldham": {
+        "jugada": "Oldham",
+        "deporte": "FUTBOL",
+        "juego": "Oldham 0 - 5 ROTHERHAM (Final)",
+        "estado": "Final",
+        "equipo1": "Oldham",
+        "marcador_equipo1": "0",
+        "equipo2": "ROTHERHAM",
+        "marcador_equipo2": "5"
+    },
+    "ROTHERHAM": {
+        "jugada": "ROTHERHAM",
+        "deporte": "FUTBOL",
+        "juego": "Oldham 0 - 5 ROTHERHAM (Final)",
+        "estado": "Final",
+        "equipo1": "Oldham",
+        "marcador_equipo1": "0",
+        "equipo2": "ROTHERHAM",
+        "marcador_equipo2": "5"
+    },
+    "GILLINGHAM": {
+        "jugada": "GILLINGHAM",
+        "deporte": "FUTBOL",
+        "juego": "GILLINGHAM 2 - 1 SALFORD CITY (Final)",
+        "estado": "Final",
+        "equipo1": "GILLINGHAM",
+        "marcador_equipo1": "2",
+        "equipo2": "SALFORD CITY",
+        "marcador_equipo2": "1"
+    },
+    "SALFORD CITY": {
+        "jugada": "SALFORD CITY",
+        "deporte": "FUTBOL",
+        "juego": "GILLINGHAM 2 - 1 SALFORD CITY (Final)",
+        "estado": "Final",
+        "equipo1": "GILLINGHAM",
+        "marcador_equipo1": "2",
+        "equipo2": "SALFORD CITY",
+        "marcador_equipo2": "1"
+    },
+    "CHELTENHAM TOWN.": {
+        "jugada": "CHELTENHAM TOWN.",
+        "deporte": "FUTBOL",
+        "juego": "CHELTENHAM TOWN. 3 - 1 SHREWSBURY (Final)",
+        "estado": "Final",
+        "equipo1": "CHELTENHAM TOWN.",
+        "marcador_equipo1": "3",
+        "equipo2": "SHREWSBURY",
+        "marcador_equipo2": "1"
+    },
+    "SHREWSBURY": {
+        "jugada": "SHREWSBURY",
+        "deporte": "FUTBOL",
+        "juego": "CHELTENHAM TOWN. 3 - 1 SHREWSBURY (Final)",
+        "estado": "Final",
+        "equipo1": "CHELTENHAM TOWN.",
+        "marcador_equipo1": "3",
+        "equipo2": "SHREWSBURY",
+        "marcador_equipo2": "1"
+    },
+    "CHESTERFIELD": {
+        "jugada": "CHESTERFIELD",
+        "deporte": "FUTBOL",
+        "juego": "CHESTERFIELD 2 - 0 SWINDON TOWN (Final)",
+        "estado": "Final",
+        "equipo1": "CHESTERFIELD",
+        "marcador_equipo1": "2",
+        "equipo2": "SWINDON TOWN",
+        "marcador_equipo2": "0"
+    },
+    "SWINDON TOWN": {
+        "jugada": "SWINDON TOWN",
+        "deporte": "FUTBOL",
+        "juego": "CHESTERFIELD 2 - 0 SWINDON TOWN (Final)",
+        "estado": "Final",
+        "equipo1": "CHESTERFIELD",
+        "marcador_equipo1": "2",
+        "equipo2": "SWINDON TOWN",
+        "marcador_equipo2": "0"
+    },
+    "SOUTHAMPTON": {
+        "jugada": "SOUTHAMPTON",
+        "deporte": "FUTBOL",
+        "juego": "SOUTHAMPTON 0 - 3 WALSALL (Final)",
+        "estado": "Final",
+        "equipo1": "SOUTHAMPTON",
+        "marcador_equipo1": "0",
+        "equipo2": "WALSALL",
+        "marcador_equipo2": "3"
+    },
+    "WALSALL": {
+        "jugada": "WALSALL",
+        "deporte": "FUTBOL",
+        "juego": "SOUTHAMPTON 0 - 3 WALSALL (Final)",
+        "estado": "Final",
+        "equipo1": "SOUTHAMPTON",
+        "marcador_equipo1": "0",
+        "equipo2": "WALSALL",
+        "marcador_equipo2": "3"
+    },
+    "BARNSLEY": {
+        "jugada": "BARNSLEY",
+        "deporte": "FUTBOL",
+        "juego": "BARNSLEY 0 - 2 AFC WIMBLEDON (Final)",
+        "estado": "Final",
+        "equipo1": "BARNSLEY",
+        "marcador_equipo1": "0",
+        "equipo2": "AFC WIMBLEDON",
+        "marcador_equipo2": "2"
+    },
+    "AFC WIMBLEDON": {
+        "jugada": "AFC WIMBLEDON",
+        "deporte": "FUTBOL",
+        "juego": "BARNSLEY 0 - 2 AFC WIMBLEDON (Final)",
+        "estado": "Final",
+        "equipo1": "BARNSLEY",
+        "marcador_equipo1": "0",
+        "equipo2": "AFC WIMBLEDON",
+        "marcador_equipo2": "2"
+    },
+    "BURTON ALBION": {
+        "jugada": "BURTON ALBION",
+        "deporte": "FUTBOL",
+        "juego": "BURTON ALBION 3 - 0 BROMLEY (Final)",
+        "estado": "Final",
+        "equipo1": "BURTON ALBION",
+        "marcador_equipo1": "3",
+        "equipo2": "BROMLEY",
+        "marcador_equipo2": "0"
+    },
+    "BROMLEY": {
+        "jugada": "BROMLEY",
+        "deporte": "FUTBOL",
+        "juego": "BURTON ALBION 3 - 0 BROMLEY (Final)",
+        "estado": "Final",
+        "equipo1": "BURTON ALBION",
+        "marcador_equipo1": "3",
+        "equipo2": "BROMLEY",
+        "marcador_equipo2": "0"
+    },
+    "MANSFIELD TOWN": {
+        "jugada": "MANSFIELD TOWN",
+        "deporte": "FUTBOL",
+        "juego": "MANSFIELD TOWN 0 - 1 LEICESTER (Final)",
+        "estado": "Final",
+        "equipo1": "MANSFIELD TOWN",
+        "marcador_equipo1": "0",
+        "equipo2": "LEICESTER",
+        "marcador_equipo2": "1"
+    },
+    "LEICESTER": {
+        "jugada": "LEICESTER",
+        "deporte": "FUTBOL",
+        "juego": "MANSFIELD TOWN 0 - 1 LEICESTER (Final)",
+        "estado": "Final",
+        "equipo1": "MANSFIELD TOWN",
+        "marcador_equipo1": "0",
+        "equipo2": "LEICESTER",
+        "marcador_equipo2": "1"
+    },
+    "OXFORD UTD": {
+        "jugada": "OXFORD UTD",
+        "deporte": "FUTBOL",
+        "juego": "OXFORD UTD 2 - 2 Luton (Final)",
+        "estado": "Final",
+        "equipo1": "OXFORD UTD",
+        "marcador_equipo1": "2",
+        "equipo2": "Luton",
+        "marcador_equipo2": "2"
+    },
+    "Luton": {
+        "jugada": "Luton",
+        "deporte": "FUTBOL",
+        "juego": "OXFORD UTD 2 - 2 Luton (Final)",
+        "estado": "Final",
+        "equipo1": "OXFORD UTD",
+        "marcador_equipo1": "2",
+        "equipo2": "Luton",
+        "marcador_equipo2": "2"
+    },
+    "READING": {
+        "jugada": "READING",
+        "deporte": "FUTBOL",
+        "juego": "READING 4 - 1 SHEFFIELD WEDNESDAY (Final)",
+        "estado": "Final",
+        "equipo1": "READING",
+        "marcador_equipo1": "4",
+        "equipo2": "SHEFFIELD WEDNESDAY",
+        "marcador_equipo2": "1"
+    },
+    "SHEFFIELD WEDNESDAY": {
+        "jugada": "SHEFFIELD WEDNESDAY",
+        "deporte": "FUTBOL",
+        "juego": "READING 4 - 1 SHEFFIELD WEDNESDAY (Final)",
+        "estado": "Final",
+        "equipo1": "READING",
+        "marcador_equipo1": "4",
+        "equipo2": "SHEFFIELD WEDNESDAY",
+        "marcador_equipo2": "1"
+    },
+    "BLACKPOOL": {
+        "jugada": "BLACKPOOL",
+        "deporte": "FUTBOL",
+        "juego": "BLACKPOOL 0 - 0 STEVENAGE (Final)",
+        "estado": "Final",
+        "equipo1": "BLACKPOOL",
+        "marcador_equipo1": "0",
+        "equipo2": "STEVENAGE",
+        "marcador_equipo2": "0"
+    },
+    "STEVENAGE": {
+        "jugada": "STEVENAGE",
+        "deporte": "FUTBOL",
+        "juego": "BLACKPOOL 0 - 0 STEVENAGE (Final)",
+        "estado": "Final",
+        "equipo1": "BLACKPOOL",
+        "marcador_equipo1": "0",
+        "equipo2": "STEVENAGE",
+        "marcador_equipo2": "0"
+    },
+    "LEYTON ORIENT": {
+        "jugada": "LEYTON ORIENT",
+        "deporte": "FUTBOL",
+        "juego": "LEYTON ORIENT 2 - 1 STOCKPORT COUNTY (Final)",
+        "estado": "Final",
+        "equipo1": "LEYTON ORIENT",
+        "marcador_equipo1": "2",
+        "equipo2": "STOCKPORT COUNTY",
+        "marcador_equipo2": "1"
+    },
+    "STOCKPORT COUNTY": {
+        "jugada": "STOCKPORT COUNTY",
+        "deporte": "FUTBOL",
+        "juego": "LEYTON ORIENT 2 - 1 STOCKPORT COUNTY (Final)",
+        "estado": "Final",
+        "equipo1": "LEYTON ORIENT",
+        "marcador_equipo1": "2",
+        "equipo2": "STOCKPORT COUNTY",
+        "marcador_equipo2": "1"
+    },
+    "PLYMOUTH": {
+        "jugada": "PLYMOUTH",
+        "deporte": "FUTBOL",
+        "juego": "PLYMOUTH 1 - 1 Wigan (Final)",
+        "estado": "Final",
+        "equipo1": "PLYMOUTH",
+        "marcador_equipo1": "1",
+        "equipo2": "Wigan",
+        "marcador_equipo2": "1"
+    },
+    "Wigan": {
+        "jugada": "Wigan",
+        "deporte": "FUTBOL",
+        "juego": "PLYMOUTH 1 - 1 Wigan (Final)",
+        "estado": "Final",
+        "equipo1": "PLYMOUTH",
+        "marcador_equipo1": "1",
+        "equipo2": "Wigan",
+        "marcador_equipo2": "1"
+    },
+    "BRADFORD": {
+        "jugada": "BRADFORD",
+        "deporte": "FUTBOL",
+        "juego": "BRADFORD 2 - 2 Wycombe (Final)",
+        "estado": "Final",
+        "equipo1": "BRADFORD",
+        "marcador_equipo1": "2",
+        "equipo2": "Wycombe",
+        "marcador_equipo2": "2"
+    },
+    "Wycombe": {
+        "jugada": "Wycombe",
+        "deporte": "FUTBOL",
+        "juego": "BRADFORD 2 - 2 Wycombe (Final)",
+        "estado": "Final",
+        "equipo1": "BRADFORD",
+        "marcador_equipo1": "2",
+        "equipo2": "Wycombe",
+        "marcador_equipo2": "2"
+    },
+    "Worthing": {
+        "jugada": "Worthing",
+        "deporte": "FUTBOL",
+        "juego": "Worthing 2 - 2 ALTRINCHAM (Final)",
+        "estado": "Final",
+        "equipo1": "Worthing",
+        "marcador_equipo1": "2",
+        "equipo2": "ALTRINCHAM",
+        "marcador_equipo2": "2"
+    },
+    "ALTRINCHAM": {
+        "jugada": "ALTRINCHAM",
+        "deporte": "FUTBOL",
+        "juego": "Worthing 2 - 2 ALTRINCHAM (Final)",
+        "estado": "Final",
+        "equipo1": "Worthing",
+        "marcador_equipo1": "2",
+        "equipo2": "ALTRINCHAM",
+        "marcador_equipo2": "2"
+    },
+    "Gateshead": {
+        "jugada": "Gateshead",
+        "deporte": "FUTBOL",
+        "juego": "Gateshead 1 - 3 BOREHAM WOOD (Final)",
+        "estado": "Final",
+        "equipo1": "Gateshead",
+        "marcador_equipo1": "1",
+        "equipo2": "BOREHAM WOOD",
+        "marcador_equipo2": "3"
+    },
+    "BOREHAM WOOD": {
+        "jugada": "BOREHAM WOOD",
+        "deporte": "FUTBOL",
+        "juego": "Gateshead 1 - 3 BOREHAM WOOD (Final)",
+        "estado": "Final",
+        "equipo1": "Gateshead",
+        "marcador_equipo1": "1",
+        "equipo2": "BOREHAM WOOD",
+        "marcador_equipo2": "3"
+    },
+    "KIDDERMINSTER HARRIERS": {
+        "jugada": "KIDDERMINSTER HARRIERS",
+        "deporte": "FUTBOL",
+        "juego": "KIDDERMINSTER HARRIERS 2 - 0 BOSTON UNITED (Final)",
+        "estado": "Final",
+        "equipo1": "KIDDERMINSTER HARRIERS",
+        "marcador_equipo1": "2",
+        "equipo2": "BOSTON UNITED",
+        "marcador_equipo2": "0"
+    },
+    "BOSTON UNITED": {
+        "jugada": "BOSTON UNITED",
+        "deporte": "FUTBOL",
+        "juego": "KIDDERMINSTER HARRIERS 2 - 0 BOSTON UNITED (Final)",
+        "estado": "Final",
+        "equipo1": "KIDDERMINSTER HARRIERS",
+        "marcador_equipo1": "2",
+        "equipo2": "BOSTON UNITED",
+        "marcador_equipo2": "0"
+    },
+    "Sutton Utd": {
+        "jugada": "Sutton Utd",
+        "deporte": "FUTBOL",
+        "juego": "Sutton Utd 0 - 3 CARLISLE (Final)",
+        "estado": "Final",
+        "equipo1": "Sutton Utd",
+        "marcador_equipo1": "0",
+        "equipo2": "CARLISLE",
+        "marcador_equipo2": "3"
+    },
+    "CARLISLE": {
+        "jugada": "CARLISLE",
+        "deporte": "FUTBOL",
+        "juego": "Sutton Utd 0 - 3 CARLISLE (Final)",
+        "estado": "Final",
+        "equipo1": "Sutton Utd",
+        "marcador_equipo1": "0",
+        "equipo2": "CARLISLE",
+        "marcador_equipo2": "3"
+    },
+    "FC Halifax Town": {
+        "jugada": "FC Halifax Town",
+        "deporte": "FUTBOL",
+        "juego": "FC Halifax Town 1 - 3 Eastleigh (Final)",
+        "estado": "Final",
+        "equipo1": "FC Halifax Town",
+        "marcador_equipo1": "1",
+        "equipo2": "Eastleigh",
+        "marcador_equipo2": "3"
+    },
+    "Eastleigh": {
+        "jugada": "Eastleigh",
+        "deporte": "FUTBOL",
+        "juego": "FC Halifax Town 1 - 3 Eastleigh (Final)",
+        "estado": "Final",
+        "equipo1": "FC Halifax Town",
+        "marcador_equipo1": "1",
+        "equipo2": "Eastleigh",
+        "marcador_equipo2": "3"
+    },
+    "TAMWORTH": {
+        "jugada": "TAMWORTH",
+        "deporte": "FUTBOL",
+        "juego": "TAMWORTH 1 - 3 Forest Green (Final)",
+        "estado": "Final",
+        "equipo1": "TAMWORTH",
+        "marcador_equipo1": "1",
+        "equipo2": "Forest Green",
+        "marcador_equipo2": "3"
+    },
+    "Forest Green": {
+        "jugada": "Forest Green",
+        "deporte": "FUTBOL",
+        "juego": "TAMWORTH 1 - 3 Forest Green (Final)",
+        "estado": "Final",
+        "equipo1": "TAMWORTH",
+        "marcador_equipo1": "1",
+        "equipo2": "Forest Green",
+        "marcador_equipo2": "3"
+    },
+    "Solihull Moors": {
+        "jugada": "Solihull Moors",
+        "deporte": "FUTBOL",
+        "juego": "Solihull Moors 0 - 1 HORNCHURCH (Final)",
+        "estado": "Final",
+        "equipo1": "Solihull Moors",
+        "marcador_equipo1": "0",
+        "equipo2": "HORNCHURCH",
+        "marcador_equipo2": "1"
+    },
+    "HORNCHURCH": {
+        "jugada": "HORNCHURCH",
+        "deporte": "FUTBOL",
+        "juego": "Solihull Moors 0 - 1 HORNCHURCH (Final)",
+        "estado": "Final",
+        "equipo1": "Solihull Moors",
+        "marcador_equipo1": "0",
+        "equipo2": "HORNCHURCH",
+        "marcador_equipo2": "1"
+    },
+    "TENERIFE": {
+        "jugada": "TENERIFE",
+        "deporte": "FUTBOL",
+        "juego": "TENERIFE 0 - 4 ALBACETE (Final)",
+        "estado": "Final",
+        "equipo1": "TENERIFE",
+        "marcador_equipo1": "0",
+        "equipo2": "ALBACETE",
+        "marcador_equipo2": "4"
+    },
+    "ALBACETE": {
+        "jugada": "ALBACETE",
+        "deporte": "FUTBOL",
+        "juego": "TENERIFE 0 - 4 ALBACETE (Final)",
+        "estado": "Final",
+        "equipo1": "TENERIFE",
+        "marcador_equipo1": "0",
+        "equipo2": "ALBACETE",
+        "marcador_equipo2": "4"
+    },
+    "GIRONA": {
+        "jugada": "GIRONA",
+        "deporte": "FUTBOL",
+        "juego": "GIRONA 2 - 3 ELDENSE (Final)",
+        "estado": "Final",
+        "equipo1": "GIRONA",
+        "marcador_equipo1": "2",
+        "equipo2": "ELDENSE",
+        "marcador_equipo2": "3"
+    },
+    "ELDENSE": {
+        "jugada": "ELDENSE",
+        "deporte": "FUTBOL",
+        "juego": "GIRONA 2 - 3 ELDENSE (Final)",
+        "estado": "Final",
+        "equipo1": "GIRONA",
+        "marcador_equipo1": "2",
+        "equipo2": "ELDENSE",
+        "marcador_equipo2": "3"
+    },
+    "ATH BILBAO": {
+        "jugada": "ATH BILBAO",
+        "deporte": "FUTBOL",
+        "juego": "ATH BILBAO 4 - 3 MALAGA (Final)",
+        "estado": "Final",
+        "equipo1": "ATH BILBAO",
+        "marcador_equipo1": "4",
+        "equipo2": "MALAGA",
+        "marcador_equipo2": "3"
+    },
+    "MALAGA": {
+        "jugada": "MALAGA",
+        "deporte": "FUTBOL",
+        "juego": "ATH BILBAO 4 - 3 MALAGA (Final)",
+        "estado": "Final",
+        "equipo1": "ATH BILBAO",
+        "marcador_equipo1": "4",
+        "equipo2": "MALAGA",
+        "marcador_equipo2": "3"
+    },
+    "TELSTAR": {
+        "jugada": "TELSTAR",
+        "deporte": "FUTBOL",
+        "juego": "TELSTAR 0 - 1 Excelsior (Final)",
+        "estado": "Final",
+        "equipo1": "TELSTAR",
+        "marcador_equipo1": "0",
+        "equipo2": "Excelsior",
+        "marcador_equipo2": "1"
+    },
+    "Excelsior": {
+        "jugada": "Excelsior",
+        "deporte": "FUTBOL",
+        "juego": "TELSTAR 0 - 1 Excelsior (Final)",
+        "estado": "Final",
+        "equipo1": "TELSTAR",
+        "marcador_equipo1": "0",
+        "equipo2": "Excelsior",
+        "marcador_equipo2": "1"
+    },
+    "RIO AVE FC": {
+        "jugada": "RIO AVE FC",
+        "deporte": "FUTBOL",
+        "juego": "RIO AVE FC 0 - 0 Arouca (Final)",
+        "estado": "Final",
+        "equipo1": "RIO AVE FC",
+        "marcador_equipo1": "0",
+        "equipo2": "Arouca",
+        "marcador_equipo2": "0"
+    },
+    "Arouca": {
+        "jugada": "Arouca",
+        "deporte": "FUTBOL",
+        "juego": "RIO AVE FC 0 - 0 Arouca (Final)",
+        "estado": "Final",
+        "equipo1": "RIO AVE FC",
+        "marcador_equipo1": "0",
+        "equipo2": "Arouca",
+        "marcador_equipo2": "0"
+    },
+    "SANTA CLARA": {
+        "jugada": "SANTA CLARA",
+        "deporte": "FUTBOL",
+        "juego": "SANTA CLARA 2 - 0 MOREIRENSE (Final)",
+        "estado": "Final",
+        "equipo1": "SANTA CLARA",
+        "marcador_equipo1": "2",
+        "equipo2": "MOREIRENSE",
+        "marcador_equipo2": "0"
+    },
+    "MOREIRENSE": {
+        "jugada": "MOREIRENSE",
+        "deporte": "FUTBOL",
+        "juego": "SANTA CLARA 2 - 0 MOREIRENSE (Final)",
+        "estado": "Final",
+        "equipo1": "SANTA CLARA",
+        "marcador_equipo1": "2",
+        "equipo2": "MOREIRENSE",
+        "marcador_equipo2": "0"
+    },
+    "Amed": {
+        "jugada": "Amed",
+        "deporte": "FUTBOL",
+        "juego": "Amed 2 - 1 Gaziantep FK (Final)",
+        "estado": "Final",
+        "equipo1": "Amed",
+        "marcador_equipo1": "2",
+        "equipo2": "Gaziantep FK",
+        "marcador_equipo2": "1"
+    },
+    "Gaziantep FK": {
+        "jugada": "Gaziantep FK",
+        "deporte": "FUTBOL",
+        "juego": "Amed 2 - 1 Gaziantep FK (Final)",
+        "estado": "Final",
+        "equipo1": "Amed",
+        "marcador_equipo1": "2",
+        "equipo2": "Gaziantep FK",
+        "marcador_equipo2": "1"
+    },
+    "Mardin 1969": {
+        "jugada": "Mardin 1969",
+        "deporte": "FUTBOL",
+        "juego": "Mardin 1969 0 - 3 Muğlaspor (Final)",
+        "estado": "Final",
+        "equipo1": "Mardin 1969",
+        "marcador_equipo1": "0",
+        "equipo2": "Muğlaspor",
+        "marcador_equipo2": "3"
+    },
+    "Muğlaspor": {
+        "jugada": "Muğlaspor",
+        "deporte": "FUTBOL",
+        "juego": "Mardin 1969 0 - 3 Muğlaspor (Final)",
+        "estado": "Final",
+        "equipo1": "Mardin 1969",
+        "marcador_equipo1": "0",
+        "equipo2": "Muğlaspor",
+        "marcador_equipo2": "3"
+    },
+    "LENS1": {
+        "jugada": "LENS1",
+        "deporte": "FUTBOL",
+        "juego": "LENS1 5 - 2 RANGERS (Final)",
+        "estado": "Final",
+        "equipo1": "LENS1",
+        "marcador_equipo1": "5",
+        "equipo2": "RANGERS",
+        "marcador_equipo2": "2"
+    },
+    "RANGERS": {
+        "jugada": "RANGERS",
+        "deporte": "FUTBOL",
+        "juego": "LENS1 5 - 2 RANGERS (Final)",
+        "estado": "Final",
+        "equipo1": "LENS1",
+        "marcador_equipo1": "5",
+        "equipo2": "RANGERS",
+        "marcador_equipo2": "2"
+    },
+    "CESENA": {
+        "jugada": "CESENA",
+        "deporte": "FUTBOL",
+        "juego": "CESENA 1 - 1 Vicenza Virtus (Final)",
+        "estado": "Final",
+        "equipo1": "CESENA",
+        "marcador_equipo1": "1",
+        "equipo2": "Vicenza Virtus",
+        "marcador_equipo2": "1"
+    },
+    "Vicenza Virtus": {
+        "jugada": "Vicenza Virtus",
+        "deporte": "FUTBOL",
+        "juego": "CESENA 1 - 1 Vicenza Virtus (Final)",
+        "estado": "Final",
+        "equipo1": "CESENA",
+        "marcador_equipo1": "1",
+        "equipo2": "Vicenza Virtus",
+        "marcador_equipo2": "1"
+    },
+    "LAZIO": {
+        "jugada": "LAZIO",
+        "deporte": "FUTBOL",
+        "juego": "LAZIO 2 - 1 TORINO (Final)",
+        "estado": "Final",
+        "equipo1": "LAZIO",
+        "marcador_equipo1": "2",
+        "equipo2": "TORINO",
+        "marcador_equipo2": "1"
+    },
+    "TORINO": {
+        "jugada": "TORINO",
+        "deporte": "FUTBOL",
+        "juego": "LAZIO 2 - 1 TORINO (Final)",
+        "estado": "Final",
+        "equipo1": "LAZIO",
+        "marcador_equipo1": "2",
+        "equipo2": "TORINO",
+        "marcador_equipo2": "1"
+    },
+    "FC KOSICE": {
+        "jugada": "FC KOSICE",
+        "deporte": "FUTBOL",
+        "juego": "FC KOSICE 0 - 3 SLOVAN BRATISLAVA (Final)",
+        "estado": "Final",
+        "equipo1": "FC KOSICE",
+        "marcador_equipo1": "0",
+        "equipo2": "SLOVAN BRATISLAVA",
+        "marcador_equipo2": "3"
+    },
+    "SLOVAN BRATISLAVA": {
+        "jugada": "SLOVAN BRATISLAVA",
+        "deporte": "FUTBOL",
+        "juego": "FC KOSICE 0 - 3 SLOVAN BRATISLAVA (Final)",
+        "estado": "Final",
+        "equipo1": "FC KOSICE",
+        "marcador_equipo1": "0",
+        "equipo2": "SLOVAN BRATISLAVA",
+        "marcador_equipo2": "3"
+    },
+    "ASTON VILLA": {
+        "jugada": "ASTON VILLA",
+        "deporte": "FUTBOL",
+        "juego": "ASTON VILLA 2 - 2 IPSWICH (Final)",
+        "estado": "Final",
+        "equipo1": "ASTON VILLA",
+        "marcador_equipo1": "2",
+        "equipo2": "IPSWICH",
+        "marcador_equipo2": "2"
+    },
+    "IPSWICH": {
+        "jugada": "IPSWICH",
+        "deporte": "FUTBOL",
+        "juego": "ASTON VILLA 2 - 2 IPSWICH (Final)",
+        "estado": "Final",
+        "equipo1": "ASTON VILLA",
+        "marcador_equipo1": "2",
+        "equipo2": "IPSWICH",
+        "marcador_equipo2": "2"
+    },
+    "BURGOS": {
+        "jugada": "BURGOS",
+        "deporte": "FUTBOL",
+        "juego": "BURGOS 0 - 3 EIBAR (Final)",
+        "estado": "Final",
+        "equipo1": "BURGOS",
+        "marcador_equipo1": "0",
+        "equipo2": "EIBAR",
+        "marcador_equipo2": "3"
+    },
+    "EIBAR": {
+        "jugada": "EIBAR",
+        "deporte": "FUTBOL",
+        "juego": "BURGOS 0 - 3 EIBAR (Final)",
+        "estado": "Final",
+        "equipo1": "BURGOS",
+        "marcador_equipo1": "0",
+        "equipo2": "EIBAR",
+        "marcador_equipo2": "3"
+    },
+    "ATLETICO MADRID": {
+        "jugada": "ATLETICO MADRID",
+        "deporte": "FUTBOL",
+        "juego": "ATLETICO MADRID 3 - 2 ELCHE (Final)",
+        "estado": "Final",
+        "equipo1": "ATLETICO MADRID",
+        "marcador_equipo1": "3",
+        "equipo2": "ELCHE",
+        "marcador_equipo2": "2"
+    },
+    "ELCHE": {
+        "jugada": "ELCHE",
+        "deporte": "FUTBOL",
+        "juego": "ATLETICO MADRID 3 - 2 ELCHE (Final)",
+        "estado": "Final",
+        "equipo1": "ATLETICO MADRID",
+        "marcador_equipo1": "3",
+        "equipo2": "ELCHE",
+        "marcador_equipo2": "2"
+    },
+    "EINTRACHT FRANKFURT": {
+        "jugada": "EINTRACHT FRANKFURT",
+        "deporte": "FUTBOL",
+        "juego": "EINTRACHT FRANKFURT 2 - 2 VFB STUTTGART (Final)",
+        "estado": "Final",
+        "equipo1": "EINTRACHT FRANKFURT",
+        "marcador_equipo1": "2",
+        "equipo2": "VFB STUTTGART",
+        "marcador_equipo2": "2"
+    },
+    "VFB STUTTGART": {
+        "jugada": "VFB STUTTGART",
+        "deporte": "FUTBOL",
+        "juego": "EINTRACHT FRANKFURT 2 - 2 VFB STUTTGART (Final)",
+        "estado": "Final",
+        "equipo1": "EINTRACHT FRANKFURT",
+        "marcador_equipo1": "2",
+        "equipo2": "VFB STUTTGART",
+        "marcador_equipo2": "2"
+    },
+    "SOUTHEND": {
+        "jugada": "SOUTHEND",
+        "deporte": "FUTBOL",
+        "juego": "SOUTHEND 2 - 1 Hartlepool (Final)",
+        "estado": "Final",
+        "equipo1": "SOUTHEND",
+        "marcador_equipo1": "2",
+        "equipo2": "Hartlepool",
+        "marcador_equipo2": "1"
+    },
+    "Hartlepool": {
+        "jugada": "Hartlepool",
+        "deporte": "FUTBOL",
+        "juego": "SOUTHEND 2 - 1 Hartlepool (Final)",
+        "estado": "Final",
+        "equipo1": "SOUTHEND",
+        "marcador_equipo1": "2",
+        "equipo2": "Hartlepool",
+        "marcador_equipo2": "1"
+    },
+    "CHICAGO FIRE": {
+        "jugada": "CHICAGO FIRE",
+        "deporte": "FUTBOL",
+        "juego": "CHICAGO FIRE 1 - 2 CHARLOTTE (Final)",
+        "estado": "Final",
+        "equipo1": "CHICAGO FIRE",
+        "marcador_equipo1": "1",
+        "equipo2": "CHARLOTTE",
+        "marcador_equipo2": "2"
+    },
+    "CHARLOTTE": {
+        "jugada": "CHARLOTTE",
+        "deporte": "FUTBOL",
+        "juego": "CHICAGO FIRE 1 - 2 CHARLOTTE (Final)",
+        "estado": "Final",
+        "equipo1": "CHICAGO FIRE",
+        "marcador_equipo1": "1",
+        "equipo2": "CHARLOTTE",
+        "marcador_equipo2": "2"
+    },
+    "GO AHEAD EAGLES": {
+        "jugada": "GO AHEAD EAGLES",
+        "deporte": "FUTBOL",
+        "juego": "GO AHEAD EAGLES 0 - 4 PSV EINDHOVEN (Final)",
+        "estado": "Final",
+        "equipo1": "GO AHEAD EAGLES",
+        "marcador_equipo1": "0",
+        "equipo2": "PSV EINDHOVEN",
+        "marcador_equipo2": "4"
+    },
+    "PSV EINDHOVEN": {
+        "jugada": "PSV EINDHOVEN",
+        "deporte": "FUTBOL",
+        "juego": "GO AHEAD EAGLES 0 - 4 PSV EINDHOVEN (Final)",
+        "estado": "Final",
+        "equipo1": "GO AHEAD EAGLES",
+        "marcador_equipo1": "0",
+        "equipo2": "PSV EINDHOVEN",
+        "marcador_equipo2": "4"
+    },
+    "CLIFTONVILLE": {
+        "jugada": "CLIFTONVILLE",
+        "deporte": "FUTBOL",
+        "juego": "CLIFTONVILLE 1 - 2 BALLYMENA UNITED (Final)",
+        "estado": "Final",
+        "equipo1": "CLIFTONVILLE",
+        "marcador_equipo1": "1",
+        "equipo2": "BALLYMENA UNITED",
+        "marcador_equipo2": "2"
+    },
+    "BALLYMENA UNITED": {
+        "jugada": "BALLYMENA UNITED",
+        "deporte": "FUTBOL",
+        "juego": "CLIFTONVILLE 1 - 2 BALLYMENA UNITED (Final)",
+        "estado": "Final",
+        "equipo1": "CLIFTONVILLE",
+        "marcador_equipo1": "1",
+        "equipo2": "BALLYMENA UNITED",
+        "marcador_equipo2": "2"
+    },
+    "ALVERCA": {
+        "jugada": "ALVERCA",
+        "deporte": "FUTBOL",
+        "juego": "ALVERCA 2 - 1 ACADEMICO VISEU (Final)",
+        "estado": "Final",
+        "equipo1": "ALVERCA",
+        "marcador_equipo1": "2",
+        "equipo2": "ACADEMICO VISEU",
+        "marcador_equipo2": "1"
+    },
+    "ACADEMICO VISEU": {
+        "jugada": "ACADEMICO VISEU",
+        "deporte": "FUTBOL",
+        "juego": "ALVERCA 2 - 1 ACADEMICO VISEU (Final)",
+        "estado": "Final",
+        "equipo1": "ALVERCA",
+        "marcador_equipo1": "2",
+        "equipo2": "ACADEMICO VISEU",
+        "marcador_equipo2": "1"
+    },
+    "BENEVENTO": {
+        "jugada": "BENEVENTO",
+        "deporte": "FUTBOL",
+        "juego": "BENEVENTO 0 - 3 PALERMO (Final)",
+        "estado": "Final",
+        "equipo1": "BENEVENTO",
+        "marcador_equipo1": "0",
+        "equipo2": "PALERMO",
+        "marcador_equipo2": "3"
+    },
+    "PALERMO": {
+        "jugada": "PALERMO",
+        "deporte": "FUTBOL",
+        "juego": "BENEVENTO 0 - 3 PALERMO (Final)",
+        "estado": "Final",
+        "equipo1": "BENEVENTO",
+        "marcador_equipo1": "0",
+        "equipo2": "PALERMO",
+        "marcador_equipo2": "3"
+    },
+    "San Jose Earthquakes": {
+        "jugada": "San Jose Earthquakes",
+        "deporte": "FUTBOL",
+        "juego": "San Jose Earthquakes 2 - 3 Houston Dynamo (Final)",
+        "estado": "Final",
+        "equipo1": "San Jose Earthquakes",
+        "marcador_equipo1": "2",
+        "equipo2": "Houston Dynamo",
+        "marcador_equipo2": "3"
+    },
+    "Houston Dynamo": {
+        "jugada": "Houston Dynamo",
+        "deporte": "FUTBOL",
+        "juego": "San Jose Earthquakes 2 - 3 Houston Dynamo (Final)",
+        "estado": "Final",
+        "equipo1": "San Jose Earthquakes",
+        "marcador_equipo1": "2",
+        "equipo2": "Houston Dynamo",
+        "marcador_equipo2": "3"
+    },
+    "GENOA": {
+        "jugada": "GENOA",
+        "deporte": "FUTBOL",
+        "juego": "GENOA 0 - 4 Inter (Final)",
+        "estado": "Final",
+        "equipo1": "GENOA",
+        "marcador_equipo1": "0",
+        "equipo2": "Inter",
+        "marcador_equipo2": "4"
+    },
+    "Inter": {
+        "jugada": "Inter",
+        "deporte": "FUTBOL",
+        "juego": "GENOA 0 - 4 Inter (Final)",
+        "estado": "Final",
+        "equipo1": "GENOA",
+        "marcador_equipo1": "0",
+        "equipo2": "Inter",
+        "marcador_equipo2": "4"
+    },
+    "STRASBOURG": {
+        "jugada": "STRASBOURG",
+        "deporte": "FUTBOL",
+        "juego": "STRASBOURG 3 - 1 LE HAVRE (Final)",
+        "estado": "Final",
+        "equipo1": "STRASBOURG",
+        "marcador_equipo1": "3",
+        "equipo2": "LE HAVRE",
+        "marcador_equipo2": "1"
+    },
+    "LE HAVRE": {
+        "jugada": "LE HAVRE",
+        "deporte": "FUTBOL",
+        "juego": "STRASBOURG 3 - 1 LE HAVRE (Final)",
+        "estado": "Final",
+        "equipo1": "STRASBOURG",
+        "marcador_equipo1": "3",
+        "equipo2": "LE HAVRE",
+        "marcador_equipo2": "1"
+    },
+    "LILLE": {
+        "jugada": "LILLE",
+        "deporte": "FUTBOL",
+        "juego": "LILLE 1 - 2 LE MANS (Final)",
+        "estado": "Final",
+        "equipo1": "LILLE",
+        "marcador_equipo1": "1",
+        "equipo2": "LE MANS",
+        "marcador_equipo2": "2"
+    },
+    "LE MANS": {
+        "jugada": "LE MANS",
+        "deporte": "FUTBOL",
+        "juego": "LILLE 1 - 2 LE MANS (Final)",
+        "estado": "Final",
+        "equipo1": "LILLE",
+        "marcador_equipo1": "1",
+        "equipo2": "LE MANS",
+        "marcador_equipo2": "2"
+    },
+    "Estac Troyes": {
+        "jugada": "Estac Troyes",
+        "deporte": "FUTBOL",
+        "juego": "Estac Troyes 1 - 4 NICE (Final)",
+        "estado": "Final",
+        "equipo1": "Estac Troyes",
+        "marcador_equipo1": "1",
+        "equipo2": "NICE",
+        "marcador_equipo2": "4"
+    },
+    "NICE": {
+        "jugada": "NICE",
+        "deporte": "FUTBOL",
+        "juego": "Estac Troyes 1 - 4 NICE (Final)",
+        "estado": "Final",
+        "equipo1": "Estac Troyes",
+        "marcador_equipo1": "1",
+        "equipo2": "NICE",
+        "marcador_equipo2": "4"
+    },
+    "LORIENT": {
+        "jugada": "LORIENT",
+        "deporte": "FUTBOL",
+        "juego": "LORIENT 0 - 2 PARIS ST GERMAIN (Final)",
+        "estado": "Final",
+        "equipo1": "LORIENT",
+        "marcador_equipo1": "0",
+        "equipo2": "PARIS ST GERMAIN",
+        "marcador_equipo2": "2"
+    },
+    "PARIS ST GERMAIN": {
+        "jugada": "PARIS ST GERMAIN",
+        "deporte": "FUTBOL",
+        "juego": "LORIENT 0 - 2 PARIS ST GERMAIN (Final)",
+        "estado": "Final",
+        "equipo1": "LORIENT",
+        "marcador_equipo1": "0",
+        "equipo2": "PARIS ST GERMAIN",
+        "marcador_equipo2": "2"
+    },
+    "SPARTA ROTTERDAM.": {
+        "jugada": "SPARTA ROTTERDAM.",
+        "deporte": "FUTBOL",
+        "juego": "SPARTA ROTTERDAM. 2 - 2 Cambuur (Final)",
+        "estado": "Final",
+        "equipo1": "SPARTA ROTTERDAM.",
+        "marcador_equipo1": "2",
+        "equipo2": "Cambuur",
+        "marcador_equipo2": "2"
+    },
+    "Cambuur": {
+        "jugada": "Cambuur",
+        "deporte": "FUTBOL",
+        "juego": "SPARTA ROTTERDAM. 2 - 2 Cambuur (Final)",
+        "estado": "Final",
+        "equipo1": "SPARTA ROTTERDAM.",
+        "marcador_equipo1": "2",
+        "equipo2": "Cambuur",
+        "marcador_equipo2": "2"
+    },
+    "REAL SOCIEDAD II": {
+        "jugada": "REAL SOCIEDAD II",
+        "deporte": "FUTBOL",
+        "juego": "REAL SOCIEDAD II 1 - 3 REAL VALLADOLID (Final)",
+        "estado": "Final",
+        "equipo1": "REAL SOCIEDAD II",
+        "marcador_equipo1": "1",
+        "equipo2": "REAL VALLADOLID",
+        "marcador_equipo2": "3"
+    },
+    "REAL VALLADOLID": {
+        "jugada": "REAL VALLADOLID",
+        "deporte": "FUTBOL",
+        "juego": "REAL SOCIEDAD II 1 - 3 REAL VALLADOLID (Final)",
+        "estado": "Final",
+        "equipo1": "REAL SOCIEDAD II",
+        "marcador_equipo1": "1",
+        "equipo2": "REAL VALLADOLID",
+        "marcador_equipo2": "3"
+    },
+    "DEPORTIVO ALAVES": {
+        "jugada": "DEPORTIVO ALAVES",
+        "deporte": "FUTBOL",
+        "juego": "DEPORTIVO ALAVES 2 - 1 REAL MADRID (Final)",
+        "estado": "Final",
+        "equipo1": "DEPORTIVO ALAVES",
+        "marcador_equipo1": "2",
+        "equipo2": "REAL MADRID",
+        "marcador_equipo2": "1"
+    },
+    "REAL MADRID": {
+        "jugada": "REAL MADRID",
+        "deporte": "FUTBOL",
+        "juego": "DEPORTIVO ALAVES 2 - 1 REAL MADRID (Final)",
+        "estado": "Final",
+        "equipo1": "DEPORTIVO ALAVES",
+        "marcador_equipo1": "2",
+        "equipo2": "REAL MADRID",
+        "marcador_equipo2": "1"
+    },
+    "ESTUDIANTES L.P.": {
+        "jugada": "ESTUDIANTES L.P.",
+        "deporte": "FUTBOL",
+        "juego": "ESTUDIANTES L.P. 0 - 1 PALMEIRAS (Final)",
+        "estado": "Final",
+        "equipo1": "ESTUDIANTES L.P.",
+        "marcador_equipo1": "0",
+        "equipo2": "PALMEIRAS",
+        "marcador_equipo2": "1"
+    },
+    "PALMEIRAS": {
+        "jugada": "PALMEIRAS",
+        "deporte": "FUTBOL",
+        "juego": "ESTUDIANTES L.P. 0 - 1 PALMEIRAS (Final)",
+        "estado": "Final",
+        "equipo1": "ESTUDIANTES L.P.",
+        "marcador_equipo1": "0",
+        "equipo2": "PALMEIRAS",
+        "marcador_equipo2": "1"
+    },
+    "ESTRELA": {
+        "jugada": "ESTRELA",
+        "deporte": "FUTBOL",
+        "juego": "ESTRELA 1 - 1 VITORIA (Final)",
+        "estado": "Final",
+        "equipo1": "ESTRELA",
         "marcador_equipo1": "1",
         "equipo2": "VITORIA",
-        "marcador_equipo2": "2"
+        "marcador_equipo2": "1"
     },
     "VITORIA": {
         "jugada": "VITORIA",
-        "juego": "RB BRAGANTINO 1 - 2 VITORIA (Final)",
+        "deporte": "FUTBOL",
+        "juego": "ESTRELA 1 - 1 VITORIA (Final)",
         "estado": "Final",
-        "equipo1": "RB BRAGANTINO",
+        "equipo1": "ESTRELA",
         "marcador_equipo1": "1",
         "equipo2": "VITORIA",
+        "marcador_equipo2": "1"
+    },
+    "New England Revolution": {
+        "jugada": "New England Revolution",
+        "deporte": "FUTBOL",
+        "juego": "New England Revolution 0 - 1 PHILADELPHIA UNION (Final)",
+        "estado": "Final",
+        "equipo1": "New England Revolution",
+        "marcador_equipo1": "0",
+        "equipo2": "PHILADELPHIA UNION",
+        "marcador_equipo2": "1"
+    },
+    "PHILADELPHIA UNION": {
+        "jugada": "PHILADELPHIA UNION",
+        "deporte": "FUTBOL",
+        "juego": "New England Revolution 0 - 1 PHILADELPHIA UNION (Final)",
+        "estado": "Final",
+        "equipo1": "New England Revolution",
+        "marcador_equipo1": "0",
+        "equipo2": "PHILADELPHIA UNION",
+        "marcador_equipo2": "1"
+    },
+    "DEPORTIVO RECOLETA": {
+        "jugada": "DEPORTIVO RECOLETA",
+        "deporte": "FUTBOL",
+        "juego": "DEPORTIVO RECOLETA 2 - 1 Sportivo Trinidense (Final)",
+        "estado": "Final",
+        "equipo1": "DEPORTIVO RECOLETA",
+        "marcador_equipo1": "2",
+        "equipo2": "Sportivo Trinidense",
+        "marcador_equipo2": "1"
+    },
+    "Sportivo Trinidense": {
+        "jugada": "Sportivo Trinidense",
+        "deporte": "FUTBOL",
+        "juego": "DEPORTIVO RECOLETA 2 - 1 Sportivo Trinidense (Final)",
+        "estado": "Final",
+        "equipo1": "DEPORTIVO RECOLETA",
+        "marcador_equipo1": "2",
+        "equipo2": "Sportivo Trinidense",
+        "marcador_equipo2": "1"
+    },
+    "Criciuma": {
+        "jugada": "Criciuma",
+        "deporte": "FUTBOL",
+        "juego": "Criciuma 0 - 2 FORTALEZA (COL) (Final)",
+        "estado": "Final",
+        "equipo1": "Criciuma",
+        "marcador_equipo1": "0",
+        "equipo2": "FORTALEZA (COL)",
         "marcador_equipo2": "2"
     },
-    "GOLDEN STATE WARRIORS": {
-        "jugada": "GOLDEN STATE WARRIORS",
-        "juego": "GOLDEN STATE WARRIORS 98 - 126 MEMPHIS GRIZZLIES (Final)",
+    "FORTALEZA (COL)": {
+        "jugada": "FORTALEZA (COL)",
+        "deporte": "FUTBOL",
+        "juego": "Criciuma 0 - 2 FORTALEZA (COL) (Final)",
         "estado": "Final",
-        "equipo1": "GOLDEN STATE WARRIORS",
-        "marcador_equipo1": "98",
-        "equipo2": "MEMPHIS GRIZZLIES",
-        "marcador_equipo2": "126"
+        "equipo1": "Criciuma",
+        "marcador_equipo1": "0",
+        "equipo2": "FORTALEZA (COL)",
+        "marcador_equipo2": "2"
     },
-    "MEMPHIS GRIZZLIES": {
-        "jugada": "MEMPHIS GRIZZLIES",
-        "juego": "GOLDEN STATE WARRIORS 98 - 126 MEMPHIS GRIZZLIES (Final)",
+    "GIMNASIA JUJUY": {
+        "jugada": "GIMNASIA JUJUY",
+        "deporte": "FUTBOL",
+        "juego": "GIMNASIA JUJUY 1 - 2 DEPORTIVO MADRYN (Final)",
         "estado": "Final",
-        "equipo1": "GOLDEN STATE WARRIORS",
-        "marcador_equipo1": "98",
-        "equipo2": "MEMPHIS GRIZZLIES",
-        "marcador_equipo2": "126"
+        "equipo1": "GIMNASIA JUJUY",
+        "marcador_equipo1": "1",
+        "equipo2": "DEPORTIVO MADRYN",
+        "marcador_equipo2": "2"
     },
-    "PORTLAND TRAIL BLAZERS": {
-        "jugada": "PORTLAND TRAIL BLAZERS",
-        "juego": "PORTLAND TRAIL BLAZERS 124 - 114 MILWAUKEE BUCKS (Final)",
+    "DEPORTIVO MADRYN": {
+        "jugada": "DEPORTIVO MADRYN",
+        "deporte": "FUTBOL",
+        "juego": "GIMNASIA JUJUY 1 - 2 DEPORTIVO MADRYN (Final)",
         "estado": "Final",
-        "equipo1": "PORTLAND TRAIL BLAZERS",
-        "marcador_equipo1": "124",
+        "equipo1": "GIMNASIA JUJUY",
+        "marcador_equipo1": "1",
+        "equipo2": "DEPORTIVO MADRYN",
+        "marcador_equipo2": "2"
+    },
+    "INDEPENDIENTE": {
+        "jugada": "INDEPENDIENTE",
+        "deporte": "FUTBOL",
+        "juego": "INDEPENDIENTE 1 - 1 VELEZ SARSFIELD (Final)",
+        "estado": "Final",
+        "equipo1": "INDEPENDIENTE",
+        "marcador_equipo1": "1",
+        "equipo2": "VELEZ SARSFIELD",
+        "marcador_equipo2": "1"
+    },
+    "VELEZ SARSFIELD": {
+        "jugada": "VELEZ SARSFIELD",
+        "deporte": "FUTBOL",
+        "juego": "INDEPENDIENTE 1 - 1 VELEZ SARSFIELD (Final)",
+        "estado": "Final",
+        "equipo1": "INDEPENDIENTE",
+        "marcador_equipo1": "1",
+        "equipo2": "VELEZ SARSFIELD",
+        "marcador_equipo2": "1"
+    },
+    "NASHVILLE SC": {
+        "jugada": "NASHVILLE SC",
+        "deporte": "FUTBOL",
+        "juego": "NASHVILLE SC 0 - 1 FC CINCINNATI (Final)",
+        "estado": "Final",
+        "equipo1": "NASHVILLE SC",
+        "marcador_equipo1": "0",
+        "equipo2": "FC CINCINNATI",
+        "marcador_equipo2": "1"
+    },
+    "FC CINCINNATI": {
+        "jugada": "FC CINCINNATI",
+        "deporte": "FUTBOL",
+        "juego": "NASHVILLE SC 0 - 1 FC CINCINNATI (Final)",
+        "estado": "Final",
+        "equipo1": "NASHVILLE SC",
+        "marcador_equipo1": "0",
+        "equipo2": "FC CINCINNATI",
+        "marcador_equipo2": "1"
+    },
+    "ORLANDO MAGIC": {
+        "jugada": "ORLANDO MAGIC",
+        "deporte": "NBA",
+        "juego": "ORLANDO MAGIC 116 - 91 WASHINGTON WIZARDS (Final)",
+        "estado": "Final",
+        "equipo1": "ORLANDO MAGIC",
+        "marcador_equipo1": "116",
+        "equipo2": "WASHINGTON WIZARDS",
+        "marcador_equipo2": "91"
+    },
+    "WASHINGTON WIZARDS": {
+        "jugada": "WASHINGTON WIZARDS",
+        "deporte": "NBA",
+        "juego": "ORLANDO MAGIC 116 - 91 WASHINGTON WIZARDS (Final)",
+        "estado": "Final",
+        "equipo1": "ORLANDO MAGIC",
+        "marcador_equipo1": "116",
+        "equipo2": "WASHINGTON WIZARDS",
+        "marcador_equipo2": "91"
+    },
+    "BROOKLYN NETS": {
+        "jugada": "BROOKLYN NETS",
+        "deporte": "NBA",
+        "juego": "BROOKLYN NETS 118 - 116 CHARLOTTE HORNETS (Final)",
+        "estado": "Final",
+        "equipo1": "BROOKLYN NETS",
+        "marcador_equipo1": "118",
+        "equipo2": "CHARLOTTE HORNETS",
+        "marcador_equipo2": "116"
+    },
+    "CHARLOTTE HORNETS": {
+        "jugada": "CHARLOTTE HORNETS",
+        "deporte": "NBA",
+        "juego": "BROOKLYN NETS 118 - 116 CHARLOTTE HORNETS (Final)",
+        "estado": "Final",
+        "equipo1": "BROOKLYN NETS",
+        "marcador_equipo1": "118",
+        "equipo2": "CHARLOTTE HORNETS",
+        "marcador_equipo2": "116"
+    },
+    "INDIANA PACERS": {
+        "jugada": "INDIANA PACERS",
+        "deporte": "NBA",
+        "juego": "INDIANA PACERS 107 - 108 CHICAGO BULLS (Final)",
+        "estado": "Final",
+        "equipo1": "INDIANA PACERS",
+        "marcador_equipo1": "107",
+        "equipo2": "CHICAGO BULLS",
+        "marcador_equipo2": "108"
+    },
+    "CHICAGO BULLS": {
+        "jugada": "CHICAGO BULLS",
+        "deporte": "NBA",
+        "juego": "INDIANA PACERS 107 - 108 CHICAGO BULLS (Final)",
+        "estado": "Final",
+        "equipo1": "INDIANA PACERS",
+        "marcador_equipo1": "107",
+        "equipo2": "CHICAGO BULLS",
+        "marcador_equipo2": "108"
+    },
+    "OKLAHOMA CITY THUNDER": {
+        "jugada": "OKLAHOMA CITY THUNDER",
+        "deporte": "NBA",
+        "juego": "OKLAHOMA CITY THUNDER 111 - 119 MILWAUKEE BUCKS (Final)",
+        "estado": "Final",
+        "equipo1": "OKLAHOMA CITY THUNDER",
+        "marcador_equipo1": "111",
         "equipo2": "MILWAUKEE BUCKS",
-        "marcador_equipo2": "114"
+        "marcador_equipo2": "119"
     },
     "MILWAUKEE BUCKS": {
         "jugada": "MILWAUKEE BUCKS",
-        "juego": "PORTLAND TRAIL BLAZERS 124 - 114 MILWAUKEE BUCKS (Final)",
+        "deporte": "NBA",
+        "juego": "OKLAHOMA CITY THUNDER 111 - 119 MILWAUKEE BUCKS (Final)",
         "estado": "Final",
-        "equipo1": "PORTLAND TRAIL BLAZERS",
-        "marcador_equipo1": "124",
+        "equipo1": "OKLAHOMA CITY THUNDER",
+        "marcador_equipo1": "111",
         "equipo2": "MILWAUKEE BUCKS",
-        "marcador_equipo2": "114"
+        "marcador_equipo2": "119"
     },
-    "NEW YORK KNICKS": {
-        "jugada": "NEW YORK KNICKS",
-        "juego": "NEW YORK KNICKS 102 - 99 MINNESOTA TIMBERWOLVES (Final)",
+    "Philadelphia 76ers": {
+        "jugada": "Philadelphia 76ers",
+        "deporte": "NBA",
+        "juego": "Philadelphia 76ers 93 - 131 HOUSTON ROCKETS (Final)",
         "estado": "Final",
-        "equipo1": "NEW YORK KNICKS",
-        "marcador_equipo1": "102",
-        "equipo2": "MINNESOTA TIMBERWOLVES",
-        "marcador_equipo2": "99"
+        "equipo1": "Philadelphia 76ers",
+        "marcador_equipo1": "93",
+        "equipo2": "HOUSTON ROCKETS",
+        "marcador_equipo2": "131"
     },
-    "MINNESOTA TIMBERWOLVES": {
-        "jugada": "MINNESOTA TIMBERWOLVES",
-        "juego": "NEW YORK KNICKS 102 - 99 MINNESOTA TIMBERWOLVES (Final)",
+    "HOUSTON ROCKETS": {
+        "jugada": "HOUSTON ROCKETS",
+        "deporte": "NBA",
+        "juego": "Philadelphia 76ers 93 - 131 HOUSTON ROCKETS (Final)",
         "estado": "Final",
-        "equipo1": "NEW YORK KNICKS",
-        "marcador_equipo1": "102",
-        "equipo2": "MINNESOTA TIMBERWOLVES",
-        "marcador_equipo2": "99"
-    },
-    "LOS ANGELES CLIPPERS": {
-        "jugada": "LOS ANGELES CLIPPERS",
-        "juego": "LOS ANGELES CLIPPERS 112 - 124 SAN ANTONIO SPURS (Final)",
-        "estado": "Final",
-        "equipo1": "LOS ANGELES CLIPPERS",
-        "marcador_equipo1": "112",
-        "equipo2": "SAN ANTONIO SPURS",
-        "marcador_equipo2": "124"
-    },
-    "SAN ANTONIO SPURS": {
-        "jugada": "SAN ANTONIO SPURS",
-        "juego": "LOS ANGELES CLIPPERS 112 - 124 SAN ANTONIO SPURS (Final)",
-        "estado": "Final",
-        "equipo1": "LOS ANGELES CLIPPERS",
-        "marcador_equipo1": "112",
-        "equipo2": "SAN ANTONIO SPURS",
-        "marcador_equipo2": "124"
+        "equipo1": "Philadelphia 76ers",
+        "marcador_equipo1": "93",
+        "equipo2": "HOUSTON ROCKETS",
+        "marcador_equipo2": "131"
     }
 }

@@ -5,7 +5,8 @@
         "apodo": "HAWKS",
         "aliases": [
             "ATLANTA HAWKS",
-            "HAWKS"
+            "HAWKS",
+            "ATLANTA"
         ]
     },
     {
@@ -14,7 +15,8 @@
         "apodo": "CELTICS",
         "aliases": [
             "BOSTON CELTICS",
-            "CELTICS"
+            "CELTICS",
+            "BOSTON"
         ]
     },
     {
@@ -23,7 +25,8 @@
         "apodo": "NETS",
         "aliases": [
             "BROOKLYN NETS",
-            "NETS"
+            "NETS",
+            "BROKLIM"
         ]
     },
     {
@@ -50,7 +53,9 @@
         "apodo": "CAVALIERS",
         "aliases": [
             "CLEVELAND CAVALIERS",
-            "CAVALIERS"
+            "CAVALIERS",
+            "CLEVELAND",
+            "CAVALIER"
         ]
     },
     {
@@ -60,7 +65,8 @@
         "aliases": [
             "DALLAS MAVERICKS",
             "MAVERICKS",
-            "MAVERIC"
+            "MAVERIC",
+            "DALLAS"
         ]
     },
     {
@@ -79,7 +85,8 @@
         "aliases": [
             "DETROIT PISTONS",
             "PISTONS",
-            "PISTON"
+            "PISTON",
+            "DITROY"
         ]
     },
     {
@@ -88,7 +95,8 @@
         "apodo": "WARRIORS",
         "aliases": [
             "GOLDEN STATE WARRIORS",
-            "WARRIORS"
+            "WARRIORS",
+            "GOLDEN"
         ]
     },
     {
@@ -97,7 +105,8 @@
         "apodo": "ROCKETS",
         "aliases": [
             "HOUSTON ROCKETS",
-            "ROCKETS"
+            "ROCKETS",
+            "HUSTON"
         ]
     },
     {
@@ -106,7 +115,8 @@
         "apodo": "PACERS",
         "aliases": [
             "INDIANA PACERS",
-            "PACERS"
+            "PACERS",
+            "INDIANA"
         ]
     },
     {
@@ -197,7 +207,8 @@
         "apodo": "THUNDER",
         "aliases": [
             "OKLAHOMA CITY THUNDER",
-            "THUNDER"
+            "THUNDER",
+            "OKLAJOMA"
         ]
     },
     {
@@ -206,7 +217,8 @@
         "apodo": "MAGIC",
         "aliases": [
             "ORLANDO MAGIC",
-            "MAGIC"
+            "MAGIC",
+            "ORLANDO"
         ]
     },
     {
@@ -224,7 +236,8 @@
         "apodo": "SUNS",
         "aliases": [
             "PHOENIX SUNS",
-            "SUNS"
+            "SUNS",
+            "POHENIX"
         ]
     },
     {
@@ -262,7 +275,8 @@
         "apodo": "RAPTORS",
         "aliases": [
             "TORONTO RAPTORS",
-            "RAPTORS"
+            "RAPTORS",
+            "TORONTO"
         ]
     },
     {

@@ -493,8 +493,7 @@
         "nombre_oficial": "ILVES",
         "apodo": "ILVES",
         "aliases": [
-            "ILVES",
-            "FC_LLVES"
+            "ILVES"
         ]
     },
     {
@@ -1458,14 +1457,6 @@
         "apodo": "CREWE ALEXANDRA",
         "aliases": [
             "CREWE ALEXANDRA"
-        ]
-    },
-    {
-        "id": "2183",
-        "nombre_oficial": "BOLTON",
-        "apodo": "BOLTON",
-        "aliases": [
-            "BOLTON"
         ]
     },
     {
@@ -2778,14 +2769,6 @@
         ]
     },
     {
-        "id": "2347",
-        "nombre_oficial": "FC DALLAS",
-        "apodo": "FC DALLAS",
-        "aliases": [
-            "FC DALLAS"
-        ]
-    },
-    {
         "id": "2348",
         "nombre_oficial": "GUADALAJARA",
         "apodo": "GUADALAJARA",
@@ -3880,14 +3863,6 @@
         ]
     },
     {
-        "id": "2485",
-        "nombre_oficial": "BOSTON RIVER",
-        "apodo": "BOSTON RIVER",
-        "aliases": [
-            "BOSTON RIVER"
-        ]
-    },
-    {
         "id": "2486",
         "nombre_oficial": "BOTAFOGO SP",
         "apodo": "BOTAFOGO SP",
@@ -4384,7 +4359,9 @@
         "nombre_oficial": "CLUB ATLETICO MITRE",
         "apodo": "CLUB ATLETICO MITRE",
         "aliases": [
-            "CLUB ATLETICO MITRE"
+            "CLUB ATLETICO MITRE",
+            "ATLETICO MITRE",
+            "MITRE"
         ]
     },
     {
@@ -5492,7 +5469,15 @@
         "nombre_oficial": "ATH BILBAO",
         "apodo": "ATH BILBAO",
         "aliases": [
-            "ATH BILBAO"
+            "ATH BILBAO",
+            "ATHLETIC BILBAO",
+            "ATHLETIC CLUB",
+            "ATHLETIC",
+            "ATLETICO BILBAO",
+            "ATLETICO DE BILBAO",
+            "ATLETICO BILBAO",
+            "BILBAO",
+            "ATLÉTICO DE BILBAO"
         ]
     },
     {
@@ -5508,7 +5493,9 @@
         "nombre_oficial": "LENS1",
         "apodo": "LENS1",
         "aliases": [
-            "LENS1"
+            "LENS1",
+            "LENS 1",
+            "LENS"
         ]
     },
     {
@@ -5882,7 +5869,7 @@
         ]
     },
     {
-        "id": "2739",
+        "id": "3681",
         "nombre_oficial": "VFB STUTTGART",
         "apodo": "VFB STUTTGART",
         "aliases": [
@@ -5890,7 +5877,8 @@
             "STTUGAR_FC",
             "STTUGAR",
             "STUTGAR",
-            "STTUTGAR"
+            "STTUTGAR",
+            "STUGART"
         ]
     },
     {
@@ -6034,7 +6022,8 @@
         "aliases": [
             "PARIS ST GERMAIN",
             "PSG",
-            "PARIS SAINT GERMAINT"
+            "PARIS SAINT GERMAINT",
+            "PSG (FÚTBOL)"
         ]
     },
     {
@@ -7108,7 +7097,8 @@
         "nombre_oficial": "COLOGNE",
         "apodo": "COLOGNE",
         "aliases": [
-            "COLOGNE"
+            "COLOGNE",
+            "COLONIA"
         ]
     },
     {
@@ -7622,7 +7612,8 @@
         "nombre_oficial": "FC COLOGNE",
         "apodo": "FC COLOGNE",
         "aliases": [
-            "FC COLOGNE"
+            "FC COLOGNE",
+            "COLONIA"
         ]
     },
     {
@@ -7816,14 +7807,6 @@
         "apodo": "HAMBURG SV",
         "aliases": [
             "HAMBURG SV"
-        ]
-    },
-    {
-        "id": "2978",
-        "nombre_oficial": "MIAMI FC",
-        "apodo": "MIAMI FC",
-        "aliases": [
-            "MIAMI FC"
         ]
     },
     {
@@ -9481,14 +9464,6 @@
         ]
     },
     {
-        "id": "3183",
-        "nombre_oficial": "INTER W",
-        "apodo": "INTER W",
-        "aliases": [
-            "INTER W"
-        ]
-    },
-    {
         "id": "3184",
         "nombre_oficial": "AUSTRIA VIENNA W",
         "apodo": "AUSTRIA VIENNA W",
@@ -9606,14 +9581,6 @@
         "apodo": "BRAZIL",
         "aliases": [
             "BRAZIL"
-        ]
-    },
-    {
-        "id": "3199",
-        "nombre_oficial": "INDIA",
-        "apodo": "INDIA",
-        "aliases": [
-            "INDIA"
         ]
     },
     {
@@ -9958,14 +9925,6 @@
         "apodo": "SHABAD AL AHLI",
         "aliases": [
             "SHABAD AL AHLI"
-        ]
-    },
-    {
-        "id": "3243",
-        "nombre_oficial": "STUTTGART",
-        "apodo": "STUTTGART",
-        "aliases": [
-            "STUTTGART"
         ]
     },
     {
