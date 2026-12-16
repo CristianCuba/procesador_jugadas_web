@@ -117,45 +117,55 @@ function actualizarTabla(filasActualizadas) {
 }
 
     // 3. Copiar la tabla al portapapeles
-    function copiarTabla() {
+    async function copiarTabla() {
         const tabla = document.getElementById('tabla-datos');
-        if (!tabla) {
-            alert("No hay datos en la tabla para copiar.");
-            return;
-        }
-
-        let textoCopiar = "";
-        const filas = tabla.querySelectorAll('tr');
-
-        filas.forEach(fila => {
-            const celdas = fila.querySelectorAll('th, td');
-            let filaTexto = [];
-            
-            celdas.forEach(celda => {
-                let textoLimpio = celda.innerText.replace(/\r?\n|\r/g, " ").trim();
-                filaTexto.push(textoLimpio);
-            });
-
-            if (filaTexto.length > 0) {
-                textoCopiar += filaTexto.join("\t") + "\n";
-            }
+        if (!tabla) return;
+    
+        const filas = Array.from(tabla.querySelectorAll('tr'));
+        const lineasTSV = [];
+    
+        filas.forEach((tr) => {
+            // Ignorar filas ocultas por el filtro
+            if (tr.style.display === 'none') return;
+    
+            // Ignorar filas separadoras de jugador (<tr class="fila-jugador-celda">)
+            if (tr.classList.contains('fila-jugador-celda')) return;
+    
+            const celdas = Array.from(tr.querySelectorAll('th, td'));
+            if (celdas.length === 0) return;
+    
+            const valores = celdas.map((celda) =>
+                celda.innerText
+                    .replace(/\t/g, ' ')
+                    .replace(/\r?\n+/g, ' ')
+                    .trim()
+            );
+    
+            lineasTSV.push(valores.join('\t'));
         });
-
-        navigator.clipboard.writeText(textoCopiar)
-            .then(() => {
-                const btn = document.getElementById('btn-copiar');
-                if (btn) {
-                    const textoOriginal = btn.innerText;
-                    btn.innerText = "✅ ¡Copiado!";
-                    setTimeout(() => {
-                        btn.innerText = textoOriginal;
-                    }, 2000);
-                }
-            })
-            .catch(err => {
-                console.error("Error al copiar: ", err);
-                alert("No se pudo copiar automáticamente.");
-            });
+    
+        const textoPlano = lineasTSV.join('\n');
+    
+        try {
+            await navigator.clipboard.writeText(textoPlano);
+            if (typeof mostrarToast === 'function') {
+                mostrarToast('Tabla copiada sin encabezados de jugador, lista para Excel.');
+            }
+        } catch (err) {
+            // Respaldo si el navegador bloquea clipboard API en contexto no seguro
+            const textarea = document.createElement('textarea');
+            textarea.value = textoPlano;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+    
+            if (typeof mostrarToast === 'function') {
+                mostrarToast('Tabla copiada sin encabezados de jugador, lista para Excel.');
+            }
+        }
     }
 
     // 4. Agregar alias / equivalencias
@@ -647,11 +657,16 @@ async function pintarResultadosEnTabla() {
                 const tr = filasHTML[fila.index];
                 if (tr) {
                     const esExtratiempo = Boolean(fila.extratiempo);
+                    const estadoRawUpper = String(fila.estado_raw || '').trim().toUpperCase();
+                    const etiquetaExtra = esExtratiempo
+                        ? (estadoRawUpper === 'PEN' ? 'PEN' : 'AET')
+                        : null;
+
                     tr.classList.toggle('fila-extratiempo', esExtratiempo);
                     if (esExtratiempo) {
-                        tr.title = fila.estado_raw === 'PEN'
-                            ? 'Partido definido en penales (PEN)'
-                            : 'Partido con tiempo extra (AET)';
+                        tr.title = etiquetaExtra === 'PEN'
+                            ? 'Partido definido en penales (PEN) — clic en resultado para buscar en Google'
+                            : 'Partido con tiempo extra (AET) — clic en resultado para buscar en Google';
                     } else {
                         tr.removeAttribute('title');
                     }
@@ -659,19 +674,45 @@ async function pintarResultadosEnTabla() {
                     const celdaResultado = tr.cells[5] || tr.querySelector('.celda-resultado');
 
                     if (celdaResultado) {
-                        celdaResultado.innerText = fila.resultado;
-                        celdaResultado.style.fontWeight = 'bold';
+                        const resBase = String(fila.resultado || '').trim();
+                        const resUpper = resBase.toUpperCase();
+                        let textoFinal = resBase;
 
-                        // Formato de colores automático
-                        if (fila.resultado === 'G') {
-                            celdaResultado.style.color = '#10b981'; // Verde
-                        } else if (fila.resultado === 'P') {
-                            celdaResultado.style.color = '#ef4444'; // Rojo
-                        } else if (fila.resultado === 'T') {
-                            celdaResultado.style.color = '#eab308'; // Amarillo
+                        if (etiquetaExtra && (resUpper === 'G' || resUpper === 'P')) {
+                            const sufijo = `(${etiquetaExtra})`;
+                            textoFinal = resUpper.endsWith(sufijo) ? resUpper : `${resUpper} ${sufijo}`;
+                        }
+
+                        const colorTexto =
+                            resUpper === 'G' ? '#10b981' :
+                            resUpper === 'P' ? '#ef4444' :
+                            resUpper === 'T' ? '#eab308' : '';
+
+                        celdaResultado.style.fontWeight = (resUpper === 'G' || resUpper === 'P' || resUpper === 'T') ? 'bold' : '';
+                        celdaResultado.style.color = colorTexto;
+
+                        if (esExtratiempo && textoFinal) {
+                            const contenidoCeldaJugada = (tr.cells[1]?.innerText || fila.jugada || '').trim();
+                            const consultaBusqueda = /\bFC\s*$/i.test(contenidoCeldaJugada)
+                                ? contenidoCeldaJugada
+                                : `${contenidoCeldaJugada} FC`.trim();
+                            const urlGoogle = `https://www.google.com/search?q=${encodeURIComponent(consultaBusqueda)}`;
+                            const urlEscapada = urlGoogle.replace(/'/g, '%27');
+
+                            // Desactivar contenteditable mientras tiene enlace para que el clic abra Google
+                            celdaResultado.setAttribute('contenteditable', 'false');
+                            celdaResultado.style.cursor = 'pointer';
+                            celdaResultado.ondblclick = function () {
+                                this.setAttribute('contenteditable', 'true');
+                                this.focus();
+                            };
+
+                            celdaResultado.innerHTML = `<a href="${urlGoogle}" target="_blank" rel="noopener noreferrer" onclick="event.preventDefault(); event.stopPropagation(); window.open('${urlEscapada}', '_blank', 'noopener,noreferrer');" style="color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer;" title="Buscar '${consultaBusqueda}' en Google">${textoFinal}</a>`;
                         } else {
-                            celdaResultado.style.color = '';
-                            celdaResultado.style.fontWeight = '';
+                            celdaResultado.setAttribute('contenteditable', 'true');
+                            celdaResultado.style.cursor = '';
+                            celdaResultado.ondblclick = null;
+                            celdaResultado.innerText = textoFinal;
                         }
 
                         actualizados++;
@@ -694,7 +735,7 @@ async function pintarResultadosEnTabla() {
         Swal.fire({ icon: 'error', title: 'Error', text: 'Ocurrió un error al conectar con el servidor.' });
     }
 }
-let miGraficoBalance = null;
+
 
 // 1. Renderiza o actualiza el gráfico con animación fluida
 function renderizarGraficoBalance(totalGanado, totalPerdido) {
@@ -738,57 +779,33 @@ function renderizarGraficoBalance(totalGanado, totalPerdido) {
 // 2. Filtra filas y recalcula el gráfico en TIEMPO REAL
 function filtrarTablaResultados() {
     const input = document.getElementById('filtro-tabla');
-    if (!input) return;
+    const tabla = document.getElementById('tabla-datos');
+    if (!input || !tabla) return;
 
-    const query = input.value.toLowerCase().trim();
-    const filas = document.querySelectorAll('#tabla-datos tbody tr');
+    const filtro = input.value.trim().toLowerCase();
+    const tbody = tabla.querySelector('tbody');
+    if (!tbody) return;
 
-    let totalGanado = 0;
-    let totalPerdido = 0;
+    const filas = Array.from(tbody.querySelectorAll('tr'));
 
-    filas.forEach(tr => {
-        // Ignorar filas especiales o vacías si aplica
+    // Sin filtro: mostrar encabezados y todas las jugadas
+    if (!filtro) {
+        filas.forEach((tr) => {
+            tr.style.display = '';
+        });
+        return;
+    }
+
+    // Con filtro: ocultar filas de encabezado y mostrar solo jugadas que coincidan
+    filas.forEach((tr) => {
         if (tr.classList.contains('fila-jugador-celda')) {
+            tr.style.display = 'none';
             return;
         }
 
-        const textoFila = tr.innerText.toLowerCase();
-        
-        // Si coincide con la búsqueda
-        if (textoFila.includes(query)) {
-            tr.style.display = ''; // Mostrar fila
-
-            // Leer valores si la fila está visible y ya tiene balance calculado
-            const resultado = tr.cells[5]?.innerText.trim().toUpperCase() || "";
-            const montoTxt = tr.cells[2]?.innerText.trim() || "0";
-            const logroTxt = tr.cells[4]?.innerText.trim() || "0";
-
-            const monto = parseFloat(montoTxt.replace(/[^0-9.-]+/g, "")) || 0;
-            const logro = parseFloat(logroTxt.replace(/[^0-9.-]+/g, "")) || 0;
-
-            if (resultado === 'G') {
-                totalGanado += (logro < 0) ? monto : monto * (logro / 100);
-            } else if (resultado === 'P') {
-                const perdida = (logro < 0) ? (monto * (Math.abs(logro) / 100)) : monto;
-                totalPerdido += perdida;
-            }
-        } else {
-            tr.style.display = 'none'; // Ocultar fila
-        }
+        const textoFila = tr.textContent.toLowerCase();
+        tr.style.display = textoFila.includes(filtro) ? '' : 'none';
     });
-
-    // Actualizar etiquetas numéricas
-    const totalNeto = totalGanado - totalPerdido;
-    
-    document.getElementById('txt_total_ganado').innerText = `+$${totalGanado.toFixed(2)}`;
-    document.getElementById('txt_total_perdido').innerText = `-$${totalPerdido.toFixed(2)}`;
-    
-    const elemNeto = document.getElementById('txt_total_neto');
-    elemNeto.innerText = `${totalNeto >= 0 ? '+' : ''}$${totalNeto.toFixed(2)}`;
-    elemNeto.style.color = totalNeto >= 0 ? '#10b981' : '#ef4444';
-
-    // Actualizar el gráfico circular dinámicamente
-    renderizarGraficoBalance(totalGanado, totalPerdido);
 }
 
 // 3. Modificamos calcularBalanceTabla para que al finalizar llame al filtro automáticamente

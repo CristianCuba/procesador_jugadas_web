@@ -1,0 +1,80 @@
+TRAER DESE GIT
+git pull
+
+para subir a git
+Para actualizar tu repositorio remoto en GitHub con todos los cambios recientes que hemos hecho en el proyecto, abre la terminal en VS Code (asegúrate de estar en la raíz de tu proyecto C:\sumix) y sigue estos tres sencillos comandos:
+1. Preparar y rastrear todos los cambios
+Bash
+
+git add .
+
+2. Guardar el estado local con un mensaje claro
+Bash
+
+git commit -m "cambios en modulo de compras"
+
+3. Subir las actualizaciones a GitHub
+Bash
+
+git push
+
+En caso de que se presente alguna eventualidad:
+
+    Si git push pide especificar la rama:
+    Ejecuta:
+    Bash
+
+    git push origin main
+
+    (O master, según el nombre de tu rama principal).
+
+    Para confirmar que el estado local quedó limpio:
+    Puedes verificar el estado ejecutando:
+    Bash
+
+    git status
+
+
+activar venv
+
+venv\Scripts\activate
+
+
+actualizar la web
+
+¡Qué gran noticia que esté funcionando a full! 🎉
+
+Para responder a tu pregunta: No se actualiza de forma automática con solo hacer el git push a GitHub. PythonAnywhere no detecta los cambios por sí solo en su versión gratuita.
+
+Cada vez que modifiques algo en tu código local y quieras que se refleje en la nube, tendrás que hacer estos tres pasos muy rápidos:
+¿Cómo actualizar tu proyecto en la nube?
+
+    Sube tus cambios a GitHub (desde la terminal de tu computadora como lo hiciste antes):
+    Bash
+
+    git add .
+    git commit -m "movimientos capitales arreglados nuevamente y exportacion de productos a json"
+    git push origin master
+
+    Descarga los cambios en PythonAnywhere:
+
+        Entra a tu cuenta de PythonAnywhere y abre una consola Bash.
+
+        Entra a la carpeta de tu proyecto:
+        Bash
+
+        cd sumix
+
+        Trae la última versión desde GitHub:
+        Bash
+
+        git checkout -- instance/sumix.db
+        git pull origin master
+
+    Reinicia la aplicación web:
+
+        Ve a la pestaña Web en tu panel de PythonAnywhere.
+
+        Haz clic en el botón verde Reload CristianCuba.pythonanywhere.com.
+
+¡Y listo! Con eso tu sistema se actualizará de inmediato con las nuevas funciones o correcciones que programes. ¿Todo claro con este flujo de actualización?

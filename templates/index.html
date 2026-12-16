@@ -10,6 +10,7 @@
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="/static/style.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/static/img/logo.png">
     <style>
         .sport-svg-icon {
             width: 16px;
@@ -28,7 +29,8 @@
 
     <header class="app-header app-banner">
         <div class="brand-area">
-            <h1>🏆 Procesador de Apuestas</h1>
+            <img src="/static/img/logo.webp" alt="SC" width="28" height="28" style="display: block;">
+            <h1>SportsController</h1>
             <span class="brand-badge">LIVE</span>
         </div>
 
@@ -214,7 +216,7 @@
                         <input name="archivo" type="file" id="archivo-excel" accept=".xlsx, .xls"
                             style="display: none;" onchange="actualizarNombreArchivo(this)">
                     </div>
-                    <button type="submit" class="btn btn-verde">
+                    <button type="submit" class="btn-accion">
                         <i class="bi bi-file-earmark-excel-fill"></i> Cargar y Procesar Excel
                     </button>
                 </form>
@@ -409,7 +411,7 @@
                     <label for="nuevo_alias">Nuevo Alias / Apodo:</label>
                     <input type="text" id="nuevo_alias" placeholder="Ej: TIGRES">
                 </div>
-                <button type="button" class="btn btn-verde" onclick="agregarAlias()">Guardar Alias</button>
+                <button type="button" class="btn-accion" onclick="agregarAlias()">Guardar Alias</button>
                 <div id="mensaje-respuesta" class="mensaje-alerta"></div>
             </div>
 
@@ -431,7 +433,7 @@
                     <label for="nuevo_alias_lidom">Nuevo Alias / Apodo:</label>
                     <input type="text" id="nuevo_alias_lidom" placeholder="Ej: LICEY, ESCOGIDO...">
                 </div>
-                <button type="button" class="btn btn-verde" onclick="agregarAliasLIDOM()">Guardar Alias</button>
+                <button type="button" class="btn-accion" onclick="agregarAliasLIDOM()">Guardar Alias</button>
                 <div id="mensaje-respuesta-lidom" class="mensaje-alerta"></div>
             </div>
 
@@ -453,7 +455,7 @@
                     <label for="nuevo_alias_nba">Nuevo Alias / Apodo:</label>
                     <input type="text" id="nuevo_alias_nba" placeholder="Ej: LAKERS">
                 </div>
-                <button type="button" class="btn btn-verde" onclick="agregarAliasNBA()">Guardar Alias</button>
+                <button type="button" class="btn-accion" onclick="agregarAliasNBA()">Guardar Alias</button>
                 <div id="mensaje-respuesta-nba" class="mensaje-alerta"></div>
             </div>
 
@@ -486,7 +488,7 @@
 
                         <!-- Botón Guardar -->
                         <div class="input-group-custom btn-container">
-                            <button type="submit" class="btn-pacotilla">
+                            <button type="submit" class="btn-accion">
                                 <span class="btn-text">Guardar</span>
                                 <i class="bi bi-plus-circle-fill"></i>
                             </button>
@@ -505,11 +507,12 @@
                 <div class="form-grupo">
                     <textarea id="texto_raw_futbol" rows="6"
                         placeholder="Ejemplo:
-4868 Guadalajara
-4874 Puebla"></textarea>
+                        4868 Guadalajara
+                        4874 Puebla">
+                    </textarea>
                 </div>
 
-                <button type="button" class="btn btn-verde" onclick="procesarTextoFutbol()">Procesar e Importar Equipos</button>
+                <button type="button" class="btn-accion" onclick="procesarTextoFutbol()">Procesar e Importar Equipos</button>
                 <div id="mensaje-futbol" class="mensaje-alerta"></div>
             </div>
 
@@ -527,7 +530,132 @@
 
     <!-- Carga del JS principal -->
     <script src="/static/js/main.js"></script>
-
+    <script>
+        (function () {
+            const alertOriginal = window.alert.bind(window);
+        
+            function notificarSuave(mensaje) {
+                const texto = String(mensaje ?? '').trim();
+                if (!texto) return;
+        
+                // Si ya tienes una función toast propia en main.js, úsala sin bloquear la pantalla
+                if (typeof window.mostrarToast === 'function') {
+                    window.mostrarToast(texto);
+                    return;
+                }
+        
+                const container = document.getElementById('toast-container');
+                if (!container) return;
+        
+                const toast = document.createElement('div');
+                toast.className = 'toast-item';
+                toast.style.cssText = [
+                    'background: rgba(15, 23, 34, 0.92)',
+                    'color: #e2e8f0',
+                    'border: 1px solid rgba(148, 163, 184, 0.25)',
+                    'border-left: 3px solid #38bdf8',
+                    'padding: 10px 14px',
+                    'border-radius: 8px',
+                    'font-size: 0.84rem',
+                    'box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35)',
+                    'backdrop-filter: blur(8px)',
+                    'transition: opacity 0.25s ease, transform 0.25s ease'
+                ].join(';');
+                toast.textContent = texto;
+                container.appendChild(toast);
+        
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    toast.style.transform = 'translateY(6px)';
+                    setTimeout(() => toast.remove(), 260);
+                }, 2200);
+            }
+        
+            window.alert = function (msg) {
+                const texto = String(msg ?? '');
+                // Silenciar/convertir en toast los avisos de asignación de pikes
+                if (/se asignaron\b.*\bpikes?\b/i.test(texto) || /\bpikes?\b.*correctamente/i.test(texto)) {
+                    notificarSuave(texto);
+                    return;
+                }
+                // Cualquier otro alert crítico del sistema sigue funcionando normal
+                return alertOriginal(msg);
+            };
+        })();
+        </script>
+        <script>
+            (function () {
+                const BOTONES_CARGA = {
+                    buscar: { el: () => document.getElementById('btn-buscar'), textoCarga: 'Consultando...' },
+                    resultado: { el: () => document.getElementById('btn_asignar_resultados'), textoCarga: 'Asignando...' },
+                    balance: { el: () => document.getElementById('btn_calcular_balance'), textoCarga: 'Calculando...' }
+                };
+            
+                const backupsHTML = new WeakMap();
+            
+                function ponerCargando(btn, texto) {
+                    if (!btn) return;
+                    if (!backupsHTML.has(btn)) {
+                        backupsHTML.set(btn, btn.innerHTML);
+                    }
+                    btn.classList.add('is-loading');
+                    btn.disabled = true;
+                    btn.innerHTML = `<span class="btn-spinner" aria-hidden="true"></span> ${texto}`;
+                }
+            
+                function quitarCargando(btn) {
+                    if (!btn) return;
+                    btn.classList.remove('is-loading');
+                    btn.disabled = false;
+                    if (backupsHTML.has(btn)) {
+                        btn.innerHTML = backupsHTML.get(btn);
+                        backupsHTML.delete(btn);
+                    }
+                }
+            
+                function envolverFuncionConBoton(nombreFn, cfg) {
+                    const fnOriginal = window[nombreFn];
+                    if (typeof fnOriginal !== 'function') return;
+            
+                    window[nombreFn] = async function (...args) {
+                        const btn = cfg.el();
+                        ponerCargando(btn, cfg.textoCarga);
+                        try {
+                            return await fnOriginal.apply(this, args);
+                        } finally {
+                            // Pequeño respiro visual para que se note el estado en el botón
+                            setTimeout(() => quitarCargando(btn), 250);
+                        }
+                    };
+                }
+            
+                document.addEventListener('DOMContentLoaded', () => {
+                    envolverFuncionConBoton('guardarResultadosEnJSON', BOTONES_CARGA.buscar);
+                    envolverFuncionConBoton('pintarResultadosEnTabla', BOTONES_CARGA.resultado);
+                    envolverFuncionConBoton('calcularBalanceTabla', BOTONES_CARGA.balance);
+            
+                    // Si Swal.fire se dispara desde adentro de esas funciones, no mostrar el cartel blanco
+                    if (typeof window.Swal !== 'undefined' && typeof window.Swal.fire === 'function') {
+                        const swalOriginal = window.Swal.fire.bind(window.Swal);
+                        window.Swal.fire = function (opts) {
+                            const titulo = typeof opts === 'object' && opts ? String(opts.title || '') : '';
+                            const texto = typeof opts === 'object' && opts ? String(opts.text || opts.html || '') : '';
+                            const esCartelFlujo = /evaluaci[oó]n|consultando|api|balance|resultado|jugadas/i.test(titulo + ' ' + texto);
+            
+                            if (esCartelFlujo) {
+                                if (typeof window.mostrarToast === 'function' && texto) {
+                                    const limpio = texto.replace(/<[^>]*>/g, '').trim();
+                                    if (limpio) window.mostrarToast(limpio);
+                                }
+                                return Promise.resolve({ isConfirmed: true });
+                            }
+                            return swalOriginal(opts);
+                        };
+                    }
+                });
+            })();
+            </script>
+    
     <!-- Botón Flotante para Volver Arriba -->
     <button id="btn-scroll-top" class="btn-scroll-top" onclick="volverArriba()" title="Volver arriba">
         <i class="bi bi-arrow-up-short"></i>
