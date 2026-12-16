@@ -993,3 +993,292 @@ button.btn-pro-pike:hover {
     justify-content: space-between;
     gap: 12px;
 }
+tr.fila-extratiempo {
+    background-color: rgba(245, 158, 11, 0.22) !important;
+    box-shadow: inset 4px 0 0 #f59e0b;
+}
+
+/*NUEVO ESTILO DEL HEADER*/
+/* ==========================================
+   BARRA DE NAVEGACIÓN SUPERIOR REFINADA
+   ========================================== */
+   .app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    background: linear-gradient(180deg, #17202b 0%, var(--card-bg) 100%);
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+    flex-wrap: wrap;
+}
+
+.brand-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.app-header h1 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0;
+}
+
+.brand-badge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #34d399;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    padding: 2px 7px;
+    border-radius: 999px;
+}
+
+.top-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 6px;
+    background: rgba(11, 15, 20, 0.65);
+    border: 1px solid rgba(51, 65, 85, 0.65);
+    border-radius: 10px;
+}
+
+.nav-group-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    padding: 0 6px 0 4px;
+    user-select: none;
+}
+
+.nav-pill {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 7px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.18s ease, background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+    white-space: nowrap;
+}
+
+.nav-pill i {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.nav-pill:hover {
+    color: var(--text-primary);
+    background: rgba(59, 130, 246, 0.14);
+    box-shadow: inset 0 -2px 0 #38bdf8;
+}
+
+.nav-pill:active {
+    transform: translateY(1px);
+}
+
+.nav-pill.active,
+.nav-pill-accent {
+    color: #f8fafc;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.24), rgba(16, 185, 129, 0.18));
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    box-shadow: 0 2px 10px rgba(56, 189, 248, 0.12);
+}
+
+.nav-pill-accent:hover {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.34), rgba(16, 185, 129, 0.25));
+    box-shadow: 0 4px 14px rgba(56, 189, 248, 0.2);
+}
+
+@media (max-width: 900px) {
+    .top-nav {
+        width: 100%;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 4px;
+    }
+}
+
+/* ==========================================
+   SWITCHES DE DEPORTES (ESTILO TARJETA DARK)
+   ========================================== */
+   .catalogos-limpiador-bar {
+    margin: 12px 0 16px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #0d1219;
+    border: 1px solid var(--border-color);
+}
+
+.catalogos-limpiador-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.catalogos-limpiador-titulo {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.catalogos-estado-texto {
+    font-size: 0.78rem;
+    color: #38bdf8;
+    font-weight: 500;
+}
+
+.deportes-switch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+    gap: 10px;
+}
+
+.deporte-switch-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 0;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: #141b24;
+    border: 1px solid #243242;
+    cursor: pointer;
+    user-select: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.deporte-switch-card:hover {
+    border-color: #3b4f66;
+    background: #18212c;
+}
+
+.deporte-switch-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.deporte-switch-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(59, 130, 246, 0.22);
+    flex-shrink: 0;
+}
+
+.deporte-switch-textos {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.deporte-switch-nombre {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.deporte-switch-estado {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.switch-control {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    width: 46px;
+    height: 25px;
+    flex-shrink: 0;
+}
+
+.switch-control input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+}
+
+.switch-track {
+    width: 100%;
+    height: 100%;
+    border-radius: 999px;
+    background: #263342;
+    border: 1px solid #35475c;
+    position: relative;
+    transition: background 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.switch-knob {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: #cbd5e1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+}
+
+/* Estado activo */
+.switch-control input[type="checkbox"]:checked + .switch-track {
+    background: linear-gradient(90deg, #4f46e5 0%, #3b82f6 65%, #38bdf8 100%);
+    border-color: rgba(125, 211, 252, 0.65);
+    box-shadow: 0 0 14px rgba(59, 130, 246, 0.35);
+}
+
+.switch-control input[type="checkbox"]:checked + .switch-track .switch-knob {
+    transform: translateX(21px);
+    background: #ffffff;
+}
+
+.switch-control input[type="checkbox"]:focus-visible + .switch-track {
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.3);
+}
+
+.deporte-switch-card.is-active {
+    border-color: rgba(59, 130, 246, 0.45);
+    background: linear-gradient(180deg, rgba(59, 130, 246, 0.08) 0%, rgba(20, 27, 36, 0.98) 100%);
+}
+
+.deporte-switch-card.is-active .deporte-switch-estado {
+    color: #7dd3fc;
+}

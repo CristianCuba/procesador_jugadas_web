@@ -4862,14 +4862,7 @@
             "HAMKAM"
         ]
     },
-    {
-        "id": "2615",
-        "nombre_oficial": "Bradford",
-        "apodo": "Bradford",
-        "aliases": [
-            "branfor"
-        ]
-    },
+    
     {
         "id": "2616",
         "nombre_oficial": "TENERIFE",
@@ -9492,14 +9485,7 @@
             "REAL MADRID W"
         ]
     },
-    {
-        "id": "3190",
-        "nombre_oficial": "MANCHESTER CITY W",
-        "apodo": "MANCHESTER CITY W",
-        "aliases": [
-            "MANCHESTER CITY W"
-        ]
-    },
+   
     {
         "id": "3191",
         "nombre_oficial": "ESTUDIANTES L.P.",

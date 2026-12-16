@@ -1,562 +1,398 @@
 {
-    "CRUZ AZUL": {
-        "jugada": "CRUZ AZUL",
+    "Chile U20": {
+        "jugada": "Chile U20",
         "deporte": "FUTBOL",
-        "juego": "CRUZ AZUL 1 - 2 GUADALAJARA (Final)",
+        "juego": "Chile U20 1 - 1 Uruguay U20 (Final)",
         "estado": "Final",
-        "equipo1": "CRUZ AZUL",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "Chile U20",
         "marcador_equipo1": "1",
-        "equipo2": "GUADALAJARA",
+        "equipo2": "Uruguay U20",
+        "marcador_equipo2": "1"
+    },
+    "Uruguay U20": {
+        "jugada": "Uruguay U20",
+        "deporte": "FUTBOL",
+        "juego": "Chile U20 1 - 1 Uruguay U20 (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "Chile U20",
+        "marcador_equipo1": "1",
+        "equipo2": "Uruguay U20",
+        "marcador_equipo2": "1"
+    },
+    "MALAGA": {
+        "jugada": "MALAGA",
+        "deporte": "FUTBOL",
+        "juego": "MALAGA 0 - 1 Europa Fc (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "MALAGA",
+        "marcador_equipo1": "0",
+        "equipo2": "Europa Fc",
+        "marcador_equipo2": "1"
+    },
+    "Europa Fc": {
+        "jugada": "Europa Fc",
+        "deporte": "FUTBOL",
+        "juego": "MALAGA 0 - 1 Europa Fc (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "MALAGA",
+        "marcador_equipo1": "0",
+        "equipo2": "Europa Fc",
+        "marcador_equipo2": "1"
+    },
+    "BETIS": {
+        "jugada": "BETIS",
+        "deporte": "FUTBOL",
+        "juego": "BETIS 3 - 0 Zamora (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "BETIS",
+        "marcador_equipo1": "3",
+        "equipo2": "Zamora",
+        "marcador_equipo2": "0"
+    },
+    "Zamora": {
+        "jugada": "Zamora",
+        "deporte": "FUTBOL",
+        "juego": "BETIS 3 - 0 Zamora (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "BETIS",
+        "marcador_equipo1": "3",
+        "equipo2": "Zamora",
+        "marcador_equipo2": "0"
+    },
+    "PORT VALE": {
+        "jugada": "PORT VALE",
+        "deporte": "FUTBOL",
+        "juego": "PORT VALE 1 - 2 Colchester (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "PORT VALE",
+        "marcador_equipo1": "1",
+        "equipo2": "Colchester",
         "marcador_equipo2": "2"
     },
-    "GUADALAJARA": {
-        "jugada": "GUADALAJARA",
+    "Colchester": {
+        "jugada": "Colchester",
         "deporte": "FUTBOL",
-        "juego": "CRUZ AZUL 1 - 2 GUADALAJARA (Final)",
+        "juego": "PORT VALE 1 - 2 Colchester (Final)",
         "estado": "Final",
-        "equipo1": "CRUZ AZUL",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "PORT VALE",
         "marcador_equipo1": "1",
-        "equipo2": "GUADALAJARA",
+        "equipo2": "Colchester",
         "marcador_equipo2": "2"
     },
-    "Epitsentr Dunayivtsi": {
-        "jugada": "Epitsentr Dunayivtsi",
+    "OXFORD UTD": {
+        "jugada": "OXFORD UTD",
         "deporte": "FUTBOL",
-        "juego": "Epitsentr Dunayivtsi 1 - 3 Obolon'-Brovar (Final)",
+        "juego": "OXFORD UTD 0 - 1 DONCASTER (Final)",
         "estado": "Final",
-        "equipo1": "Epitsentr Dunayivtsi",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "OXFORD UTD",
+        "marcador_equipo1": "0",
+        "equipo2": "DONCASTER",
+        "marcador_equipo2": "1"
+    },
+    "DONCASTER": {
+        "jugada": "DONCASTER",
+        "deporte": "FUTBOL",
+        "juego": "OXFORD UTD 0 - 1 DONCASTER (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "OXFORD UTD",
+        "marcador_equipo1": "0",
+        "equipo2": "DONCASTER",
+        "marcador_equipo2": "1"
+    },
+    "MILTON KEYNES DONS": {
+        "jugada": "MILTON KEYNES DONS",
+        "deporte": "FUTBOL",
+        "juego": "MILTON KEYNES DONS 1 - 1 BARNSLEY (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "MILTON KEYNES DONS",
         "marcador_equipo1": "1",
-        "equipo2": "Obolon'-Brovar",
-        "marcador_equipo2": "3"
+        "equipo2": "BARNSLEY",
+        "marcador_equipo2": "1"
     },
-    "Obolon'-Brovar": {
-        "jugada": "Obolon'-Brovar",
+    "BARNSLEY": {
+        "jugada": "BARNSLEY",
         "deporte": "FUTBOL",
-        "juego": "Epitsentr Dunayivtsi 1 - 3 Obolon'-Brovar (Final)",
+        "juego": "MILTON KEYNES DONS 1 - 1 BARNSLEY (Final)",
         "estado": "Final",
-        "equipo1": "Epitsentr Dunayivtsi",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "MILTON KEYNES DONS",
         "marcador_equipo1": "1",
-        "equipo2": "Obolon'-Brovar",
-        "marcador_equipo2": "3"
+        "equipo2": "BARNSLEY",
+        "marcador_equipo2": "1"
     },
-    "Kryvbas KR": {
-        "jugada": "Kryvbas KR",
+    "NOTTS COUNTY": {
+        "jugada": "NOTTS COUNTY",
         "deporte": "FUTBOL",
-        "juego": "Kryvbas KR 2 - 2 KAIRAT. (Final)",
+        "juego": "NOTTS COUNTY 4 - 1 PETERBOROUGH (Final)",
         "estado": "Final",
-        "equipo1": "Kryvbas KR",
-        "marcador_equipo1": "2",
-        "equipo2": "KAIRAT.",
-        "marcador_equipo2": "2"
-    },
-    "KAIRAT.": {
-        "jugada": "KAIRAT.",
-        "deporte": "FUTBOL",
-        "juego": "Kryvbas KR 2 - 2 KAIRAT. (Final)",
-        "estado": "Final",
-        "equipo1": "Kryvbas KR",
-        "marcador_equipo1": "2",
-        "equipo2": "KAIRAT.",
-        "marcador_equipo2": "2"
-    },
-    "DINAMO ZAGREB": {
-        "jugada": "DINAMO ZAGREB",
-        "deporte": "FUTBOL",
-        "juego": "DINAMO ZAGREB 4 - 0 LOKOMOTIVA ZAGREB (Final)",
-        "estado": "Final",
-        "equipo1": "DINAMO ZAGREB",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "NOTTS COUNTY",
         "marcador_equipo1": "4",
-        "equipo2": "LOKOMOTIVA ZAGREB",
-        "marcador_equipo2": "0"
+        "equipo2": "PETERBOROUGH",
+        "marcador_equipo2": "1"
     },
-    "LOKOMOTIVA ZAGREB": {
-        "jugada": "LOKOMOTIVA ZAGREB",
+    "PETERBOROUGH": {
+        "jugada": "PETERBOROUGH",
         "deporte": "FUTBOL",
-        "juego": "DINAMO ZAGREB 4 - 0 LOKOMOTIVA ZAGREB (Final)",
+        "juego": "NOTTS COUNTY 4 - 1 PETERBOROUGH (Final)",
         "estado": "Final",
-        "equipo1": "DINAMO ZAGREB",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "NOTTS COUNTY",
         "marcador_equipo1": "4",
-        "equipo2": "LOKOMOTIVA ZAGREB",
-        "marcador_equipo2": "0"
-    },
-    "BESIKTAS": {
-        "jugada": "BESIKTAS",
-        "deporte": "FUTBOL",
-        "juego": "BESIKTAS 3 - 1 Gaziantep FK (Final)",
-        "estado": "Final",
-        "equipo1": "BESIKTAS",
-        "marcador_equipo1": "3",
-        "equipo2": "Gaziantep FK",
+        "equipo2": "PETERBOROUGH",
         "marcador_equipo2": "1"
     },
-    "Gaziantep FK": {
-        "jugada": "Gaziantep FK",
+    "PALERMO": {
+        "jugada": "PALERMO",
         "deporte": "FUTBOL",
-        "juego": "BESIKTAS 3 - 1 Gaziantep FK (Final)",
+        "juego": "PALERMO 1 - 1 BOLOGNA (Final (PEN))",
         "estado": "Final",
-        "equipo1": "BESIKTAS",
-        "marcador_equipo1": "3",
-        "equipo2": "Gaziantep FK",
-        "marcador_equipo2": "1"
-    },
-    "Esenler Erokspor": {
-        "jugada": "Esenler Erokspor",
-        "deporte": "FUTBOL",
-        "juego": "Esenler Erokspor 2 - 0 Vanspor FK (Final)",
-        "estado": "Final",
-        "equipo1": "Esenler Erokspor",
-        "marcador_equipo1": "2",
-        "equipo2": "Vanspor FK",
-        "marcador_equipo2": "0"
-    },
-    "Vanspor FK": {
-        "jugada": "Vanspor FK",
-        "deporte": "FUTBOL",
-        "juego": "Esenler Erokspor 2 - 0 Vanspor FK (Final)",
-        "estado": "Final",
-        "equipo1": "Esenler Erokspor",
-        "marcador_equipo1": "2",
-        "equipo2": "Vanspor FK",
-        "marcador_equipo2": "0"
-    },
-    "GENOA": {
-        "jugada": "GENOA",
-        "deporte": "FUTBOL",
-        "juego": "GENOA 0 - 3 ATALANTA (Final)",
-        "estado": "Final",
-        "equipo1": "GENOA",
-        "marcador_equipo1": "0",
-        "equipo2": "ATALANTA",
-        "marcador_equipo2": "3"
-    },
-    "ATALANTA": {
-        "jugada": "ATALANTA",
-        "deporte": "FUTBOL",
-        "juego": "GENOA 0 - 3 ATALANTA (Final)",
-        "estado": "Final",
-        "equipo1": "GENOA",
-        "marcador_equipo1": "0",
-        "equipo2": "ATALANTA",
-        "marcador_equipo2": "3"
-    },
-    "Petrolul Ploiesti": {
-        "jugada": "Petrolul Ploiesti",
-        "deporte": "FUTBOL",
-        "juego": "Petrolul Ploiesti 0 - 1 OTELUL (Final)",
-        "estado": "Final",
-        "equipo1": "Petrolul Ploiesti",
-        "marcador_equipo1": "0",
-        "equipo2": "OTELUL",
-        "marcador_equipo2": "1"
-    },
-    "OTELUL": {
-        "jugada": "OTELUL",
-        "deporte": "FUTBOL",
-        "juego": "Petrolul Ploiesti 0 - 1 OTELUL (Final)",
-        "estado": "Final",
-        "equipo1": "Petrolul Ploiesti",
-        "marcador_equipo1": "0",
-        "equipo2": "OTELUL",
-        "marcador_equipo2": "1"
-    },
-    "ZAGLEBIE LUBIN": {
-        "jugada": "ZAGLEBIE LUBIN",
-        "deporte": "FUTBOL",
-        "juego": "ZAGLEBIE LUBIN 1 - 3 PIAST GLIWICE (Final)",
-        "estado": "Final",
-        "equipo1": "ZAGLEBIE LUBIN",
+        "estado_raw": "PEN",
+        "extratiempo": true,
+        "equipo1": "PALERMO",
         "marcador_equipo1": "1",
-        "equipo2": "PIAST GLIWICE",
-        "marcador_equipo2": "3"
+        "equipo2": "BOLOGNA",
+        "marcador_equipo2": "1"
     },
-    "PIAST GLIWICE": {
-        "jugada": "PIAST GLIWICE",
+    "BOLOGNA": {
+        "jugada": "BOLOGNA",
         "deporte": "FUTBOL",
-        "juego": "ZAGLEBIE LUBIN 1 - 3 PIAST GLIWICE (Final)",
+        "juego": "PALERMO 1 - 1 BOLOGNA (Final (PEN))",
         "estado": "Final",
-        "equipo1": "ZAGLEBIE LUBIN",
+        "estado_raw": "PEN",
+        "extratiempo": true,
+        "equipo1": "PALERMO",
         "marcador_equipo1": "1",
-        "equipo2": "PIAST GLIWICE",
-        "marcador_equipo2": "3"
+        "equipo2": "BOLOGNA",
+        "marcador_equipo2": "1"
     },
-    "HAPOEL BE'ER SHEVA": {
-        "jugada": "HAPOEL BE'ER SHEVA",
+    "VILLARREAL": {
+        "jugada": "VILLARREAL",
         "deporte": "FUTBOL",
-        "juego": "HAPOEL BE'ER SHEVA 3 - 1 HAPOEL HAIFA (Final)",
+        "juego": "VILLARREAL 1 - 1 Antequera (Final (PEN))",
         "estado": "Final",
-        "equipo1": "HAPOEL BE'ER SHEVA",
+        "estado_raw": "PEN",
+        "extratiempo": true,
+        "equipo1": "VILLARREAL",
+        "marcador_equipo1": "1",
+        "equipo2": "Antequera",
+        "marcador_equipo2": "1"
+    },
+    "Antequera": {
+        "jugada": "Antequera",
+        "deporte": "FUTBOL",
+        "juego": "VILLARREAL 1 - 1 Antequera (Final (PEN))",
+        "estado": "Final",
+        "estado_raw": "PEN",
+        "extratiempo": true,
+        "equipo1": "VILLARREAL",
+        "marcador_equipo1": "1",
+        "equipo2": "Antequera",
+        "marcador_equipo2": "1"
+    },
+    "SEVILLA": {
+        "jugada": "SEVILLA",
+        "deporte": "FUTBOL",
+        "juego": "SEVILLA 1 - 1 FC Cartagena (Final (PEN))",
+        "estado": "Final",
+        "estado_raw": "PEN",
+        "extratiempo": true,
+        "equipo1": "SEVILLA",
+        "marcador_equipo1": "1",
+        "equipo2": "FC Cartagena",
+        "marcador_equipo2": "1"
+    },
+    "FC Cartagena": {
+        "jugada": "FC Cartagena",
+        "deporte": "FUTBOL",
+        "juego": "SEVILLA 1 - 1 FC Cartagena (Final (PEN))",
+        "estado": "Final",
+        "estado_raw": "PEN",
+        "extratiempo": true,
+        "equipo1": "SEVILLA",
+        "marcador_equipo1": "1",
+        "equipo2": "FC Cartagena",
+        "marcador_equipo2": "1"
+    },
+    "BARCELONA": {
+        "jugada": "BARCELONA",
+        "deporte": "FUTBOL",
+        "juego": "BARCELONA 3 - 0 Zaragoza (Final)",
+        "estado": "Final",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "BARCELONA",
         "marcador_equipo1": "3",
-        "equipo2": "HAPOEL HAIFA",
-        "marcador_equipo2": "1"
-    },
-    "HAPOEL HAIFA": {
-        "jugada": "HAPOEL HAIFA",
-        "deporte": "FUTBOL",
-        "juego": "HAPOEL BE'ER SHEVA 3 - 1 HAPOEL HAIFA (Final)",
-        "estado": "Final",
-        "equipo1": "HAPOEL BE'ER SHEVA",
-        "marcador_equipo1": "3",
-        "equipo2": "HAPOEL HAIFA",
-        "marcador_equipo2": "1"
-    },
-    "HAPOEL TEL AVIV": {
-        "jugada": "HAPOEL TEL AVIV",
-        "deporte": "FUTBOL",
-        "juego": "HAPOEL TEL AVIV 0 - 1 BEITAR JERUSALEM (Final)",
-        "estado": "Final",
-        "equipo1": "HAPOEL TEL AVIV",
-        "marcador_equipo1": "0",
-        "equipo2": "BEITAR JERUSALEM",
-        "marcador_equipo2": "1"
-    },
-    "BEITAR JERUSALEM": {
-        "jugada": "BEITAR JERUSALEM",
-        "deporte": "FUTBOL",
-        "juego": "HAPOEL TEL AVIV 0 - 1 BEITAR JERUSALEM (Final)",
-        "estado": "Final",
-        "equipo1": "HAPOEL TEL AVIV",
-        "marcador_equipo1": "0",
-        "equipo2": "BEITAR JERUSALEM",
-        "marcador_equipo2": "1"
-    },
-    "FC ANDORRA": {
-        "jugada": "FC ANDORRA",
-        "deporte": "FUTBOL",
-        "juego": "FC ANDORRA 2 - 1 ELDENSE (Final)",
-        "estado": "Final",
-        "equipo1": "FC ANDORRA",
-        "marcador_equipo1": "2",
-        "equipo2": "ELDENSE",
-        "marcador_equipo2": "1"
-    },
-    "ELDENSE": {
-        "jugada": "ELDENSE",
-        "deporte": "FUTBOL",
-        "juego": "FC ANDORRA 2 - 1 ELDENSE (Final)",
-        "estado": "Final",
-        "equipo1": "FC ANDORRA",
-        "marcador_equipo1": "2",
-        "equipo2": "ELDENSE",
-        "marcador_equipo2": "1"
-    },
-    "MONZA1": {
-        "jugada": "MONZA1",
-        "deporte": "FUTBOL",
-        "juego": "MONZA1 2 - 1 JUVENTUS (Final)",
-        "estado": "Final",
-        "equipo1": "MONZA1",
-        "marcador_equipo1": "2",
-        "equipo2": "JUVENTUS",
-        "marcador_equipo2": "1"
-    },
-    "JUVENTUS": {
-        "jugada": "JUVENTUS",
-        "deporte": "FUTBOL",
-        "juego": "MONZA1 2 - 1 JUVENTUS (Final)",
-        "estado": "Final",
-        "equipo1": "MONZA1",
-        "marcador_equipo1": "2",
-        "equipo2": "JUVENTUS",
-        "marcador_equipo2": "1"
-    },
-    "MONTPELLIER": {
-        "jugada": "MONTPELLIER",
-        "deporte": "FUTBOL",
-        "juego": "MONTPELLIER 0 - 0 SOCHAUX (Final)",
-        "estado": "Final",
-        "equipo1": "MONTPELLIER",
-        "marcador_equipo1": "0",
-        "equipo2": "SOCHAUX",
+        "equipo2": "Zaragoza",
         "marcador_equipo2": "0"
     },
-    "SOCHAUX": {
-        "jugada": "SOCHAUX",
+    "Zaragoza": {
+        "jugada": "Zaragoza",
         "deporte": "FUTBOL",
-        "juego": "MONTPELLIER 0 - 0 SOCHAUX (Final)",
+        "juego": "BARCELONA 3 - 0 Zaragoza (Final)",
         "estado": "Final",
-        "equipo1": "MONTPELLIER",
-        "marcador_equipo1": "0",
-        "equipo2": "SOCHAUX",
+        "estado_raw": "FT",
+        "extratiempo": false,
+        "equipo1": "BARCELONA",
+        "marcador_equipo1": "3",
+        "equipo2": "Zaragoza",
         "marcador_equipo2": "0"
     },
-    "TOTTENHAM": {
-        "jugada": "TOTTENHAM",
-        "deporte": "FUTBOL",
-        "juego": "TOTTENHAM 0 - 2 HULL CITY. (Final)",
+    "SAN ANTONIO SPURS": {
+        "jugada": "SAN ANTONIO SPURS",
+        "deporte": "NBA",
+        "juego": "SAN ANTONIO SPURS 117 - 113 CLEVELAND CAVALIERS (Final)",
         "estado": "Final",
-        "equipo1": "TOTTENHAM",
-        "marcador_equipo1": "0",
-        "equipo2": "HULL CITY.",
+        "equipo1": "SAN ANTONIO SPURS",
+        "marcador_equipo1": "117",
+        "equipo2": "CLEVELAND CAVALIERS",
+        "marcador_equipo2": "113",
+        "parcial_q1": [
+            "34",
+            "34"
+        ],
+        "parcial_h1": [
+            "65",
+            "59"
+        ]
+    },
+    "CLEVELAND CAVALIERS": {
+        "jugada": "CLEVELAND CAVALIERS",
+        "deporte": "NBA",
+        "juego": "SAN ANTONIO SPURS 117 - 113 CLEVELAND CAVALIERS (Final)",
+        "estado": "Final",
+        "equipo1": "SAN ANTONIO SPURS",
+        "marcador_equipo1": "117",
+        "equipo2": "CLEVELAND CAVALIERS",
+        "marcador_equipo2": "113",
+        "parcial_q1": [
+            "34",
+            "34"
+        ],
+        "parcial_h1": [
+            "65",
+            "59"
+        ]
+    },
+    "DENVER NUGGETS": {
+        "jugada": "DENVER NUGGETS",
+        "deporte": "NBA",
+        "juego": "DENVER NUGGETS 120 - 111 PORTLAND TRAIL BLAZERS (Final)",
+        "estado": "Final",
+        "equipo1": "DENVER NUGGETS",
+        "marcador_equipo1": "120",
+        "equipo2": "PORTLAND TRAIL BLAZERS",
+        "marcador_equipo2": "111",
+        "parcial_q1": [
+            "24",
+            "26"
+        ],
+        "parcial_h1": [
+            "56",
+            "45"
+        ]
+    },
+    "PORTLAND TRAIL BLAZERS": {
+        "jugada": "PORTLAND TRAIL BLAZERS",
+        "deporte": "NBA",
+        "juego": "DENVER NUGGETS 120 - 111 PORTLAND TRAIL BLAZERS (Final)",
+        "estado": "Final",
+        "equipo1": "DENVER NUGGETS",
+        "marcador_equipo1": "120",
+        "equipo2": "PORTLAND TRAIL BLAZERS",
+        "marcador_equipo2": "111",
+        "parcial_q1": [
+            "24",
+            "26"
+        ],
+        "parcial_h1": [
+            "56",
+            "45"
+        ]
+    },
+    "GIGANTES DEL CIBAO": {
+        "jugada": "GIGANTES DEL CIBAO",
+        "deporte": "LIDOM",
+        "juego": "GIGANTES DEL CIBAO 2 - 7 LEONES DEL ESCOGIDO (Final)",
+        "estado": "Final",
+        "equipo1": "GIGANTES DEL CIBAO",
+        "marcador_equipo1": "2",
+        "equipo2": "LEONES DEL ESCOGIDO",
+        "marcador_equipo2": "7"
+    },
+    "LEONES DEL ESCOGIDO": {
+        "jugada": "LEONES DEL ESCOGIDO",
+        "deporte": "LIDOM",
+        "juego": "GIGANTES DEL CIBAO 2 - 7 LEONES DEL ESCOGIDO (Final)",
+        "estado": "Final",
+        "equipo1": "GIGANTES DEL CIBAO",
+        "marcador_equipo1": "2",
+        "equipo2": "LEONES DEL ESCOGIDO",
+        "marcador_equipo2": "7"
+    },
+    "ESTRELLAS ORIENTALES": {
+        "jugada": "ESTRELLAS ORIENTALES",
+        "deporte": "LIDOM",
+        "juego": "ESTRELLAS ORIENTALES 4 - 1 AGUILAS CIBAENAS (Final)",
+        "estado": "Final",
+        "equipo1": "ESTRELLAS ORIENTALES",
+        "marcador_equipo1": "4",
+        "equipo2": "AGUILAS CIBAENAS",
+        "marcador_equipo2": "1"
+    },
+    "AGUILAS CIBAENAS": {
+        "jugada": "AGUILAS CIBAENAS",
+        "deporte": "LIDOM",
+        "juego": "ESTRELLAS ORIENTALES 4 - 1 AGUILAS CIBAENAS (Final)",
+        "estado": "Final",
+        "equipo1": "ESTRELLAS ORIENTALES",
+        "marcador_equipo1": "4",
+        "equipo2": "AGUILAS CIBAENAS",
+        "marcador_equipo2": "1"
+    },
+    "TIGRES DEL LICEY": {
+        "jugada": "TIGRES DEL LICEY",
+        "deporte": "LIDOM",
+        "juego": "TIGRES DEL LICEY 8 - 2 TOROS DEL ESTE (Final)",
+        "estado": "Final",
+        "equipo1": "TIGRES DEL LICEY",
+        "marcador_equipo1": "8",
+        "equipo2": "TOROS DEL ESTE",
         "marcador_equipo2": "2"
     },
-    "HULL CITY.": {
-        "jugada": "HULL CITY.",
-        "deporte": "FUTBOL",
-        "juego": "TOTTENHAM 0 - 2 HULL CITY. (Final)",
+    "TOROS DEL ESTE": {
+        "jugada": "TOROS DEL ESTE",
+        "deporte": "LIDOM",
+        "juego": "TIGRES DEL LICEY 8 - 2 TOROS DEL ESTE (Final)",
         "estado": "Final",
-        "equipo1": "TOTTENHAM",
-        "marcador_equipo1": "0",
-        "equipo2": "HULL CITY.",
+        "equipo1": "TIGRES DEL LICEY",
+        "marcador_equipo1": "8",
+        "equipo2": "TOROS DEL ESTE",
         "marcador_equipo2": "2"
-    },
-    "CELTA VIGO B": {
-        "jugada": "CELTA VIGO B",
-        "deporte": "FUTBOL",
-        "juego": "CELTA VIGO B 1 - 1 ESPANYOL (Final)",
-        "estado": "Final",
-        "equipo1": "CELTA VIGO B",
-        "marcador_equipo1": "1",
-        "equipo2": "ESPANYOL",
-        "marcador_equipo2": "1"
-    },
-    "ESPANYOL": {
-        "jugada": "ESPANYOL",
-        "deporte": "FUTBOL",
-        "juego": "CELTA VIGO B 1 - 1 ESPANYOL (Final)",
-        "estado": "Final",
-        "equipo1": "CELTA VIGO B",
-        "marcador_equipo1": "1",
-        "equipo2": "ESPANYOL",
-        "marcador_equipo2": "1"
-    },
-    "SC Braga": {
-        "jugada": "SC Braga",
-        "deporte": "FUTBOL",
-        "juego": "SC Braga 2 - 3 BENFICA (Final)",
-        "estado": "Final",
-        "equipo1": "SC Braga",
-        "marcador_equipo1": "2",
-        "equipo2": "BENFICA",
-        "marcador_equipo2": "3"
-    },
-    "BENFICA": {
-        "jugada": "BENFICA",
-        "deporte": "FUTBOL",
-        "juego": "SC Braga 2 - 3 BENFICA (Final)",
-        "estado": "Final",
-        "equipo1": "SC Braga",
-        "marcador_equipo1": "2",
-        "equipo2": "BENFICA",
-        "marcador_equipo2": "3"
-    },
-    "TORONTO RAPTORS": {
-        "jugada": "TORONTO RAPTORS",
-        "deporte": "NBA",
-        "juego": "TORONTO RAPTORS 99 - 110 CHARLOTTE HORNETS (Final)",
-        "estado": "Final",
-        "equipo1": "TORONTO RAPTORS",
-        "marcador_equipo1": "99",
-        "equipo2": "CHARLOTTE HORNETS",
-        "marcador_equipo2": "110"
-    },
-    "CHARLOTTE HORNETS": {
-        "jugada": "CHARLOTTE HORNETS",
-        "deporte": "NBA",
-        "juego": "TORONTO RAPTORS 99 - 110 CHARLOTTE HORNETS (Final)",
-        "estado": "Final",
-        "equipo1": "TORONTO RAPTORS",
-        "marcador_equipo1": "99",
-        "equipo2": "CHARLOTTE HORNETS",
-        "marcador_equipo2": "110"
-    },
-    "BROOKLYN NETS": {
-        "jugada": "BROOKLYN NETS",
-        "deporte": "NBA",
-        "juego": "BROOKLYN NETS 108 - 106 DETROIT PISTONS (Final)",
-        "estado": "Final",
-        "equipo1": "BROOKLYN NETS",
-        "marcador_equipo1": "108",
-        "equipo2": "DETROIT PISTONS",
-        "marcador_equipo2": "106"
-    },
-    "DETROIT PISTONS": {
-        "jugada": "DETROIT PISTONS",
-        "deporte": "NBA",
-        "juego": "BROOKLYN NETS 108 - 106 DETROIT PISTONS (Final)",
-        "estado": "Final",
-        "equipo1": "BROOKLYN NETS",
-        "marcador_equipo1": "108",
-        "equipo2": "DETROIT PISTONS",
-        "marcador_equipo2": "106"
-    },
-    "Philadelphia 76ers": {
-        "jugada": "Philadelphia 76ers",
-        "deporte": "NBA",
-        "juego": "Philadelphia 76ers 101 - 133 ORLANDO MAGIC (Final)",
-        "estado": "Final",
-        "equipo1": "Philadelphia 76ers",
-        "marcador_equipo1": "101",
-        "equipo2": "ORLANDO MAGIC",
-        "marcador_equipo2": "133"
-    },
-    "ORLANDO MAGIC": {
-        "jugada": "ORLANDO MAGIC",
-        "deporte": "NBA",
-        "juego": "Philadelphia 76ers 101 - 133 ORLANDO MAGIC (Final)",
-        "estado": "Final",
-        "equipo1": "Philadelphia 76ers",
-        "marcador_equipo1": "101",
-        "equipo2": "ORLANDO MAGIC",
-        "marcador_equipo2": "133"
-    },
-    "WASHINGTON WIZARDS": {
-        "jugada": "WASHINGTON WIZARDS",
-        "deporte": "NBA",
-        "juego": "WASHINGTON WIZARDS 103 - 134 BOSTON CELTICS (Final)",
-        "estado": "Final",
-        "equipo1": "WASHINGTON WIZARDS",
-        "marcador_equipo1": "103",
-        "equipo2": "BOSTON CELTICS",
-        "marcador_equipo2": "134"
-    },
-    "BOSTON CELTICS": {
-        "jugada": "BOSTON CELTICS",
-        "deporte": "NBA",
-        "juego": "WASHINGTON WIZARDS 103 - 134 BOSTON CELTICS (Final)",
-        "estado": "Final",
-        "equipo1": "WASHINGTON WIZARDS",
-        "marcador_equipo1": "103",
-        "equipo2": "BOSTON CELTICS",
-        "marcador_equipo2": "134"
-    },
-    "MIAMI HEAT": {
-        "jugada": "MIAMI HEAT",
-        "deporte": "NBA",
-        "juego": "MIAMI HEAT 125 - 120 CHICAGO BULLS (Final)",
-        "estado": "Final",
-        "equipo1": "MIAMI HEAT",
-        "marcador_equipo1": "125",
-        "equipo2": "CHICAGO BULLS",
-        "marcador_equipo2": "120"
-    },
-    "CHICAGO BULLS": {
-        "jugada": "CHICAGO BULLS",
-        "deporte": "NBA",
-        "juego": "MIAMI HEAT 125 - 120 CHICAGO BULLS (Final)",
-        "estado": "Final",
-        "equipo1": "MIAMI HEAT",
-        "marcador_equipo1": "125",
-        "equipo2": "CHICAGO BULLS",
-        "marcador_equipo2": "120"
-    },
-    "MILWAUKEE BUCKS": {
-        "jugada": "MILWAUKEE BUCKS",
-        "deporte": "NBA",
-        "juego": "MILWAUKEE BUCKS 104 - 119 DALLAS MAVERICKS (Final)",
-        "estado": "Final",
-        "equipo1": "MILWAUKEE BUCKS",
-        "marcador_equipo1": "104",
-        "equipo2": "DALLAS MAVERICKS",
-        "marcador_equipo2": "119"
-    },
-    "DALLAS MAVERICKS": {
-        "jugada": "DALLAS MAVERICKS",
-        "deporte": "NBA",
-        "juego": "MILWAUKEE BUCKS 104 - 119 DALLAS MAVERICKS (Final)",
-        "estado": "Final",
-        "equipo1": "MILWAUKEE BUCKS",
-        "marcador_equipo1": "104",
-        "equipo2": "DALLAS MAVERICKS",
-        "marcador_equipo2": "119"
-    },
-    "GOLDEN STATE WARRIORS": {
-        "jugada": "GOLDEN STATE WARRIORS",
-        "deporte": "NBA",
-        "juego": "GOLDEN STATE WARRIORS 129 - 135 MEMPHIS GRIZZLIES (Final)",
-        "estado": "Final",
-        "equipo1": "GOLDEN STATE WARRIORS",
-        "marcador_equipo1": "129",
-        "equipo2": "MEMPHIS GRIZZLIES",
-        "marcador_equipo2": "135"
-    },
-    "MEMPHIS GRIZZLIES": {
-        "jugada": "MEMPHIS GRIZZLIES",
-        "deporte": "NBA",
-        "juego": "GOLDEN STATE WARRIORS 129 - 135 MEMPHIS GRIZZLIES (Final)",
-        "estado": "Final",
-        "equipo1": "GOLDEN STATE WARRIORS",
-        "marcador_equipo1": "129",
-        "equipo2": "MEMPHIS GRIZZLIES",
-        "marcador_equipo2": "135"
-    },
-    "NEW YORK KNICKS": {
-        "jugada": "NEW YORK KNICKS",
-        "deporte": "NBA",
-        "juego": "NEW YORK KNICKS 113 - 107 HOUSTON ROCKETS (Final)",
-        "estado": "Final",
-        "equipo1": "NEW YORK KNICKS",
-        "marcador_equipo1": "113",
-        "equipo2": "HOUSTON ROCKETS",
-        "marcador_equipo2": "107"
-    },
-    "HOUSTON ROCKETS": {
-        "jugada": "HOUSTON ROCKETS",
-        "deporte": "NBA",
-        "juego": "NEW YORK KNICKS 113 - 107 HOUSTON ROCKETS (Final)",
-        "estado": "Final",
-        "equipo1": "NEW YORK KNICKS",
-        "marcador_equipo1": "113",
-        "equipo2": "HOUSTON ROCKETS",
-        "marcador_equipo2": "107"
-    },
-    "ATLANTA HAWKS": {
-        "jugada": "ATLANTA HAWKS",
-        "deporte": "NBA",
-        "juego": "ATLANTA HAWKS 106 - 124 PHOENIX SUNS (Final)",
-        "estado": "Final",
-        "equipo1": "ATLANTA HAWKS",
-        "marcador_equipo1": "106",
-        "equipo2": "PHOENIX SUNS",
-        "marcador_equipo2": "124"
-    },
-    "PHOENIX SUNS": {
-        "jugada": "PHOENIX SUNS",
-        "deporte": "NBA",
-        "juego": "ATLANTA HAWKS 106 - 124 PHOENIX SUNS (Final)",
-        "estado": "Final",
-        "equipo1": "ATLANTA HAWKS",
-        "marcador_equipo1": "106",
-        "equipo2": "PHOENIX SUNS",
-        "marcador_equipo2": "124"
-    },
-    "MINNESOTA TIMBERWOLVES": {
-        "jugada": "MINNESOTA TIMBERWOLVES",
-        "deporte": "NBA",
-        "juego": "MINNESOTA TIMBERWOLVES 119 - 115 UTAH JAZZ (Final)",
-        "estado": "Final",
-        "equipo1": "MINNESOTA TIMBERWOLVES",
-        "marcador_equipo1": "119",
-        "equipo2": "UTAH JAZZ",
-        "marcador_equipo2": "115"
-    },
-    "UTAH JAZZ": {
-        "jugada": "UTAH JAZZ",
-        "deporte": "NBA",
-        "juego": "MINNESOTA TIMBERWOLVES 119 - 115 UTAH JAZZ (Final)",
-        "estado": "Final",
-        "equipo1": "MINNESOTA TIMBERWOLVES",
-        "marcador_equipo1": "119",
-        "equipo2": "UTAH JAZZ",
-        "marcador_equipo2": "115"
-    },
-    "NEW ORLEANS PELICANS": {
-        "jugada": "NEW ORLEANS PELICANS",
-        "deporte": "NBA",
-        "juego": "NEW ORLEANS PELICANS 103 - 111 LOS ANGELES LAKERS (Final)",
-        "estado": "Final",
-        "equipo1": "NEW ORLEANS PELICANS",
-        "marcador_equipo1": "103",
-        "equipo2": "LOS ANGELES LAKERS",
-        "marcador_equipo2": "111"
-    },
-    "LOS ANGELES LAKERS": {
-        "jugada": "LOS ANGELES LAKERS",
-        "deporte": "NBA",
-        "juego": "NEW ORLEANS PELICANS 103 - 111 LOS ANGELES LAKERS (Final)",
-        "estado": "Final",
-        "equipo1": "NEW ORLEANS PELICANS",
-        "marcador_equipo1": "103",
-        "equipo2": "LOS ANGELES LAKERS",
-        "marcador_equipo2": "111"
     }
 }

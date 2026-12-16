@@ -1,5 +1,6 @@
 {
     "mlb": false,
+    "lidom": true,
     "nba": true,
     "futbol": true
 }

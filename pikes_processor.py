@@ -670,10 +670,59 @@ def reiniciar_dia():
         return jsonify({"success": False, "mensaje": f"Error al reiniciar el día: {str(e)}"}), 500
 
 
+
 # ==========================================
 # 6. CARGA Y PROCESAMIENTO DE PIKES NBA
 # ==========================================
+
+def _normalizar_bloque_nba(eq: dict) -> dict:
+    """
+    Devuelve una estructura uniforme separando full_game, h1 y q1.
+    Mantiene retrocompatibilidad si el JSON antiguo guardaba campos planos.
+    """
+    fg = eq.get("full_game") if isinstance(eq.get("full_game"), dict) else {}
+    h1 = eq.get("h1") if isinstance(eq.get("h1"), dict) else {}
+    q1 = eq.get("q1") if isinstance(eq.get("q1"), dict) else {}
+
+    def _limpio(val, default=""):
+        if val is None:
+            return default
+        s = str(val).strip()
+        return "" if s.lower() == "none" else s
+
+    return {
+        "full_game": {
+            "rl_linea": _limpio(fg.get("rl_linea") or fg.get("spread"), _limpio(eq.get("rl_linea"))),
+            "rl_cuota": _limpio(fg.get("rl_cuota") or fg.get("spread_cuota"), _limpio(eq.get("rl_cuota"), "-110")),
+            "ml": _limpio(fg.get("ml"), _limpio(eq.get("ml"))),
+            "over_under": _limpio(fg.get("over_under") or fg.get("total"), _limpio(eq.get("total"))),
+            "over_under_cuota": _limpio(fg.get("over_under_cuota") or fg.get("total_cuota"), _limpio(eq.get("total_cuota"), "-110")),
+            "solo": _limpio(fg.get("solo") or fg.get("team_total")),
+            "solo_cuota": _limpio(fg.get("solo_cuota") or fg.get("team_total_cuota"), "-110"),
+        },
+        "h1": {
+            "spread": _limpio(h1.get("spread") or h1.get("rl_linea")),
+            "spread_cuota": _limpio(h1.get("spread_cuota") or h1.get("rl_cuota"), "-110"),
+            "over_under": _limpio(h1.get("over_under") or h1.get("total")),
+            "over_under_cuota": _limpio(h1.get("over_under_cuota") or h1.get("total_cuota"), "-110"),
+            "solo": _limpio(h1.get("solo") or h1.get("team_total")),
+            "solo_cuota": _limpio(h1.get("solo_cuota") or h1.get("team_total_cuota"), "-110"),
+        },
+        "q1": {
+            "spread": _limpio(q1.get("spread") or q1.get("rl_linea")),
+            "spread_cuota": _limpio(q1.get("spread_cuota") or q1.get("rl_cuota"), "-110"),
+            "over_under": _limpio(q1.get("over_under") or q1.get("total")),
+            "over_under_cuota": _limpio(q1.get("over_under_cuota") or q1.get("total_cuota"), "-110"),
+            "solo": _limpio(q1.get("solo") or q1.get("team_total")),
+            "solo_cuota": _limpio(q1.get("solo_cuota") or q1.get("team_total_cuota"), "-110"),
+        },
+    }
+
 def cargar_pikes_nba():
+    """
+    Lee todos los JSON dentro de /pikes_nba/ y unifica cada equipo con su
+    estructura separada por periodo: full_game, h1 y q1.
+    """
     mapa_id = {}
     mapa_nombre = {}
 
@@ -689,22 +738,16 @@ def cargar_pikes_nba():
                 datos = json.load(f)
 
             for partido in datos.get("partidos", []):
-                for clave_eq in ("equipo1", "equipo2"):
+                for clave_eq in ("equipo1", "equipo2", "local", "visitante"):
                     eq = partido.get(clave_eq)
                     if not isinstance(eq, dict):
                         continue
 
                     id_p = str(eq.get("id", "")).strip()
-                    nombre_of = str(eq.get("nombre", "")).upper().strip()
+                    nombre_of = str(eq.get("nombre", "") or eq.get("equipo", "")).upper().strip()
                     nombre_ocr = str(eq.get("nombre_ocr", "")).upper().strip()
 
-                    info = {
-                        "ml": str(eq.get("ml", "")).strip(),
-                        "rl_linea": str(eq.get("rl_linea", "")).strip(),
-                        "rl_cuota": str(eq.get("rl_cuota", "-110")).strip(),
-                        "total": str(eq.get("total", "")).strip(),
-                        "total_cuota": str(eq.get("total_cuota", "-110")).strip()
-                    }
+                    info = _normalizar_bloque_nba(eq)
 
                     if id_p:
                         mapa_id[id_p] = info
@@ -722,9 +765,41 @@ def _limpiar_nombre_nba(texto):
     if not texto:
         return ""
     texto = str(texto).upper().strip().replace("_", " ")
-    basura = ["NBA", "BASKET", "BASKETBALL", "ALTA", "BAJA", "OVER", "UNDER", "SPREAD", "HANDICAP", "ML", "RL"]
+    basura = [
+        "NBA", "BASKET", "BASKETBALL", "ALTA", "BAJA",
+        "OVER", "UNDER", "SPREAD", "HANDICAP", "ML", "RL",
+        "Q1", "H1", "SOLO"
+    ]
     palabras = [p for p in texto.split() if p not in basura]
     return " ".join(palabras).strip()
+
+
+def _extraer_contexto_jugada_nba(jugada_raw: str):
+    """
+    Interpreta una jugada NBA ya normalizada, por ejemplo:
+    - 'SAN ANTONIO SPURS_Q1_BAJA' -> periodo='q1', es_solo=False, tipo_ab='BAJA'
+    - 'CLEVELAND CAVALIERS_H1_SOLO_BAJA' -> periodo='h1', es_solo=True, tipo_ab='BAJA'
+    - 'DENVER_SOLO_BAJA' -> periodo='full_game', es_solo=True, tipo_ab='BAJA'
+    - 'SAN ANTONIO SPURS_H1' -> periodo='h1', es_solo=False, tipo_ab=None
+    """
+    t = str(jugada_raw or "").upper().strip()
+    tokens = [tok for tok in re.split(r'[\s_]+', t) if tok]
+
+    periodo = "full_game"
+    if "Q1" in tokens:
+        periodo = "q1"
+    elif "H1" in tokens:
+        periodo = "h1"
+
+    es_solo = "SOLO" in tokens
+
+    tipo_ab = None
+    if "ALTA" in tokens or "OVER" in tokens:
+        tipo_ab = "ALTA"
+    elif "BAJA" in tokens or "UNDER" in tokens:
+        tipo_ab = "BAJA"
+
+    return periodo, es_solo, tipo_ab
 
 
 def _buscar_datos_nba(id_eq, nombre_eq, mapa_id, mapa_nombre):
@@ -764,8 +839,9 @@ def procesar_pikes_ml_nba():
             id_equipo = str(fila.get("id", "")).strip()
             datos_eq = _buscar_datos_nba(id_equipo, jugada_raw, mapa_id, mapa_nombre)
 
-            if datos_eq and datos_eq.get("ml"):
-                fila["pike1"] = datos_eq["ml"]
+            cuota_ml = (datos_eq.get("full_game") or {}).get("ml", "") if datos_eq else ""
+            if cuota_ml:
+                fila["pike1"] = cuota_ml
                 coincidencias += 1
 
         return jsonify({
@@ -800,12 +876,29 @@ def procesar_pikes_spread_nba():
             if "ML" in linea_actual:
                 continue
 
+            periodo, _, _ = _extraer_contexto_jugada_nba(jugada_raw)
             id_equipo = str(fila.get("id", "")).strip()
             datos_eq = _buscar_datos_nba(id_equipo, jugada_raw, mapa_id, mapa_nombre)
 
-            if datos_eq and datos_eq.get("rl_linea"):
-                fila["linea_rl"] = datos_eq["rl_linea"]
-                fila["cuota_rl"] = datos_eq.get("rl_cuota", "-110")
+            if not datos_eq:
+                continue
+
+            if periodo == "q1":
+                bloque = datos_eq.get("q1") or {}
+                linea_val = bloque.get("spread", "")
+                cuota_val = bloque.get("spread_cuota", "-110")
+            elif periodo == "h1":
+                bloque = datos_eq.get("h1") or {}
+                linea_val = bloque.get("spread", "")
+                cuota_val = bloque.get("spread_cuota", "-110")
+            else:
+                bloque = datos_eq.get("full_game") or {}
+                linea_val = bloque.get("rl_linea", "")
+                cuota_val = bloque.get("rl_cuota", "-110")
+
+            if linea_val:
+                fila["linea_rl"] = linea_val
+                fila["cuota_rl"] = cuota_val or "-110"
                 coincidencias += 1
 
         return jsonify({
@@ -836,12 +929,24 @@ def procesar_pikes_altas_bajas_nba():
             if not any(k in jugada_raw for k in ["ALTA", "BAJA", "OVER", "UNDER"]):
                 continue
 
+            periodo, es_solo, _ = _extraer_contexto_jugada_nba(jugada_raw)
             id_equipo = str(fila.get("id", "")).strip()
             datos_eq = _buscar_datos_nba(id_equipo, jugada_raw, mapa_id, mapa_nombre)
 
-            if datos_eq and datos_eq.get("total"):
-                fila["linea_ab"] = datos_eq["total"]
-                fila["cuota_ab"] = datos_eq.get("total_cuota", "-110")
+            if not datos_eq:
+                continue
+
+            bloque = datos_eq.get(periodo) or {}
+            if es_solo:
+                linea_val = bloque.get("solo", "")
+                cuota_val = bloque.get("solo_cuota", "-110")
+            else:
+                linea_val = bloque.get("over_under", "")
+                cuota_val = bloque.get("over_under_cuota", "-110")
+
+            if linea_val:
+                fila["linea_ab"] = linea_val
+                fila["cuota_ab"] = cuota_val or "-110"
                 coincidencias += 1
 
         return jsonify({
@@ -851,3 +956,250 @@ def procesar_pikes_altas_bajas_nba():
         })
     except Exception as e:
         return jsonify({"success": False, "mensaje": f"Error interno NBA O/U: {str(e)}"}), 500
+    # ==========================================
+# CARGA Y PROCESAMIENTO DE PIKES LIDOM
+# ==========================================
+CARPETA_PIKES_LIDOM = os.path.join(BASE_DIR, 'pikes_lidom')
+os.makedirs(CARPETA_PIKES_LIDOM, exist_ok=True)
+
+
+def cargar_pikes_lidom():
+    """
+    Lee todos los JSON dentro de /pikes_lidom/ y los unifica en memoria.
+    Soporta formatos con clave 'pikes' (lista de dicts), lista raíz o 'partidos'.
+    """
+    mapa_id = {}
+    mapa_nombre = {}
+
+    if not os.path.exists(CARPETA_PIKES_LIDOM):
+        return mapa_id, mapa_nombre
+
+    def _registrar_item(item):
+        if not isinstance(item, dict):
+            return
+        id_p = str(item.get("id", "")).strip()
+        nombre_p = str(
+            item.get("nombre") or item.get("equipo") or item.get("nombre_ocr") or ""
+        ).upper().strip()
+
+        datos_equipo = {
+            "pike1": str(item.get("pike1") or item.get("ml") or "").strip(),
+            "pike2": str(item.get("pike2") or item.get("rl_cuota") or "").strip(),
+            "pike3": str(item.get("pike3") or item.get("rl_linea") or item.get("total") or "").strip(),
+        }
+
+        if id_p:
+            mapa_id[id_p] = datos_equipo
+        if nombre_p:
+            mapa_nombre[nombre_p] = datos_equipo
+
+    for archivo in sorted(os.listdir(CARPETA_PIKES_LIDOM)):
+        if not archivo.endswith('.json'):
+            continue
+        ruta_completa = os.path.join(CARPETA_PIKES_LIDOM, archivo)
+        try:
+            with open(ruta_completa, 'r', encoding='utf-8') as f:
+                datos = json.load(f)
+
+            if isinstance(datos, list):
+                for item in datos:
+                    _registrar_item(item)
+            elif isinstance(datos, dict):
+                for item in datos.get("pikes", []) or []:
+                    _registrar_item(item)
+                for partido in datos.get("partidos", []) or []:
+                    if isinstance(partido, dict):
+                        for clave in ("equipo1", "equipo2", "local", "visitante"):
+                            _registrar_item(partido.get(clave))
+        except Exception as e:
+            print(f"⚠️ Error leyendo {archivo} en pikes_lidom: {e}")
+
+    return mapa_id, mapa_nombre
+
+
+def _limpiar_nombre_lidom(texto):
+    if not texto:
+        return ""
+    texto = str(texto).upper().strip().replace("_", " ")
+    basura = ["LIDOM", "INVERNAL", "MLB", "ALTA", "BAJA", "OVER", "UNDER", "RL", "ML", "BEISBOL", "BÉISBOL"]
+    palabras = [p for p in texto.split() if p not in basura]
+    return " ".join(palabras).strip()
+
+
+def _buscar_datos_lidom(id_eq, nombre_eq, mapa_id, mapa_nombre):
+    if id_eq and id_eq in mapa_id:
+        return mapa_id[id_eq]
+
+    nombre_limpio = _limpiar_nombre_lidom(nombre_eq)
+    if not nombre_limpio:
+        return None
+
+    if nombre_limpio in mapa_nombre:
+        return mapa_nombre[nombre_limpio]
+
+    for nombre_k, info in mapa_nombre.items():
+        k_limpio = _limpiar_nombre_lidom(nombre_k)
+        if k_limpio and (k_limpio == nombre_limpio or k_limpio in nombre_limpio or nombre_limpio in k_limpio):
+            return info
+
+    return None
+
+
+@pikes_bp.route('/procesar_pikes_ml_lidom', methods=['POST'])
+def procesar_pikes_ml_lidom():
+    try:
+        data = request.json or {}
+        filas = data.get('filas', [])
+        if not filas:
+            return jsonify({"success": False, "mensaje": "No se recibieron filas."}), 400
+
+        mapa_id, mapa_nombre = cargar_pikes_lidom()
+        coincidencias = 0
+
+        for fila in filas:
+            if not isinstance(fila, dict):
+                continue
+            jugada_raw = str(fila.get("jugada", "")).strip()
+            id_equipo = str(fila.get("id", "")).strip()
+            datos_eq = _buscar_datos_lidom(id_equipo, jugada_raw, mapa_id, mapa_nombre)
+
+            if datos_eq and datos_eq.get("pike1"):
+                fila["pike1"] = datos_eq["pike1"]
+                coincidencias += 1
+
+        return jsonify({
+            "success": True,
+            "mensaje": f"Se asignaron {coincidencias} pikes ML de LIDOM.",
+            "filas": filas
+        })
+    except Exception as e:
+        return jsonify({"success": False, "mensaje": f"Error interno LIDOM ML: {str(e)}"}), 500
+
+
+@pikes_bp.route('/procesar_pikes_rl_lidom', methods=['POST'])
+def procesar_pikes_rl_lidom():
+    try:
+        data = request.json or {}
+        filas = data.get('filas', [])
+        if not filas:
+            return jsonify({"success": False, "mensaje": "No se recibieron filas."}), 400
+
+        mapa_id, mapa_nombre = cargar_pikes_lidom()
+        coincidencias = 0
+
+        for fila in filas:
+            if not isinstance(fila, dict):
+                continue
+            jugada_raw = str(fila.get("jugada", "")).upper().strip()
+            if any(k in jugada_raw for k in ["ALTA", "BAJA", "OVER", "UNDER"]):
+                continue
+
+            linea_actual = str(fila.get("linea_actual", "")).upper().strip()
+            if "ML" in linea_actual:
+                continue
+
+            id_equipo = str(fila.get("id", "")).strip()
+            datos_eq = _buscar_datos_lidom(id_equipo, jugada_raw, mapa_id, mapa_nombre)
+
+            if datos_eq:
+                raw_pike3 = datos_eq.get("pike3", "").strip()
+                cuota_rl = datos_eq.get("pike2", "").strip()
+
+                if raw_pike3.startswith("-") or raw_pike3.startswith("+"):
+                    linea_final = raw_pike3
+                else:
+                    linea_final = "+1.5"
+
+                if cuota_rl or linea_final:
+                    fila["linea_rl"] = linea_final
+                    fila["cuota_rl"] = cuota_rl
+                    coincidencias += 1
+
+        return jsonify({
+            "success": True,
+            "mensaje": f"Se asignaron {coincidencias} pikes RL de LIDOM.",
+            "filas": filas
+        })
+    except Exception as e:
+        return jsonify({"success": False, "mensaje": f"Error interno LIDOM RL: {str(e)}"}), 500
+
+
+@pikes_bp.route('/procesar_pikes_altas_bajas_lidom', methods=['POST'])
+def procesar_pikes_altas_bajas_lidom():
+    try:
+        data = request.json or {}
+        filas = data.get('filas', [])
+        if not filas:
+            return jsonify({"success": False, "mensaje": "No se recibieron filas."}), 400
+
+        mapa_id, mapa_nombre = cargar_pikes_lidom()
+
+        ruta_1 = os.path.join(BASE_DIR, 'marcadores_guardados.json')
+        ruta_2 = os.path.join(os.path.dirname(BASE_DIR), 'marcadores_guardados.json')
+        ruta_json_marcadores = ruta_1 if os.path.exists(ruta_1) else ruta_2
+
+        marcadores_guardados = {}
+        if os.path.exists(ruta_json_marcadores):
+            try:
+                with open(ruta_json_marcadores, 'r', encoding='utf-8') as f:
+                    marcadores_guardados = json.load(f)
+            except Exception as e:
+                print(f"⚠️ Error cargando marcadores_guardados.json: {e}")
+
+        coincidencias = 0
+
+        for fila in filas:
+            if not isinstance(fila, dict):
+                continue
+            jugada_raw = str(fila.get("jugada", "")).upper().strip()
+            if not any(k in jugada_raw for k in ["ALTA", "BAJA", "OVER", "UNDER"]):
+                continue
+
+            equipo_puro = _limpiar_nombre_lidom(jugada_raw)
+            id_equipo = str(fila.get("id", "")).strip()
+
+            datos_eq = _buscar_datos_lidom(id_equipo, equipo_puro, mapa_id, mapa_nombre)
+            raw_pike3 = datos_eq.get("pike3", "").strip() if datos_eq else ""
+
+            linea_encontrada = None
+
+            if raw_pike3 and not raw_pike3.startswith("-") and not raw_pike3.startswith("+"):
+                linea_encontrada = raw_pike3
+            else:
+                datos_partido = None
+                for eq_key, info_partido in marcadores_guardados.items():
+                    if not isinstance(info_partido, dict):
+                        continue
+                    if str(info_partido.get("deporte", "")).upper() != "LIDOM":
+                        continue
+                    eq_key_norm = _limpiar_nombre_lidom(eq_key)
+                    if eq_key_norm and (eq_key_norm == equipo_puro or eq_key_norm in equipo_puro or equipo_puro in eq_key_norm):
+                        datos_partido = info_partido
+                        break
+
+                if datos_partido:
+                    eq1 = str(datos_partido.get("equipo1", "")).strip()
+                    eq2 = str(datos_partido.get("equipo2", "")).strip()
+                    eq1_norm = _limpiar_nombre_lidom(eq1)
+
+                    nombre_rival = eq2 if (eq1_norm and (eq1_norm in equipo_puro or equipo_puro in eq1_norm)) else eq1
+                    datos_rival = _buscar_datos_lidom(None, nombre_rival, mapa_id, mapa_nombre)
+                    if datos_rival:
+                        pike3_rival = datos_rival.get("pike3", "").strip()
+                        if pike3_rival and not pike3_rival.startswith("-") and not pike3_rival.startswith("+"):
+                            linea_encontrada = pike3_rival
+
+            if linea_encontrada:
+                fila["linea_ab"] = linea_encontrada
+                fila["cuota_ab"] = "-120"
+                coincidencias += 1
+
+        return jsonify({
+            "success": True,
+            "mensaje": f"Se asignaron {coincidencias} pikes de Altas/Bajas LIDOM.",
+            "filas": filas
+        })
+    except Exception as e:
+        return jsonify({"success": False, "mensaje": f"Error interno LIDOM O/U: {str(e)}"}), 500
+    
+    

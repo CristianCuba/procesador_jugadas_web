@@ -1,0 +1,199 @@
+{
+    "fecha_actualizacion": "2026-12-15 21:40:40",
+    "deporte": "FUTBOL",
+    "total_partidos": 12,
+    "partidos": [
+        {
+            "local": {
+                "id": "24377",
+                "equipo": "Ceramica Cleopatra",
+                "pike1": "-0.5",
+                "pike2": "145",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "11654",
+                "equipo": "Wadi Degla",
+                "pike1": "2",
+                "pike2": "-175",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "11241",
+                "equipo": "Greenock Morton",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "-150"
+            },
+            "visitante": {
+                "id": "11312",
+                "equipo": "Dunfermline Athletic",
+                "pike1": "-1.5",
+                "pike2": "-120",
+                "pike3": "120"
+            }
+        },
+        {
+            "local": {
+                "id": "3180",
+                "equipo": "Betis",
+                "pike1": "-1.5",
+                "pike2": "105",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "13137",
+                "equipo": "Zamora",
+                "pike1": "3",
+                "pike2": "-135",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "3034",
+                "equipo": "Malaga",
+                "pike1": "-0.5",
+                "pike2": "125",
+                "pike3": "-140"
+            },
+            "visitante": {
+                "id": "26987",
+                "equipo": "Europa",
+                "pike1": "2.5",
+                "pike2": "-155",
+                "pike3": "110"
+            }
+        },
+        {
+            "local": {
+                "id": "6754",
+                "equipo": "Oxford Utd",
+                "pike1": "-0.5",
+                "pike2": "125",
+                "pike3": "105"
+            },
+            "visitante": {
+                "id": "5389",
+                "equipo": "Doncaster",
+                "pike1": "3",
+                "pike2": "-155",
+                "pike3": "-135"
+            }
+        },
+        {
+            "local": {
+                "id": "37157",
+                "equipo": "Notts Co",
+                "pike1": "2.5",
+                "pike2": "-160",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "6079",
+                "equipo": "Peterborough",
+                "pike1": "-0.5",
+                "pike2": "130",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "5897",
+                "equipo": "Milton Keynes Dons",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "-130"
+            },
+            "visitante": {
+                "id": "3801",
+                "equipo": "Barnsley",
+                "pike1": "3",
+                "pike2": "-145",
+                "pike3": "100"
+            }
+        },
+        {
+            "local": {
+                "id": "2615",
+                "equipo": "Bradford",
+                "pike1": "4",
+                "pike2": "-135",
+                "pike3": "110"
+            },
+            "visitante": {
+                "id": "2002",
+                "equipo": "Manchester City",
+                "pike1": "-2.5",
+                "pike2": "105",
+                "pike3": "-140"
+            }
+        },
+        {
+            "local": {
+                "id": "2911",
+                "equipo": "Palermo",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "2012",
+                "equipo": "Bologna",
+                "pike1": "-1",
+                "pike2": "-120",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "3666",
+                "equipo": "Villarreal",
+                "pike1": "-1.5",
+                "pike2": "-120",
+                "pike3": "-130"
+            },
+            "visitante": {
+                "id": "15519",
+                "equipo": "Antequera",
+                "pike1": "3",
+                "pike2": "-120",
+                "pike3": "100"
+            }
+        },
+        {
+            "local": {
+                "id": "3668",
+                "equipo": "Barcelona Fc",
+                "pike1": "-2.5",
+                "pike2": "-105",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "9854",
+                "equipo": "Real Zaragoza",
+                "pike1": "4.5",
+                "pike2": "-125",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "3038",
+                "equipo": "Sevilla",
+                "pike1": "-1",
+                "pike2": "-120",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "13262",
+                "equipo": "FC Cartagena",
+                "pike1": "3",
+                "pike2": "-120",
+                "pike3": "-105"
+            }
+        }
+    ]
+}

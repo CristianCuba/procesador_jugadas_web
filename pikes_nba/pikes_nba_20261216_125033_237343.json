@@ -1,0 +1,157 @@
+{
+    "deporte": "NBA",
+    "fecha_actualizacion": "2026-12-16 12:50:33",
+    "total_partidos": 2,
+    "partidos": [
+        {
+            "deporte": "NBA",
+            "total": "223",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "329",
+                "nombre": "SAN ANTONIO",
+                "nombre_ocr": "San Antonio",
+                "full_game": {
+                    "rl_linea": "-5.5",
+                    "rl_cuota": "-110",
+                    "ml": "-230",
+                    "over_under": "223",
+                    "over_under_cuota": "-110",
+                    "solo": "-114.5",
+                    "solo_cuota": "-110"
+                },
+                "h1": {
+                    "spread": "-3",
+                    "spread_cuota": "-110",
+                    "over_under": "115",
+                    "over_under_cuota": "-110",
+                    "solo": "59",
+                    "solo_cuota": "-110"
+                },
+                "q1": {
+                    "spread": "-1.5",
+                    "spread_cuota": "-110",
+                    "over_under": "57.5",
+                    "over_under_cuota": "-110",
+                    "solo": "",
+                    "solo_cuota": "-110"
+                },
+                "ml": "-230",
+                "rl_linea": "-5.5",
+                "rl_cuota": "-110",
+                "total": "223",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "324",
+                "nombre": "CLEVELAND",
+                "nombre_ocr": "Cleveland",
+                "full_game": {
+                    "rl_linea": "+5.5",
+                    "rl_cuota": "-110",
+                    "ml": "+175",
+                    "over_under": "223",
+                    "over_under_cuota": "-110",
+                    "solo": "109",
+                    "solo_cuota": "-110"
+                },
+                "h1": {
+                    "spread": "+3",
+                    "spread_cuota": "-110",
+                    "over_under": "115",
+                    "over_under_cuota": "-110",
+                    "solo": "56",
+                    "solo_cuota": "-110"
+                },
+                "q1": {
+                    "spread": "+1.5",
+                    "spread_cuota": "-110",
+                    "over_under": "57.5",
+                    "over_under_cuota": "-110",
+                    "solo": "",
+                    "solo_cuota": "-110"
+                },
+                "ml": "+175",
+                "rl_linea": "+5.5",
+                "rl_cuota": "-110",
+                "total": "223",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "deporte": "NBA",
+            "total": "234.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "332",
+                "nombre": "DENVER",
+                "nombre_ocr": "Denver",
+                "full_game": {
+                    "rl_linea": "-2",
+                    "rl_cuota": "-110",
+                    "ml": "-137",
+                    "over_under": "234.5",
+                    "over_under_cuota": "-110",
+                    "solo": "118.5",
+                    "solo_cuota": "-110"
+                },
+                "h1": {
+                    "spread": "-0.5",
+                    "spread_cuota": "-110",
+                    "over_under": "114.5",
+                    "over_under_cuota": "-110",
+                    "solo": "57.5",
+                    "solo_cuota": "-110"
+                },
+                "q1": {
+                    "spread": "-0.5",
+                    "spread_cuota": "-110",
+                    "over_under": "57.5",
+                    "over_under_cuota": "-110",
+                    "solo": "",
+                    "solo_cuota": "-110"
+                },
+                "ml": "-137",
+                "rl_linea": "-2",
+                "rl_cuota": "-110",
+                "total": "234.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "333",
+                "nombre": "PORTLAND",
+                "nombre_ocr": "Portland",
+                "full_game": {
+                    "rl_linea": "+2",
+                    "rl_cuota": "-110",
+                    "ml": "+100",
+                    "over_under": "234.5",
+                    "over_under_cuota": "-110",
+                    "solo": "116.5",
+                    "solo_cuota": "-110"
+                },
+                "h1": {
+                    "spread": "+0.5",
+                    "spread_cuota": "-110",
+                    "over_under": "114.5",
+                    "over_under_cuota": "-110",
+                    "solo": "57",
+                    "solo_cuota": "-110"
+                },
+                "q1": {
+                    "spread": "+0.5",
+                    "spread_cuota": "-110",
+                    "over_under": "57.5",
+                    "over_under_cuota": "-110",
+                    "solo": "",
+                    "solo_cuota": "-110"
+                },
+                "ml": "+100",
+                "rl_linea": "+2",
+                "rl_cuota": "-110",
+                "total": "234.5",
+                "total_cuota": "-110"
+            }
+        }
+    ]
+}

@@ -116,7 +116,7 @@ def _expandir_lineas_mezcladas(texto):
 def _reconstruir_filas_fragmentadas(lineas):
     """
     Reagrupa líneas fragmentadas cuando el OCR separa números o palabras de logos
-    en líneas distintas (ej. '325 New Orleans', '-2', '-127', 'sacramento', 'KIngs', '334 Sacramento').
+    en líneas distintas, conservando múltiples valores numéricos por fila de NBA.
     """
     filas = []
     actual = None
@@ -137,14 +137,11 @@ def _reconstruir_filas_fragmentadas(lineas):
 
         if patron_num.match(limpia):
             if actual:
-                partes = actual.split()
-                nums_ya = [p for p in partes[-2:] if patron_num.match(p)]
-                if len(nums_ya) < 2:
-                    actual = f"{actual} {limpia}"
+                actual = f"{actual} {limpia}"
             continue
 
-        # Si la fila activa ya tiene números asignados, ignorar texto suelto (como textos de escudos)
-        if actual and re.search(r'\s[\+\-]?\d+(?:\.\d+)?(?:\s+[\+\-]?\d+(?:\.\d+)?)?$', actual):
+        # Si ya hay números en la fila activa, ignorar texto suelto de escudos/logos
+        if actual and re.search(r'\s[\+\-]?\d+(?:\.\d+)?(?:\s+[\+\-]?\d+(?:\.\d+)?)*$', actual):
             continue
 
         # Si hay una línea activa sin ID ni números aún, completar el nombre
@@ -181,16 +178,31 @@ def _formatear_cuota_ml(valor_str):
 
 
 def _formatear_numero_limpio(num):
-    return str(int(num)) if float(num).is_integer() else str(num)
+    if num is None or num == "":
+        return ""
+    try:
+        f = float(num)
+        return str(int(f)) if f.is_integer() else str(f)
+    except ValueError:
+        return str(num)
+
+
+def _formatear_spread_limpio(num):
+    if num is None or num == "":
+        return ""
+    try:
+        f = float(num)
+        if f.is_integer():
+            return f"{int(f):+d}"
+        return f"{f:+g}"
+    except ValueError:
+        return str(num)
 
 
 def _parsear_linea_individual_nba(linea):
     """
-    Extrae de una línea: id, nombre_raw, col1 (float), col2 (str).
-    Ejemplos:
-      '2884 Charlotte 219 203'   -> {'id': '2884', 'nombre_raw': 'Charlotte', 'col1': 219.0, 'col2': '203'}
-      '321 Atlanta -6.5 -245'    -> {'id': '321', 'nombre_raw': 'Atlanta', 'col1': -6.5, 'col2': '-245'}
-      '334 Sacramento 229'       -> {'id': '334', 'nombre_raw': 'Sacramento', 'col1': 229.0, 'col2': ''}
+    Extrae de una línea: id, nombre_raw y todos los valores numéricos finales.
+    Soporta tanto 2 columnas clásicas como múltiples columnas (RL, ML, SOLO, H1, H1SOLO, Q1).
     """
     linea_limpia = _limpiar_texto_ocr_nba(linea).strip()
     if not linea_limpia:
@@ -210,7 +222,7 @@ def _parsear_linea_individual_nba(linea):
     idx_corte = len(tokens)
     for i in range(len(tokens) - 1, idx_inicio - 1, -1):
         tok = tokens[i]
-        if re.match(r'^[\+\-]?\d+(?:\.\d+)?$', tok) and len(nums_finales) < 2:
+        if re.match(r'^[\+\-]?\d+(?:\.\d+)?$', tok):
             nums_finales.insert(0, tok)
             idx_corte = i
         else:
@@ -220,26 +232,174 @@ def _parsear_linea_individual_nba(linea):
     if not nombre_eq or not nums_finales:
         return None
 
-    try:
-        col1 = float(nums_finales[0])
-    except ValueError:
+    nums_float = []
+    for n in nums_finales:
+        try:
+            nums_float.append(float(n))
+        except ValueError:
+            pass
+
+    if not nums_float:
         return None
 
-    col2 = nums_finales[1] if len(nums_finales) > 1 else ""
     return {
         "id": id_eq,
         "nombre_raw": nombre_eq,
-        "col1": col1,
-        "col2": col2
+        "nums_raw": nums_finales,
+        "nums": nums_float,
+        "col1": nums_float[0],
+        "col2": nums_finales[1] if len(nums_finales) > 1 else ""
+    }
+
+
+def _construir_bloques_equipo_nba(eq_datos, rival_datos, es_top):
+    """
+    Construye full_game, h1 y q1 para un equipo a partir de sus valores numéricos
+    y los de su rival. Mantiene compatibilidad con los campos planos anteriores.
+    """
+    nums_eq = eq_datos["nums"]
+    nums_rv = rival_datos["nums"]
+
+    # Caso clásico de 2 columnas (ej. total arriba / spread abajo o ML al final)
+    if len(nums_eq) <= 2 and len(nums_rv) <= 2:
+        if eq_datos["col1"] > 100 and abs(rival_datos["col1"]) <= 60:
+            total_val = eq_datos["col1"]
+            spread_val = -rival_datos["col1"]
+            ml_val = _formatear_cuota_ml(eq_datos["col2"])
+        elif rival_datos["col1"] > 100 and abs(eq_datos["col1"]) <= 60:
+            total_val = rival_datos["col1"]
+            spread_val = eq_datos["col1"]
+            ml_val = _formatear_cuota_ml(eq_datos["col2"])
+        else:
+            total_val = eq_datos["col1"] if eq_datos["col1"] > 80 else ""
+            spread_val = eq_datos["col1"] if abs(eq_datos["col1"]) <= 60 else ""
+            ml_val = _formatear_cuota_ml(eq_datos["col2"])
+
+        str_total = _formatear_numero_limpio(total_val)
+        str_rl = _formatear_spread_limpio(spread_val)
+
+        return {
+            "full_game": {
+                "rl_linea": str_rl,
+                "rl_cuota": "-110",
+                "ml": ml_val,
+                "over_under": str_total,
+                "over_under_cuota": "-110",
+                "solo": "",
+                "solo_cuota": "-110"
+            },
+            "h1": {
+                "spread": "",
+                "spread_cuota": "-110",
+                "over_under": "",
+                "over_under_cuota": "-110",
+                "solo": "",
+                "solo_cuota": "-110"
+            },
+            "q1": {
+                "spread": "",
+                "spread_cuota": "-110",
+                "over_under": "",
+                "over_under_cuota": "-110",
+                "solo": "",
+                "solo_cuota": "-110"
+            },
+            "ml": ml_val,
+            "rl_linea": str_rl,
+            "rl_cuota": "-110",
+            "total": str_total,
+            "total_cuota": "-110"
+        }
+
+    # Caso pizarra extendida:
+    # Fila top suele traer [RL_top, ML_top, SOLO_top, H1_spread_top, H1SOLO_top, Q1_spread_top]
+    # Fila bottom suele traer [TOTAL_fg, ML_bot, SOLO_bot, TOTAL_h1, H1SOLO_bot, TOTAL_q1]
+    top_nums = nums_eq if es_top else nums_rv
+    bot_nums = nums_rv if es_top else nums_eq
+
+    def _get(arr, idx):
+        return arr[idx] if idx < len(arr) else None
+
+    rl_top = _get(top_nums, 0)
+    total_fg = _get(bot_nums, 0)
+
+    ml_top = _formatear_cuota_ml(_get(top_nums, 1))
+    ml_bot = _formatear_cuota_ml(_get(bot_nums, 1))
+
+    solo_top = _get(top_nums, 2)
+    solo_bot = _get(bot_nums, 2)
+
+    h1_spread_top = _get(top_nums, 3)
+    total_h1 = _get(bot_nums, 3)
+
+    h1_solo_top = _get(top_nums, 4)
+    h1_solo_bot = _get(bot_nums, 4)
+
+    q1_spread_top = _get(top_nums, 5)
+    total_q1 = _get(bot_nums, 5)
+
+    if es_top:
+        fg_rl = _formatear_spread_limpio(rl_top)
+        fg_ml = ml_top
+        fg_solo = _formatear_numero_limpio(solo_top)
+        h1_sp = _formatear_spread_limpio(h1_spread_top)
+        h1_so = _formatear_numero_limpio(h1_solo_top)
+        q1_sp = _formatear_spread_limpio(q1_spread_top)
+    else:
+        opuesto_rl = -rl_top if isinstance(rl_top, (int, float)) else None
+        fg_rl = _formatear_spread_limpio(opuesto_rl)
+        fg_ml = ml_bot
+        fg_solo = _formatear_numero_limpio(solo_bot)
+
+        opuesto_h1 = -h1_spread_top if isinstance(h1_spread_top, (int, float)) else None
+        h1_sp = _formatear_spread_limpio(opuesto_h1)
+        h1_so = _formatear_numero_limpio(h1_solo_bot)
+
+        opuesto_q1 = -q1_spread_top if isinstance(q1_spread_top, (int, float)) else None
+        q1_sp = _formatear_spread_limpio(opuesto_q1)
+
+    str_total_fg = _formatear_numero_limpio(total_fg)
+    str_total_h1 = _formatear_numero_limpio(total_h1)
+    str_total_q1 = _formatear_numero_limpio(total_q1)
+
+    return {
+        "full_game": {
+            "rl_linea": fg_rl,
+            "rl_cuota": "-110",
+            "ml": fg_ml,
+            "over_under": str_total_fg,
+            "over_under_cuota": "-110",
+            "solo": fg_solo,
+            "solo_cuota": "-110"
+        },
+        "h1": {
+            "spread": h1_sp,
+            "spread_cuota": "-110",
+            "over_under": str_total_h1,
+            "over_under_cuota": "-110",
+            "solo": h1_so,
+            "solo_cuota": "-110"
+        },
+        "q1": {
+            "spread": q1_sp,
+            "spread_cuota": "-110",
+            "over_under": str_total_q1,
+            "over_under_cuota": "-110",
+            "solo": "",
+            "solo_cuota": "-110"
+        },
+        "ml": fg_ml,
+        "rl_linea": fg_rl,
+        "rl_cuota": "-110",
+        "total": str_total_fg,
+        "total_cuota": "-110"
     }
 
 
 def parsear_partidos_nba(texto_editado):
     """
-    Agrupa de 2 en 2 las líneas válidas de NBA y resuelve para cada partido:
-    - Total (Altas/Bajas, cuota -110)
-    - Favorito (RL negativo, cuota -110, ML)
-    - Hembra (RL positivo invertido, cuota -110, ML)
+    Agrupa de 2 en 2 las líneas válidas de NBA y genera cada partido con
+    bloques separados full_game, h1 y q1.
     """
     mapa_nba = _cargar_mapa_nba()
     lineas_validas = []
@@ -265,62 +425,28 @@ def parsear_partidos_nba(texto_editado):
         eq_a = lineas_validas[i]
         eq_b = lineas_validas[i + 1]
 
-        if eq_a["col1"] > 100 and abs(eq_b["col1"]) <= 60:
-            linea_total = eq_a
-            linea_spread = eq_b
-            orden_top = "hembra_arriba"
-        elif eq_b["col1"] > 100 and abs(eq_a["col1"]) <= 60:
-            linea_total = eq_b
-            linea_spread = eq_a
-            orden_top = "favorito_arriba"
-        else:
-            errores.append(
-                f"No se pudo distinguir Total vs Spread entre '{eq_a['nombre_raw']} ({eq_a['col1']})' "
-                f"y '{eq_b['nombre_raw']} ({eq_b['col1']})'"
-            )
-            i += 1
-            continue
+        bloques_a = _construir_bloques_equipo_nba(eq_a, eq_b, es_top=True)
+        bloques_b = _construir_bloques_equipo_nba(eq_b, eq_a, es_top=False)
 
-        total_val = linea_total["col1"]
-        spread_fav = linea_spread["col1"]
-        spread_hembra = -spread_fav
-
-        str_total = _formatear_numero_limpio(total_val)
-        str_rl_fav = f"{spread_fav:+g}" if not float(spread_fav).is_integer() else f"{int(spread_fav):+d}"
-        str_rl_hembra = f"{spread_hembra:+g}" if not float(spread_hembra).is_integer() else f"{int(spread_hembra):+d}"
-
-        if spread_fav > 0:
-            str_rl_fav, str_rl_hembra = str_rl_hembra, str_rl_fav
-
-        datos_hembra = {
-            "id": linea_total["id"],
-            "nombre": linea_total["nombre_oficial"],
-            "nombre_ocr": linea_total["nombre_raw"],
-            "rol": "hembra",
-            "ml": _formatear_cuota_ml(linea_total["col2"]),
-            "rl_linea": str_rl_hembra,
-            "rl_cuota": "-110",
-            "total": str_total,
-            "total_cuota": "-110"
+        equipo1 = {
+            "id": eq_a["id"],
+            "nombre": eq_a["nombre_oficial"],
+            "nombre_ocr": eq_a["nombre_raw"],
+            **bloques_a
         }
 
-        datos_favorito = {
-            "id": linea_spread["id"],
-            "nombre": linea_spread["nombre_oficial"],
-            "nombre_ocr": linea_spread["nombre_raw"],
-            "rol": "favorito",
-            "ml": _formatear_cuota_ml(linea_spread["col2"]),
-            "rl_linea": str_rl_fav,
-            "rl_cuota": "-110",
-            "total": str_total,
-            "total_cuota": "-110"
+        equipo2 = {
+            "id": eq_b["id"],
+            "nombre": eq_b["nombre_oficial"],
+            "nombre_ocr": eq_b["nombre_raw"],
+            **bloques_b
         }
 
-        equipo1 = datos_hembra if orden_top == "hembra_arriba" else datos_favorito
-        equipo2 = datos_favorito if orden_top == "hembra_arriba" else datos_hembra
+        total_partido = bloques_b["full_game"]["over_under"] or bloques_a["full_game"]["over_under"]
 
         partidos.append({
-            "total": str_total,
+            "deporte": "NBA",
+            "total": total_partido,
             "cuota_total": "-110",
             "equipo1": equipo1,
             "equipo2": equipo2
@@ -372,6 +498,7 @@ def guardar_pikes_nba_ocr():
         ruta_archivo = os.path.join(CARPETA_PIKES_NBA, nombre_archivo)
 
         payload = {
+            "deporte": "NBA",
             "fecha_actualizacion": datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
             "total_partidos": len(partidos),
             "partidos": partidos
