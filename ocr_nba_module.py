@@ -2,6 +2,7 @@ import os
 import re
 import json
 import base64
+import difflib
 from datetime import datetime
 from flask import Blueprint, render_template, request
 
@@ -27,7 +28,8 @@ def _cargar_mapa_nba():
         if isinstance(datos, dict):
             for oficial, aliases in datos.items():
                 oficial_up = str(oficial).upper().strip()
-                mapa[oficial_up] = oficial_up
+                if oficial_up:
+                    mapa[oficial_up] = oficial_up
                 if isinstance(aliases, list):
                     for a in aliases:
                         a_up = str(a).upper().strip()
@@ -36,40 +38,123 @@ def _cargar_mapa_nba():
         elif isinstance(datos, list):
             for item in datos:
                 if isinstance(item, str):
-                    mapa[item.upper().strip()] = item.upper().strip()
+                    up = item.upper().strip()
+                    if up:
+                        mapa[up] = up
                 elif isinstance(item, dict):
                     oficial_up = str(item.get('nombre') or item.get('oficial') or '').upper().strip()
                     if oficial_up:
                         mapa[oficial_up] = oficial_up
                         for a in item.get('alias', []):
-                            mapa[str(a).upper().strip()] = oficial_up
+                            a_up = str(a).upper().strip()
+                            if a_up:
+                                mapa[a_up] = oficial_up
     except Exception as e:
         print(f"⚠️ Error leyendo equipos_nba_oficiales.json: {e}")
     return mapa
 
 
 def _normalizar_equipo_nba(nombre_raw, mapa_nba):
-    limpio = str(nombre_raw or '').upper().strip()
+    """Normaliza el nombre del equipo evitando falsos positivos por subcadena."""
+    limpio = re.sub(r'[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ\s]', ' ', str(nombre_raw or '')).upper().strip()
+    limpio = re.sub(r'\s+', ' ', limpio)
     if not limpio:
         return ""
     if limpio in mapa_nba:
         return mapa_nba[limpio]
+
     for alias, oficial in mapa_nba.items():
-        if alias and (alias == limpio or alias in limpio or limpio in alias):
+        if alias and re.search(rf'\b{re.escape(alias)}\b', limpio):
             return oficial
+
+    if mapa_nba:
+        candidatos = difflib.get_close_matches(limpio, list(mapa_nba.keys()), n=1, cutoff=0.72)
+        if candidatos:
+            return mapa_nba[candidatos[0]]
+
     return limpio
 
 
 def _limpiar_texto_ocr_nba(texto):
-    """Normaliza símbolos típicos de tablas NBA (½, espacios, comas decimales y signos separados)."""
+    """Normaliza símbolos típicos de tablas NBA, elimina horas y limpia ruido suelto."""
     if not texto:
         return ""
     t = str(texto)
     t = t.replace('½', '.5').replace('1/2', '.5')
+    t = re.sub(r'\b\d{1,2}:\d{2}(?::\d{2})?\s*(?:AM|PM|am|pm)?\b', ' ', t)
+    t = re.sub(r'["\'“”‘’|~]+', ' ', t)
     t = re.sub(r'(\d),(\d)', r'\1.\2', t)
     t = re.sub(r'\s+\.5\b', '.5', t)
     t = re.sub(r'([\+\-])\s+(\d)', r'\1\2', t)
-    return t
+    t = re.sub(r'[ \t]+', ' ', t)
+    return t.strip()
+
+
+def _expandir_lineas_mezcladas(texto):
+    """Separa líneas largas que contengan múltiples bloques 'ID Equipo ...'."""
+    lineas_salida = []
+    for linea_cruda in str(texto or '').splitlines():
+        limpia = _limpiar_texto_ocr_nba(linea_cruda)
+        if not limpia:
+            continue
+
+        matches = list(re.finditer(r'(?:^|\s)(\d{2,4})\s+(?=[A-Za-z])', limpia))
+        if len(matches) <= 1:
+            lineas_salida.append(limpia)
+            continue
+
+        for idx, m in enumerate(matches):
+            inicio = m.start(1)
+            fin = matches[idx + 1].start(1) if idx + 1 < len(matches) else len(limpia)
+            trozo = limpia[inicio:fin].strip()
+            if trozo:
+                lineas_salida.append(trozo)
+
+    return lineas_salida
+
+
+def _reconstruir_filas_fragmentadas(lineas):
+    """
+    Reagrupa líneas fragmentadas cuando el OCR separa números o palabras de logos
+    en líneas distintas (ej. '325 New Orleans', '-2', '-127', 'sacramento', 'KIngs', '334 Sacramento').
+    """
+    filas = []
+    actual = None
+    patron_num = re.compile(r'^[\+\-]?\d+(?:\.\d+)?$')
+    patron_inicio_equipo = re.compile(r'^(\d{2,4})\s+(.+)$')
+
+    for raw in lineas:
+        limpia = _limpiar_texto_ocr_nba(raw).strip()
+        if not limpia:
+            continue
+
+        m_eq = patron_inicio_equipo.match(limpia)
+        if m_eq:
+            if actual:
+                filas.append(actual.strip())
+            actual = f"{m_eq.group(1)} {m_eq.group(2).strip()}"
+            continue
+
+        if patron_num.match(limpia):
+            if actual:
+                partes = actual.split()
+                nums_ya = [p for p in partes[-2:] if patron_num.match(p)]
+                if len(nums_ya) < 2:
+                    actual = f"{actual} {limpia}"
+            continue
+
+        # Si la fila activa ya tiene números asignados, ignorar texto suelto (como textos de escudos)
+        if actual and re.search(r'\s[\+\-]?\d+(?:\.\d+)?(?:\s+[\+\-]?\d+(?:\.\d+)?)?$', actual):
+            continue
+
+        # Si hay una línea activa sin ID ni números aún, completar el nombre
+        if actual and not patron_inicio_equipo.match(actual):
+            actual = f"{actual} {limpia}"
+
+    if actual:
+        filas.append(actual.strip())
+
+    return filas
 
 
 def procesar_y_alinear_ocr_nba(image_bytes):
@@ -77,7 +162,9 @@ def procesar_y_alinear_ocr_nba(image_bytes):
     if not texto_alineado:
         return ""
     texto_corregido = aplicar_correcciones_diccionario(texto_alineado)
-    return _limpiar_texto_ocr_nba(texto_corregido)
+    lineas_expandidas = _expandir_lineas_mezcladas(texto_corregido)
+    lineas_reconstruidas = _reconstruir_filas_fragmentadas(lineas_expandidas)
+    return "\n".join(lineas_reconstruidas)
 
 
 def _formatear_cuota_ml(valor_str):
@@ -99,12 +186,11 @@ def _formatear_numero_limpio(num):
 
 def _parsear_linea_individual_nba(linea):
     """
-    Extrae de una línea: (id, nombre_equipo, col1_float, col2_str)
+    Extrae de una línea: id, nombre_raw, col1 (float), col2 (str).
     Ejemplos:
-      '2884 Charlotte 219 203'   -> ('2884', 'Charlotte', 219.0, '203')
-      '321 Atlanta -6.5 -245'    -> ('321', 'Atlanta', -6.5, '-245')
-      '334 Sacramento 229'       -> ('334', 'Sacramento', 229.0, '')
-      '337 LA Lakers -14.5'      -> ('337', 'LA Lakers', -14.5, '')
+      '2884 Charlotte 219 203'   -> {'id': '2884', 'nombre_raw': 'Charlotte', 'col1': 219.0, 'col2': '203'}
+      '321 Atlanta -6.5 -245'    -> {'id': '321', 'nombre_raw': 'Atlanta', 'col1': -6.5, 'col2': '-245'}
+      '334 Sacramento 229'       -> {'id': '334', 'nombre_raw': 'Sacramento', 'col1': 229.0, 'col2': ''}
     """
     linea_limpia = _limpiar_texto_ocr_nba(linea).strip()
     if not linea_limpia:
@@ -158,7 +244,10 @@ def parsear_partidos_nba(texto_editado):
     mapa_nba = _cargar_mapa_nba()
     lineas_validas = []
 
-    for linea in str(texto_editado or '').splitlines():
+    lineas_expandidas = _expandir_lineas_mezcladas(texto_editado)
+    lineas_reconstruidas = _reconstruir_filas_fragmentadas(lineas_expandidas)
+
+    for linea in lineas_reconstruidas:
         parsed = _parsear_linea_individual_nba(linea)
         if parsed:
             parsed["nombre_oficial"] = _normalizar_equipo_nba(parsed["nombre_raw"], mapa_nba)
@@ -167,7 +256,8 @@ def parsear_partidos_nba(texto_editado):
     partidos = []
     errores = []
 
-    for i in range(0, len(lineas_validas), 2):
+    i = 0
+    while i < len(lineas_validas):
         if i + 1 >= len(lineas_validas):
             errores.append(f"Línea suelta sin rival: {lineas_validas[i]['nombre_raw']}")
             break
@@ -175,11 +265,11 @@ def parsear_partidos_nba(texto_editado):
         eq_a = lineas_validas[i]
         eq_b = lineas_validas[i + 1]
 
-        if eq_a["col1"] > 100 and eq_b["col1"] <= 60:
+        if eq_a["col1"] > 100 and abs(eq_b["col1"]) <= 60:
             linea_total = eq_a
             linea_spread = eq_b
             orden_top = "hembra_arriba"
-        elif eq_b["col1"] > 100 and eq_a["col1"] <= 60:
+        elif eq_b["col1"] > 100 and abs(eq_a["col1"]) <= 60:
             linea_total = eq_b
             linea_spread = eq_a
             orden_top = "favorito_arriba"
@@ -188,6 +278,7 @@ def parsear_partidos_nba(texto_editado):
                 f"No se pudo distinguir Total vs Spread entre '{eq_a['nombre_raw']} ({eq_a['col1']})' "
                 f"y '{eq_b['nombre_raw']} ({eq_b['col1']})'"
             )
+            i += 1
             continue
 
         total_val = linea_total["col1"]
@@ -234,6 +325,7 @@ def parsear_partidos_nba(texto_editado):
             "equipo1": equipo1,
             "equipo2": equipo2
         })
+        i += 2
 
     return partidos, errores
 

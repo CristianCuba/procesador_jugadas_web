@@ -23,6 +23,9 @@ from ocr_nba_module import ocr_nba_bp
 from ocr_module import ocr_bp
 from pikes_processor import pikes_bp
 from ocr_futbol_module import ocr_futbol_bp
+from ocr_lidom_module import ocr_lidom_bp
+
+
 
 # ==============================================================================
 # 1. INICIALIZACIÓN DE LA APLICACIÓN Y CONFIGURACIÓN
@@ -37,9 +40,10 @@ app.register_blueprint(pikes_bp)
 app.register_blueprint(ocr_bp)
 app.register_blueprint(ocr_futbol_bp)
 app.register_blueprint(ocr_nba_bp)
-
+app.register_blueprint(ocr_lidom_bp)
 
 JSON_MLB_PATH = 'equipos_mlb_oficiales.json'
+JSON_LIDOM_PATH = 'equipos_lidom_oficiales.json'
 JSON_FUTBOL_PATH = 'equipos_futbol_oficiales.json'
 JSON_NBA_PATH = 'equipos_nba_oficiales.json'
 JSON_UFC_PATH = 'peleadores_ufc_oficiales.json'
@@ -47,18 +51,25 @@ JSON_PIKES_PATH = 'pikeshoy.json'
 
 
 def cargar_json_seguro(path):
-    if os.path.exists(path):
+    ruta = path if os.path.isabs(path) else os.path.join(app.root_path, path)
+    if os.path.exists(ruta):
         try:
-            with open(path, 'r', encoding='utf-8') as f:
+            with open(ruta, 'r', encoding='utf-8') as f:
                 data = json.load(f)
                 return data if isinstance(data, list) else []
-        except Exception:
-            pass
+        except Exception as e:
+            print(f"❌ Error leyendo JSON '{ruta}': {e}")
+    else:
+        print(f"⚠️ No existe el archivo JSON: '{ruta}'")
     return []
 
 
 def cargar_equipos_mlb():
     return cargar_json_seguro(JSON_MLB_PATH)
+
+
+def cargar_equipos_lidom():
+    return cargar_json_seguro(JSON_LIDOM_PATH)
 
 
 def cargar_equipos_futbol():
@@ -79,6 +90,11 @@ CONFIG_DEPORTES = {
         "ruta_equivalencia": "/agregar_equivalencia",
         "estado_key": "mlb",
     },
+    "lidom": {
+        "json_path": JSON_LIDOM_PATH,
+        "ruta_equivalencia": "/agregar_equivalencia_lidom",
+        "estado_key": "lidom",
+    },
     "nba": {
         "json_path": JSON_NBA_PATH,
         "ruta_equivalencia": "/agregar_equivalencia_nba",
@@ -94,13 +110,14 @@ CONFIG_DEPORTES = {
 # Preparación global del índice de búsqueda para thefuzz (por deporte y combinado)
 alias_to_oficial = {}
 candidatos_busqueda = []
-alias_por_deporte = {"MLB": {}, "NBA": {}, "FUTBOL": {}}
-candidatos_por_deporte = {"MLB": [], "NBA": [], "FUTBOL": []}
+alias_por_deporte = {"MLB": {}, "LIDOM": {}, "NBA": {}, "FUTBOL": {}}
+candidatos_por_deporte = {"MLB": [], "LIDOM": [], "NBA": [], "FUTBOL": []}
 
 ESTADO_DEPORTES_PATH = 'estado_deportes.json'
 
 DEPORTES_ACTIVOS_DEFAULT = {
     "mlb": False,    # Apagado por defecto mientras no haya temporada de MLB
+    "lidom": True,   # Encendido para la temporada invernal LIDOM
     "nba": True,     # Encendido para la temporada NBA
     "futbol": True   # Encendido para fútbol
 }
@@ -113,7 +130,7 @@ def cargar_estado_deportes():
             with open(ESTADO_DEPORTES_PATH, 'r', encoding='utf-8') as f:
                 data = json.load(f)
                 if isinstance(data, dict):
-                    for k in ("mlb", "nba", "futbol"):
+                    for k in ("mlb", "lidom", "nba", "futbol"):
                         if k in data:
                             estado[k] = bool(data[k])
         except Exception:
@@ -207,17 +224,26 @@ def sanitizar_texto_equipo(texto: str) -> str:
     return re.sub(r'\s+', ' ', texto_limpio).strip()
 
 
-def detectar_deporte_linea(texto: str, linea_val=None):
+def detectar_deporte_linea(texto: str, linea_val=None, deporte_bloque: str = None):
     """
-    Detecta el deporte explícito o probable a partir del texto de la jugada y su línea.
+    Detecta el deporte de la jugada:
+    1. Si la propia línea indica LIDOM, MLB, NBA o FUTBOL/FC, manda la línea.
+    2. Si no trae etiqueta explícita, respeta deporte_bloque si es válido.
+    3. Si la línea es numérica con |linea| >= 150, infiere NBA.
+    4. Por defecto devuelve FUTBOL (comportamiento actual de la casa).
     """
     t = (texto or "").upper()
+    if re.search(r'\b(LIDOM|INVERNAL|DOMINICANA)\b', t):
+        return "LIDOM"
     if re.search(r'\b(MLB|PELOTA|BEISBOL|BÉISBOL|RL)\b', t):
         return "MLB"
     if re.search(r'\b(NBA|BASKET|BASKETBALL)\b', t):
         return "NBA"
     if re.search(r'\b(FUTBOL|FÚTBOL|FC)\b', t):
         return "FUTBOL"
+
+    if deporte_bloque and str(deporte_bloque).upper() in {"LIDOM", "MLB", "NBA", "FUTBOL"}:
+        return str(deporte_bloque).upper()
 
     try:
         if linea_val is not None and str(linea_val).replace('.', '', 1).lstrip('+-').isdigit():
@@ -226,7 +252,7 @@ def detectar_deporte_linea(texto: str, linea_val=None):
     except Exception:
         pass
 
-    return None
+    return "FUTBOL"
 
 
 def _buscar_en_pool(nombre_limpio: str, mapa_alias: dict, pool_candidatos: list, umbral: int):
@@ -316,7 +342,7 @@ def normalizar_linea_apuesta(
     # --- PASO 4: Buscar en los demás deportes activos (solo si no se forzó deporte explícito) ---
     if not forzar_deporte:
         mejor_match = (None, 0, None, None)
-        for dep in ("MLB", "NBA", "FUTBOL"):
+        for dep in ("MLB", "LIDOM", "NBA", "FUTBOL"):
             if dep == deporte_detectado:
                 continue
             oficial, score, match = _buscar_en_pool(
@@ -352,6 +378,8 @@ MAPA_SEPARADORES_DEPORTE = {
     "PELOTA": "MLB",
     "BEISBOL": "MLB",
     "BÉISBOL": "MLB",
+    "LIDOM": "LIDOM",
+    "INVERNAL": "LIDOM",
     "BASKETBALL": "NBA",
     "BASKET": "NBA",
     "NBA": "NBA",
@@ -369,34 +397,6 @@ def _detectar_separador_deporte(texto: str):
     if texto_limpio in SEPARADORES_DEPORTE:
         return "IGNORAR"
     return None
-
-
-def detectar_deporte_linea(texto: str, linea_val=None, deporte_bloque: str = None):
-    """
-    Detecta el deporte de la jugada según las reglas de la casa:
-    1. Si la propia línea indica MLB, NBA o FUTBOL/FC, manda la línea.
-    2. Si no trae MLB ni NBA, respeta deporte_bloque como pista (ej. bloque NBA/MLB),
-       y si no hay pista de MLB/NBA, deja libre/fútbol (donde no es obligatorio poner FUTBOL).
-    """
-    t = (texto or "").upper()
-    if re.search(r'\b(MLB|PELOTA|BEISBOL|BÉISBOL|RL)\b', t):
-        return "MLB"
-    if re.search(r'\b(NBA|BASKET|BASKETBALL)\b', t):
-        return "NBA"
-    if re.search(r'\b(FUTBOL|FÚTBOL|FC)\b', t):
-        return "FUTBOL"
-
-    if deporte_bloque and str(deporte_bloque).upper() in {"MLB", "NBA", "FUTBOL"}:
-        return str(deporte_bloque).upper()
-
-    try:
-        if linea_val is not None and str(linea_val).replace('.', '', 1).lstrip('+-').isdigit():
-            if abs(float(linea_val)) >= 150:
-                return "NBA"
-    except Exception:
-        pass
-
-    return "FUTBOL"
 
 
 def limpiar_jugadas(texto_crudo, logs_list: list = None, deporte_bloque: str = None):
@@ -515,7 +515,7 @@ def toggle_deporte_normalizador():
         deporte = str(data.get('deporte', '')).strip().lower()
         activo = bool(data.get('activo', False))
 
-        if deporte not in ("mlb", "nba", "futbol"):
+        if deporte not in ("mlb", "lidom", "nba", "futbol"):
             return jsonify({"success": False, "mensaje": "Deporte no válido."}), 400
 
         estado = cargar_estado_deportes()
@@ -573,7 +573,7 @@ def index():
 
                 # 4. Separadores de deporte: actualizan el bloque y no se agregan como jugada
                 if es_encabezado and pd.isna(jugada_limpia):
-                    if marca_bloque in {"NBA", "MLB", "FUTBOL"}:
+                    if marca_bloque in {"LIDOM", "NBA", "MLB", "FUTBOL"}:
                         deporte_bloque_actual = marca_bloque
                     elif marca_bloque == "IGNORAR":
                         deporte_bloque_actual = None
@@ -634,17 +634,24 @@ def index():
     equipos_mlb = cargar_equipos_mlb()
     nombres_oficiales = [eq.get('nombre_oficial') for eq in equipos_mlb if 'nombre_oficial' in eq]
 
+    equipos_lidom = cargar_equipos_lidom()
+    nombres_lidom = [eq.get('nombre_oficial') for eq in equipos_lidom if 'nombre_oficial' in eq]
+
     equipos_futbol = cargar_equipos_futbol()
     nombres_futbol = [eq.get('nombre_oficial') for eq in equipos_futbol if 'nombre_oficial' in eq]
 
     equipos_nba = cargar_equipos_nba()
     nombres_nba = [eq.get('nombre_oficial') for eq in equipos_nba if 'nombre_oficial' in eq]
 
+
+
+    print("DEBUG LIDOM -> cargados:", len(equipos_lidom), "| nombres:", nombres_lidom)
     return render_template(
         'index.html',
         filas=jugadas,
         jugadas=jugadas,
         nombres_oficiales=nombres_oficiales,
+        nombres_lidom=nombres_lidom,
         nombres_futbol=nombres_futbol,
         nombres_nba=nombres_nba,
         estado_deportes=cargar_estado_deportes()
@@ -694,18 +701,22 @@ def listas_guardadas():
     deporte_activo = request.args.get('deporte', 'mlb').lower()
     
     mlb_list = cargar_equipos_mlb()
+    lidom_list = cargar_equipos_lidom()
     futbol_list = cargar_equipos_futbol()
     nba_list = cargar_equipos_nba()
     ufc_list = cargar_peleadores_ufc()
     
     conteos = {
         'mlb': len(mlb_list),
+        'lidom': len(lidom_list),
         'futbol': len(futbol_list),
         'nba': len(nba_list),
         'ufc': len(ufc_list)
     }
     
-    if deporte_activo == 'futbol':
+    if deporte_activo == 'lidom':
+        lista_mostrar = lidom_list
+    elif deporte_activo == 'futbol':
         lista_mostrar = futbol_list
     elif deporte_activo == 'nba':
         lista_mostrar = nba_list
@@ -726,7 +737,6 @@ def listas_guardadas():
                            equipos=equipos, 
                            deporte_activo=deporte_activo, 
                            conteos=conteos)
-
 def _guardar_equivalencia_deporte(deporte_key: str):
     cfg = CONFIG_DEPORTES.get(deporte_key)
     if not cfg:
@@ -789,6 +799,10 @@ def agregar_equivalencia_futbol():
 @app.route('/agregar_equivalencia_nba', methods=['POST'])
 def agregar_equivalencia_nba():
     return _guardar_equivalencia_deporte("nba")
+
+@app.route('/agregar_equivalencia_lidom', methods=['POST'])
+def agregar_equivalencia_lidom():
+    return _guardar_equivalencia_deporte("lidom")
 
 @app.route('/importar_raw_futbol', methods=['POST'])
 def importar_raw_futbol():
@@ -1032,7 +1046,82 @@ def obtener_resultados_nba(fecha_str, logs_audit=None, usar_cache_si_existe=Fals
         logs_audit.append(f"💥 Excepción al consultar BallDontLie NBA: {str(e)}")
 
     return marcadores
+RUTA_JSON_LIDOM_MANUAL = 'resultados_lidom.json'
+BASEBALL_APISPORTS_KEY = os.environ.get("BASEBALL_APISPORTS_KEY", "")
 
+
+def obtener_resultados_lidom(fecha_str, logs_audit=None):
+    if logs_audit is None:
+        logs_audit = []
+
+    # sportId=17 (Winter Leagues) + leagueId=131 (LIDOM)
+    url = f"https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&date={fecha_str}"
+    marcadores = {}
+    equipos_lidom_validos = set(alias_por_deporte.get("LIDOM", {}).values())
+
+    try:
+        response = requests.get(url, timeout=10)
+        logs_audit.append(f"🇩🇴 API LIDOM Status Code: {response.status_code}")
+
+        if response.status_code != 200:
+            logs_audit.append(f"❌ Error API LIDOM: Status {response.status_code}")
+            return marcadores
+
+        data = response.json()
+        dates = data.get("dates", [])
+        if not dates:
+            logs_audit.append(f"⚠️ No hay juegos de LIDOM en la fecha {fecha_str}.")
+            return marcadores
+
+        games = dates[0].get("games", [])
+        juegos_lidom = 0
+
+        for game in games:
+            status = game.get("status", {}).get("detailedState", "Final")
+            teams = game.get("teams", {})
+
+            away = teams.get("away", {})
+            home = teams.get("home", {})
+
+            raw_away = away.get("team", {}).get("name", "").strip()
+            raw_home = home.get("team", {}).get("name", "").strip()
+            if not raw_away or not raw_home:
+                continue
+
+            away_team = normalizar_linea_apuesta(raw_away, deporte_pista="LIDOM", forzar_deporte=True)
+            home_team = normalizar_linea_apuesta(raw_home, deporte_pista="LIDOM", forzar_deporte=True)
+
+            # Doble seguro: ambos equipos deben ser oficiales de LIDOM
+            if equipos_lidom_validos and (
+                away_team not in equipos_lidom_validos or home_team not in equipos_lidom_validos
+            ):
+                continue
+
+            juegos_lidom += 1
+            away_score = str(away.get("score", 0))
+            home_score = str(home.get("score", 0))
+
+            texto_juego = f"{away_team} {away_score} - {home_score} {home_team} ({status})"
+
+            objeto_resultado = {
+                "deporte": "LIDOM",
+                "juego": texto_juego,
+                "estado": status,
+                "equipo1": away_team,
+                "marcador_equipo1": away_score,
+                "equipo2": home_team,
+                "marcador_equipo2": home_score
+            }
+
+            marcadores[away_team] = {"jugada": away_team, **objeto_resultado}
+            marcadores[home_team] = {"jugada": home_team, **objeto_resultado}
+
+        logs_audit.append(f"🇩🇴 Juegos LIDOM cargados: {juegos_lidom}")
+
+    except Exception as e:
+        logs_audit.append(f"💥 Excepción al consultar LIDOM API: {str(e)}")
+
+    return marcadores
 import requests
 import json
 import os
@@ -1085,6 +1174,11 @@ def guardar_marcadores_api():
         cant_nba = len(marcadores_nba) if isinstance(marcadores_nba, dict) else 0
         logs_audit.append(f"🏀 Equipos NBA cargados exitosamente: {cant_nba}")
 
+        # 1.5. Cargar LIDOM
+        marcadores_lidom = obtener_resultados_lidom(fecha_str, logs_audit)
+        cant_lidom = len(marcadores_lidom) if isinstance(marcadores_lidom, dict) else 0
+        logs_audit.append(f"🇩🇴 Equipos LIDOM cargados exitosamente: {cant_lidom}")
+
         # 4. Fusionar diccionarios
         marcadores_totales = {}
         if isinstance(marcadores_mlb, dict):
@@ -1093,6 +1187,8 @@ def guardar_marcadores_api():
             marcadores_totales.update(marcadores_futbol)
         if isinstance(marcadores_nba, dict):
             marcadores_totales.update(marcadores_nba)
+        if isinstance(marcadores_lidom, dict):
+            marcadores_totales.update(marcadores_lidom)
 
         # 5. Guardar archivo de marcadores
         ruta_absoluta = os.path.join(app.root_path, RUTA_JSON_MARCADORES)
@@ -1149,6 +1245,7 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
         11,    # CONMEBOL Sudamericana (World)
         13,    # CONMEBOL Libertadores (World)
         14,    # UEFA Youth League (World)
+        17,    # AFC ASEAN CHAMÌONS(World)
         39,    # Premier League (England)
         40,    # Championship (England)
         41,    # League One (England)
@@ -1165,6 +1262,7 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
         88,    # Eredivisie (Netherlands)
         90,    # KNVB Beker (Netherlands)
         94,    # Primeira Liga (Portugal)
+        106,    # Poland (Poland)
         110,   # Premier League (Wales)
         119,   # Superliga (Denmark)
         120,   # 1. Division (Denmark)
@@ -1172,19 +1270,27 @@ def obtener_resultados_futbol_api(fecha_str, logs_audit=None, partidos_audit=Non
         129,   # Primera Nacional (Argentina)
         135,   # Serie A (Italy)
         136,   # Serie B (Italy)
+        137,   # Copa Italy (Italy)
         140,   # La Liga (Spain)
         141,   # Segunda División (Spain)
         143,   # Copa del Rey (Spain)
         203,   # Süper Lig (Turkey)
         204,   # 1. Lig (Turkey)
+        210,   # HNL (CROATIA)
+        235,   # Premier Russia(Russia)
         239,   # Primera A (Colombia)
         252,   # Division Profesional - Clausura (Paraguay)
         253,   # Major League Soccer / MLS (USA)
         262,   # Liga MX (Mexico)
         263,   # Liga de Expansión MX (Mexico)
+        273,   # Magyar Kupa  (HUNGARY)
+        283,   # Liga I (ROMANIA)
         332,   # Super Liga (Slovakia)
+        333,   # Premier league (Egypt)
+        383,   # Ligat Ha'al (Israel)
         408,   # Premiership (Northern Ireland)
         529,   # Super Cup (Germany)
+        848,   # UEFA Europa Conference League (world)
         1078,   # SWF Scottish Cup
     }
 
@@ -1540,7 +1646,7 @@ def pintar_resultados_tabla():
                 "mensaje": "No se encontró 'marcadores_guardados.json'. Primero presiona 'Consultar API'."
             }), 400
 
-        etiquetas_ignorar = {"", "PARLEY", "MLB", "NBA", "FUTBOL", "FÚTBOL", "BÉISBOL", "BEISBOL"}
+        etiquetas_ignorar = {"", "PARLEY", "MLB", "LIDOM", "NBA", "FUTBOL", "FÚTBOL", "BÉISBOL", "BEISBOL"}
 
         for fila in filas:
             if not isinstance(fila, dict) or fila.get('es_encabezado'):
@@ -1556,7 +1662,7 @@ def pintar_resultados_tabla():
 
             equipo_limpio = limpiar_nombre_equipo_evaluacion(jugada_raw)
             equipo_busqueda = re.sub(
-                r'\b(ALTA|BAJA|OVER|UNDER)\b',
+                r'\b(ALTA|BAJA|OVER|LIDOM|UNDER)\b',
                 '',
                 equipo_limpio,
                 flags=re.IGNORECASE
@@ -1616,6 +1722,36 @@ def obtener_pikes_futbol():
         return jsonify({"success": False, "error": str(e)}), 500
 
 
+CARPETA_LIDOM = 'pikes_lidom'
+os.makedirs(CARPETA_LIDOM, exist_ok=True)
+
+@app.route('/obtener_pikes_lidom', methods=['GET'])
+def obtener_pikes_lidom():
+    try:
+        todos_los_pikes = []
+
+        if not os.path.exists(CARPETA_LIDOM):
+            return jsonify({"success": True, "pikes": []})
+
+        for archivo in os.listdir(CARPETA_LIDOM):
+            if archivo.endswith('.json'):
+                ruta_completa = os.path.join(CARPETA_LIDOM, archivo)
+                try:
+                    with open(ruta_completa, 'r', encoding='utf-8') as f:
+                        data = json.load(f)
+
+                        if isinstance(data, list):
+                            todos_los_pikes.extend(data)
+                        elif isinstance(data, dict):
+                            pikes = data.get('pikes') or data.get('jugadas') or []
+                            todos_los_pikes.extend(pikes)
+                except Exception as e:
+                    print(f"Error leyendo archivo de LIDOM {archivo}: {e}")
+
+        return jsonify({"success": True, "pikes": todos_los_pikes})
+
+    except Exception as e:
+        return jsonify({"success": False, "error": str(e)}), 500
 #-------------REPORTES--------------------
 
 

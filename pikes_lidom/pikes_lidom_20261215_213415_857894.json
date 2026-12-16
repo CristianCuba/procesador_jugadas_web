@@ -1,0 +1,49 @@
+{
+    "deporte": "LIDOM",
+    "fecha_actualizacion": "2026-12-15 21:34:15",
+    "total_lineas": 6,
+    "pikes": [
+        {
+            "id": "1245",
+            "nombre": "Gigantes",
+            "pike1": "+110",
+            "pike2": "-165",
+            "pike3": "10"
+        },
+        {
+            "id": "1242",
+            "nombre": "Escogido",
+            "pike1": "150",
+            "pike2": "+145",
+            "pike3": "-1.5"
+        },
+        {
+            "id": "1243",
+            "nombre": "Estrellas",
+            "pike1": "140",
+            "pike2": "+120",
+            "pike3": "-1.5"
+        },
+        {
+            "id": "1241",
+            "nombre": "Aguilas",
+            "pike1": "+100",
+            "pike2": "-140",
+            "pike3": "10"
+        },
+        {
+            "id": "1240",
+            "nombre": "Licey",
+            "pike1": "170",
+            "pike2": "+100",
+            "pike3": "-1.5"
+        },
+        {
+            "id": "1244",
+            "nombre": "Toros Del Este",
+            "pike1": "+150",
+            "pike2": "-120",
+            "pike3": "10.5"
+        }
+    ]
+}

@@ -28,6 +28,9 @@
             <a href="{{ url_for('ocr_nba_bp.vista_ocr_nba') }}" class="btn btn-outline">
                 <i class="bi bi-camera-fill"></i> Pikes NBA
             </a>
+            <a href="{{ url_for('ocr_lidom_bp.vista_ocr_lidom') }}" class="btn btn-outline">
+                <i class="bi bi-camera-fill"></i> Pikes LIDOM
+            </a>
             <a href="/deportes" class="btn btn-outline">
                 <i class="bi bi-database-fill"></i> Administrar Listas
             </a>
@@ -56,27 +59,33 @@
                     <span style="font-size: 12px; font-weight: 700; color: #94a3b8; text-transform: uppercase;">
                         🎛️ Catálogos del Limpiador:
                     </span>
-    
+
                     <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px;">
                         <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: #f8fafc;">
                             <input type="checkbox" id="switch_mlb" {% if estado_deportes and estado_deportes.mlb %}checked{% endif %}
                                 onchange="cambiarEstadoDeporte('mlb', this.checked)">
                             ⚾ MLB
                         </label>
-    
+
+                        <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: #f8fafc;">
+                            <input type="checkbox" id="switch_lidom" {% if not estado_deportes or estado_deportes.lidom %}checked{% endif %}
+                                onchange="cambiarEstadoDeporte('lidom', this.checked)">
+                            🇩🇴 LIDOM
+                        </label>
+
                         <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: #f8fafc;">
                             <input type="checkbox" id="switch_nba" {% if not estado_deportes or estado_deportes.nba %}checked{% endif %}
                                 onchange="cambiarEstadoDeporte('nba', this.checked)">
                             🏀 NBA
                         </label>
-    
+
                         <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: #f8fafc;">
                             <input type="checkbox" id="switch_futbol" {% if not estado_deportes or estado_deportes.futbol %}checked{% endif %}
                                 onchange="cambiarEstadoDeporte('futbol', this.checked)">
                             ⚽ Fútbol
                         </label>
                     </div>
-    
+
                     <span id="estado-switch-deporte" style="font-size: 12px; color: #38bdf8;"></span>
                 </div>
                 <form action="/" method="POST" enctype="multipart/form-data">
@@ -110,7 +119,7 @@
                           <option value="antier">Antier (Hace 2 días)</option>
                         </select>
                       </div>
-                  
+
                       <div class="paso2-actions">
                         <button id="btn-buscar" type="button" class="btn-pro btn-pro-primary" onclick="guardarResultadosEnJSON()">
                           <i class="bi bi-cloud-download"></i> Consultar API
@@ -129,7 +138,7 @@
                         </button>
                       </div>
                     </div>
-                  
+
                     <!-- SUB-BLOQUES COMPACTOS POR DEPORTE -->
                     <div class="modulos-grid">
                       <!-- MÓDULO MLB -->
@@ -143,7 +152,7 @@
                           <button type="button" class="btn-pro-pike" onclick="cargarPikesAltasBajas()">High/Low</button>
                         </div>
                       </div>
-                  
+
                       <!-- MÓDULO FÚTBOL -->
                       <div class="modulo-box">
                         <span class="modulo-titulo">
@@ -154,7 +163,7 @@
                           <button type="button" class="btn-pro-pike" onclick="cargarPikesOUFutbol()">High/Low</button>
                         </div>
                       </div>
-                  
+
                       <!-- MÓDULO NBA -->
                       <div class="modulo-box">
                         <span class="modulo-titulo">
@@ -167,7 +176,7 @@
                         </div>
                       </div>
                     </div>
-                  
+
                     <!-- BLOQUE UNIFICADO: FILTRO + GRÁFICO RESUMEN -->
                     <div class="resumen-bar">
                       <div class="filtro-box">
@@ -185,12 +194,12 @@
                           >
                         </div>
                       </div>
-                  
+
                       <div class="resumen-financiero">
                         <div style="width: 76px; height: 76px; position: relative; flex-shrink: 0;">
                           <canvas id="graficoBalance"></canvas>
                         </div>
-                  
+
                         <div class="resumen-metricas">
                           <div class="resumen-titulo">Resumen Financiero</div>
                           <div>
@@ -275,6 +284,29 @@
                 <button type="button" class="btn btn-verde" onclick="agregarAlias()">Guardar Alias</button>
                 <div id="mensaje-respuesta" class="mensaje-alerta"></div>
             </div>
+
+            <!-- Módulo Equivalencias LIDOM -->
+            <div class="seccion-card">
+                <h2>🇩🇴 Módulo de Equivalencias LIDOM</h2>
+                <p style="font-size: 0.85em; color: #666;">Agrega un apodo a un equipo oficial LIDOM:</p>
+
+                <div class="form-grupo">
+                    <label for="equipo_oficial_lidom">Equipo Oficial (LIDOM):</label>
+                    <select id="equipo_oficial_lidom">
+                        <option value="">-- Selecciona un equipo LIDOM --</option>
+                        {% for nombre in nombres_lidom %}
+                        <option value="{{ nombre }}">{{ nombre }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="form-grupo">
+                    <label for="nuevo_alias_lidom">Nuevo Alias / Apodo:</label>
+                    <input type="text" id="nuevo_alias_lidom" placeholder="Ej: LICEY, ESCOGIDO...">
+                </div>
+                <button type="button" class="btn btn-verde" onclick="agregarAliasLIDOM()">Guardar Alias</button>
+                <div id="mensaje-respuesta-lidom" class="mensaje-alerta"></div>
+            </div>
+
             <!-- Módulo Equivalencias NBA -->
             <div class="seccion-card">
                 <h2>🏀 Módulo de Equivalencias NBA</h2>
@@ -295,6 +327,8 @@
                 </div>
                 <button type="button" class="btn btn-verde" onclick="agregarAliasNBA()">Guardar Alias</button>
                 <div id="mensaje-respuesta-nba" class="mensaje-alerta"></div>
+            </div>
+
             <!-- Módulo Equivalencias Fútbol -->
             <div class="alias-card shadow-lg mb-4">
                 <div class="alias-header">
@@ -344,7 +378,9 @@
 
                 <div class="form-grupo">
                     <textarea id="texto_raw_futbol" rows="6"
-                        placeholder="Ejemplo:&#10;4868 Guadalajara&#10;4874 Puebla"></textarea>
+                        placeholder="Ejemplo:
+4868 Guadalajara
+4874 Puebla"></textarea>
                 </div>
 
                 <button type="button" class="btn btn-verde" onclick="procesarTextoFutbol()">Procesar e Importar
@@ -400,8 +436,6 @@
                 });
             }
         });
-
-        
     </script>
 
 {% if logs_excel %}
@@ -433,72 +467,139 @@
 {% endif %}
 
 <script>
-    async function agregarAliasNBA() {
-    const selectOficial = document.getElementById('equipo_oficial_nba');
-    const inputAlias = document.getElementById('nuevo_alias_nba');
-    const msgDiv = document.getElementById('mensaje-respuesta-nba');
+    async function agregarAliasLIDOM() {
+        const selectOficial = document.getElementById('equipo_oficial_lidom');
+        const inputAlias = document.getElementById('nuevo_alias_lidom');
+        const msgDiv = document.getElementById('mensaje-respuesta-lidom');
 
-    const oficial = selectOficial ? selectOficial.value.trim() : '';
-    const alias = inputAlias ? inputAlias.value.trim() : '';
+        const oficial = selectOficial ? selectOficial.value.trim() : '';
+        const alias = inputAlias ? inputAlias.value.trim() : '';
 
-    if (!msgDiv) {
-        alert('No existe el elemento #mensaje-respuesta-nba en el HTML.');
-        return;
-    }
-
-    msgDiv.style.display = 'block';
-    msgDiv.style.marginTop = '10px';
-    msgDiv.style.padding = '10px 12px';
-    msgDiv.style.borderRadius = '6px';
-    msgDiv.style.fontSize = '0.88rem';
-
-    if (!oficial || !alias) {
-        msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
-        msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
-        msgDiv.style.color = '#fca5a5';
-        msgDiv.textContent = 'Selecciona un equipo NBA y escribe un alias.';
-        return;
-    }
-
-    msgDiv.style.backgroundColor = 'rgba(56, 189, 248, 0.12)';
-    msgDiv.style.border = '1px solid rgba(56, 189, 248, 0.35)';
-    msgDiv.style.color = '#7dd3fc';
-    msgDiv.textContent = 'Guardando alias...';
-
-    try {
-        const res = await fetch('/agregar_equivalencia_nba', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ oficial, alias })
-        });
-
-        const textoPlano = await res.text();
-        let data = {};
-        try {
-            data = JSON.parse(textoPlano);
-        } catch (_) {
-            data = { success: false, mensaje: `Respuesta no JSON (${res.status}): ${textoPlano.slice(0, 120)}` };
+        if (!msgDiv) {
+            alert('No existe el elemento #mensaje-respuesta-lidom en el HTML.');
+            return;
         }
 
-        if (res.ok && data.success) {
-            msgDiv.style.backgroundColor = 'rgba(16, 185, 129, 0.16)';
-            msgDiv.style.border = '1px solid rgba(16, 185, 129, 0.45)';
-            msgDiv.style.color = '#6ee7b7';
-            msgDiv.textContent = data.mensaje || `Alias '${alias}' guardado exitosamente para ${oficial}.`;
-            if (inputAlias) inputAlias.value = '';
-        } else {
+        msgDiv.style.display = 'block';
+        msgDiv.style.marginTop = '10px';
+        msgDiv.style.padding = '10px 12px';
+        msgDiv.style.borderRadius = '6px';
+        msgDiv.style.fontSize = '0.88rem';
+
+        if (!oficial || !alias) {
             msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
             msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
             msgDiv.style.color = '#fca5a5';
-            msgDiv.textContent = data.mensaje || `Error HTTP ${res.status} al guardar el alias.`;
+            msgDiv.textContent = 'Selecciona un equipo LIDOM y escribe un alias.';
+            return;
         }
-    } catch (err) {
-        msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
-        msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
-        msgDiv.style.color = '#fca5a5';
-        msgDiv.textContent = `Error de red: ${err.message}`;
+
+        msgDiv.style.backgroundColor = 'rgba(56, 189, 248, 0.12)';
+        msgDiv.style.border = '1px solid rgba(56, 189, 248, 0.35)';
+        msgDiv.style.color = '#7dd3fc';
+        msgDiv.textContent = 'Guardando alias...';
+
+        try {
+            const res = await fetch('/agregar_equivalencia_lidom', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ oficial, alias })
+            });
+
+            const textoPlano = await res.text();
+            let data = {};
+            try {
+                data = JSON.parse(textoPlano);
+            } catch (_) {
+                data = { success: false, mensaje: `Respuesta no JSON (${res.status}): ${textoPlano.slice(0, 120)}` };
+            }
+
+            if (res.ok && data.success) {
+                msgDiv.style.backgroundColor = 'rgba(16, 185, 129, 0.16)';
+                msgDiv.style.border = '1px solid rgba(16, 185, 129, 0.45)';
+                msgDiv.style.color = '#6ee7b7';
+                msgDiv.textContent = data.mensaje || `Alias '${alias}' guardado exitosamente para ${oficial}.`;
+                if (inputAlias) inputAlias.value = '';
+            } else {
+                msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+                msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+                msgDiv.style.color = '#fca5a5';
+                msgDiv.textContent = data.mensaje || `Error HTTP ${res.status} al guardar el alias.`;
+            }
+        } catch (err) {
+            msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+            msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+            msgDiv.style.color = '#fca5a5';
+            msgDiv.textContent = `Error de red: ${err.message}`;
+        }
     }
-}   
+
+    async function agregarAliasNBA() {
+        const selectOficial = document.getElementById('equipo_oficial_nba');
+        const inputAlias = document.getElementById('nuevo_alias_nba');
+        const msgDiv = document.getElementById('mensaje-respuesta-nba');
+
+        const oficial = selectOficial ? selectOficial.value.trim() : '';
+        const alias = inputAlias ? inputAlias.value.trim() : '';
+
+        if (!msgDiv) {
+            alert('No existe el elemento #mensaje-respuesta-nba en el HTML.');
+            return;
+        }
+
+        msgDiv.style.display = 'block';
+        msgDiv.style.marginTop = '10px';
+        msgDiv.style.padding = '10px 12px';
+        msgDiv.style.borderRadius = '6px';
+        msgDiv.style.fontSize = '0.88rem';
+
+        if (!oficial || !alias) {
+            msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+            msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+            msgDiv.style.color = '#fca5a5';
+            msgDiv.textContent = 'Selecciona un equipo NBA y escribe un alias.';
+            return;
+        }
+
+        msgDiv.style.backgroundColor = 'rgba(56, 189, 248, 0.12)';
+        msgDiv.style.border = '1px solid rgba(56, 189, 248, 0.35)';
+        msgDiv.style.color = '#7dd3fc';
+        msgDiv.textContent = 'Guardando alias...';
+
+        try {
+            const res = await fetch('/agregar_equivalencia_nba', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ oficial, alias })
+            });
+
+            const textoPlano = await res.text();
+            let data = {};
+            try {
+                data = JSON.parse(textoPlano);
+            } catch (_) {
+                data = { success: false, mensaje: `Respuesta no JSON (${res.status}): ${textoPlano.slice(0, 120)}` };
+            }
+
+            if (res.ok && data.success) {
+                msgDiv.style.backgroundColor = 'rgba(16, 185, 129, 0.16)';
+                msgDiv.style.border = '1px solid rgba(16, 185, 129, 0.45)';
+                msgDiv.style.color = '#6ee7b7';
+                msgDiv.textContent = data.mensaje || `Alias '${alias}' guardado exitosamente para ${oficial}.`;
+                if (inputAlias) inputAlias.value = '';
+            } else {
+                msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+                msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+                msgDiv.style.color = '#fca5a5';
+                msgDiv.textContent = data.mensaje || `Error HTTP ${res.status} al guardar el alias.`;
+            }
+        } catch (err) {
+            msgDiv.style.backgroundColor = 'rgba(239, 68, 68, 0.15)';
+            msgDiv.style.border = '1px solid rgba(239, 68, 68, 0.4)';
+            msgDiv.style.color = '#fca5a5';
+            msgDiv.textContent = `Error de red: ${err.message}`;
+        }
+    }
 
     async function cambiarEstadoDeporte(deporte, activo) {
         const labelEstado = document.getElementById('estado-switch-deporte');

@@ -1,1245 +1,173 @@
 {
-  "archivo_pikes_usado": "pikes_futbol_20261129_073657.json",
-  "total_partidos_cargados": 66,
-  "coincidencias": 111,
+  "archivo_pikes_usado": "pikes_futbol_20261215_081135.json",
+  "total_partidos_cargados": 17,
+  "coincidencias": 65,
   "reporte": [
     {
       "index": 1,
-      "jugada": "ATH BILBAO",
+      "jugada": "BESIKTAS",
       "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
+      "linea_asignada": "-1",
+      "cuota_asignada": "-130",
       "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 2,
-      "jugada": "ATH BILBAO_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO_ALTA' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+        "🔍 Raw: 'BESIKTAS' | Normalizado: 'BESIKTAS' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-1'",
+        "✅ Asignado con éxito -> Línea: -1 | Cuota: -130"
       ]
     },
     {
       "index": 3,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
       "index": 4,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
+      "jugada": "BESIKTAS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1",
+      "cuota_asignada": "-130",
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+        "🔍 Raw: 'BESIKTAS' | Normalizado: 'BESIKTAS' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-1'",
+        "✅ Asignado con éxito -> Línea: -1 | Cuota: -130"
       ]
     },
     {
       "index": 5,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
+      "jugada": "OTELUL_ALTA",
+      "estado": "OMITIDO",
       "linea_asignada": null,
-      "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+        "🔍 Raw: 'OTELUL_ALTA' | Normalizado: 'OTELUL' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 6,
-      "jugada": "ATH BILBAO",
+      "jugada": "ATALANTA",
       "estado": "ASIGNADO",
       "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
+      "cuota_asignada": "-125",
       "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
       ]
     },
     {
       "index": 7,
-      "jugada": "ATLETICO MADRID",
+      "jugada": "PYRAMIDS FC",
       "estado": "ASIGNADO",
       "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "cuota_asignada": "-120",
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'PYRAMIDS FC' | Normalizado: 'PYRAMIDS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1'",
+        "✅ Asignado con éxito -> Línea: -1 | Cuota: -120"
       ]
     },
     {
-      "index": 8,
-      "jugada": "ATLETICO MADRID_ALTA",
+      "index": 9,
+      "jugada": "CELTA DE VIGO",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+0.5",
+      "cuota_asignada": "-190",
+      "logs": [
+        "🔍 Raw: 'CELTA DE VIGO' | Normalizado: 'CELTA DE VIGO' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
+        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -190"
+      ]
+    },
+    {
+      "index": 11,
+      "jugada": "CELTA DE VIGO_BAJA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
+        "🔍 Raw: 'CELTA DE VIGO_BAJA' | Normalizado: 'CELTA DE VIGO' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
-      "index": 10,
-      "jugada": "HELLAS VERONA",
+      "index": 13,
+      "jugada": "TOTTENHAM",
       "estado": "ASIGNADO",
       "linea_asignada": "-0.5",
-      "cuota_asignada": "-125",
+      "cuota_asignada": "-120",
       "logs": [
-        "🔍 Raw: 'HELLAS VERONA' | Normalizado: 'HELLAS VERONA' | ID: Sin ID",
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
         "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 12,
-      "jugada": "HELLAS VERONA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'HELLAS VERONA' | Normalizado: 'HELLAS VERONA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 14,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
       ]
     },
     {
       "index": 15,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 16,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 17,
-      "jugada": "ATH BILBAO_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO_ALTA' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 18,
-      "jugada": "ASTON VILLA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "105",
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 105"
-      ]
-    },
-    {
-      "index": 19,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 20,
-      "jugada": "BRENTFORD_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BRENTFORD_ALTA' | Normalizado: 'BRENTFORD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 21,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 22,
-      "jugada": "ATH BILBAO_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO_ALTA' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 23,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 24,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 25,
-      "jugada": "BRENTFORD",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-160",
-      "logs": [
-        "🔍 Raw: 'BRENTFORD' | Normalizado: 'BRENTFORD' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -160"
-      ]
-    },
-    {
-      "index": 27,
-      "jugada": "HAMBURG SV",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+1.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'HAMBURG SV' | Normalizado: 'HAMBURG SV' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
-        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 28,
-      "jugada": "HAMBURG SV_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'HAMBURG SV_BAJA' | Normalizado: 'HAMBURG SV' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 30,
-      "jugada": "VIRTUS ENTELLA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'VIRTUS ENTELLA_ALTA' | Normalizado: 'VIRTUS ENTELLA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 32,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 33,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 34,
-      "jugada": "LAZIO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'LAZIO' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 35,
-      "jugada": "ASTON VILLA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "105",
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 105"
-      ]
-    },
-    {
-      "index": 36,
-      "jugada": "SCHALKE 04",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "160",
-      "logs": [
-        "🔍 Raw: 'SCHALKE 04' | Normalizado: 'SCHALKE 04' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
-      ]
-    },
-    {
-      "index": 37,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 39,
-      "jugada": "BAYERN MUNICH",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'BAYERN MUNICH' | Normalizado: 'BAYERN MUNICH' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1.5'",
-        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 41,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 43,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 45,
-      "jugada": "HAMBURG SV",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+1.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'HAMBURG SV' | Normalizado: 'HAMBURG SV' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
-        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 47,
-      "jugada": "LEEDS UNITED",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'LEEDS UNITED' | Normalizado: 'LEEDS UNITED' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 48,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 50,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 51,
-      "jugada": "BAYERN MUNICH",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'BAYERN MUNICH' | Normalizado: 'BAYERN MUNICH' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1.5'",
-        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 52,
-      "jugada": "UNION BERLIN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+1",
-      "cuota_asignada": "115",
-      "logs": [
-        "🔍 Raw: 'UNION BERLIN' | Normalizado: 'UNION BERLIN' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-1) invertido: '+1'",
-        "✅ Asignado con éxito -> Línea: +1 | Cuota: 115"
-      ]
-    },
-    {
-      "index": 53,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 54,
-      "jugada": "SCHALKE 04",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "160",
-      "logs": [
-        "🔍 Raw: 'SCHALKE 04' | Normalizado: 'SCHALKE 04' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
-      ]
-    },
-    {
-      "index": 55,
-      "jugada": "ASTON VILLA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA_ALTA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 57,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 58,
-      "jugada": "LEYTON ORIENT_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LEYTON ORIENT_ALTA' | Normalizado: 'LEYTON ORIENT' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 59,
-      "jugada": "BRADFORD_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BRADFORD_ALTA' | Normalizado: 'BRADFORD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 60,
-      "jugada": "CHESTERFIELD_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CHESTERFIELD_ALTA' | Normalizado: 'CHESTERFIELD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 61,
-      "jugada": "QUEENS PARK_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'QUEENS PARK_ALTA' | Normalizado: 'QUEENS PARK' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 62,
-      "jugada": "BOLTON_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BOLTON_ALTA' | Normalizado: 'BOLTON' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 63,
-      "jugada": "WEST HAM_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'WEST HAM_ALTA' | Normalizado: 'WEST HAM' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 64,
-      "jugada": "BRISTOL CITY_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BRISTOL CITY_ALTA' | Normalizado: 'BRISTOL CITY' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 65,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 66,
-      "jugada": "LEYTON ORIENT_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LEYTON ORIENT_ALTA' | Normalizado: 'LEYTON ORIENT' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 67,
-      "jugada": "CHESTERFIELD_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CHESTERFIELD_ALTA' | Normalizado: 'CHESTERFIELD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 68,
-      "jugada": "WEST HAM_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'WEST HAM_ALTA' | Normalizado: 'WEST HAM' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 69,
-      "jugada": "QUEENS PARK_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'QUEENS PARK_ALTA' | Normalizado: 'QUEENS PARK' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 71,
-      "jugada": "MANCHESTER UNITED",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "130",
-      "logs": [
-        "🔍 Raw: 'MANCHESTER UNITED' | Normalizado: 'MANCHESTER UNITED' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 130"
-      ]
-    },
-    {
-      "index": 73,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 75,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 76,
-      "jugada": "LUTON TOWN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'LUTON TOWN' | Normalizado: 'LUTON TOWN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 77,
-      "jugada": "WIGAN ATHLETIC_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'WIGAN ATHLETIC_ALTA' | Normalizado: 'WIGAN ATHLETIC' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 78,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 79,
-      "jugada": "ILVES",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ILVES' | Normalizado: 'ILVES' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 80,
-      "jugada": "HARROGATE TOWN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'HARROGATE TOWN' | Normalizado: 'HARROGATE TOWN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 81,
-      "jugada": "WEST HAM",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-145",
-      "logs": [
-        "🔍 Raw: 'WEST HAM' | Normalizado: 'WEST HAM' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -145"
-      ]
-    },
-    {
-      "index": 82,
-      "jugada": "WEST BROMWICH ALBION",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'WEST BROMWICH ALBION' | Normalizado: 'WEST BROMWICH ALBION' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 83,
-      "jugada": "BIRMINGHAM CITY",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'BIRMINGHAM CITY' | Normalizado: 'BIRMINGHAM CITY' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 84,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 85,
-      "jugada": "WEST BROMWICH ALBION",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'WEST BROMWICH ALBION' | Normalizado: 'WEST BROMWICH ALBION' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 86,
-      "jugada": "HARROGATE TOWN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'HARROGATE TOWN' | Normalizado: 'HARROGATE TOWN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 87,
-      "jugada": "WEST HAM",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-145",
-      "logs": [
-        "🔍 Raw: 'WEST HAM' | Normalizado: 'WEST HAM' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -145"
-      ]
-    },
-    {
-      "index": 88,
-      "jugada": "ILVES",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ILVES' | Normalizado: 'ILVES' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 89,
-      "jugada": "LUTON TOWN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'LUTON TOWN' | Normalizado: 'LUTON TOWN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 91,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 93,
-      "jugada": "LENS1",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-145",
-      "logs": [
-        "🔍 Raw: 'LENS1' | Normalizado: 'LENS1' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -145"
-      ]
-    },
-    {
-      "index": 94,
-      "jugada": "LENS1_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LENS1_ALTA' | Normalizado: 'LENS1' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 96,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 98,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 99,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 101,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 102,
-      "jugada": "MALAGA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MALAGA_ALTA' | Normalizado: 'MALAGA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 103,
-      "jugada": "LAZIO_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LAZIO_ALTA' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 104,
-      "jugada": "ELCHE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ELCHE_ALTA' | Normalizado: 'ELCHE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 105,
-      "jugada": "ELCHE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+1",
-      "cuota_asignada": "-105",
-      "logs": [
-        "🔍 Raw: 'ELCHE' | Normalizado: 'ELCHE' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-1) invertido: '+1'",
-        "✅ Asignado con éxito -> Línea: +1 | Cuota: -105"
-      ]
-    },
-    {
-      "index": 106,
-      "jugada": "GIRONA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'GIRONA_ALTA' | Normalizado: 'GIRONA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 107,
-      "jugada": "EIBAR_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'EIBAR_ALTA' | Normalizado: 'EIBAR' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 108,
-      "jugada": "TENERIFE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TENERIFE_ALTA' | Normalizado: 'TENERIFE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 110,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 111,
-      "jugada": "ASTON VILLA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA_ALTA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 112,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 113,
-      "jugada": "TORINO_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TORINO_ALTA' | Normalizado: 'TORINO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 114,
-      "jugada": "ATH BILBAO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-135",
-      "logs": [
-        "🔍 Raw: 'ATH BILBAO' | Normalizado: 'ATH BILBAO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -135"
-      ]
-    },
-    {
-      "index": 115,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 117,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 118,
-      "jugada": "LAZIO_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LAZIO_ALTA' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 120,
-      "jugada": "TRIPLETA",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TRIPLETA' | Normalizado: 'TRIPLETA' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 121,
-      "jugada": "LAZIO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'LAZIO' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 122,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 123,
-      "jugada": "VFB STUTTGART",
+      "jugada": "ATALANTA",
       "estado": "ASIGNADO",
       "linea_asignada": "-0.5",
       "cuota_asignada": "-125",
       "logs": [
-        "🔍 Raw: 'VFB STUTTGART' | Normalizado: 'VFB STUTTGART' | ID: Sin ID",
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
         "🟢 Hándicap directo visitante encontrado: '-0.5'",
         "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
       ]
     },
     {
-      "index": 124,
-      "jugada": "ASTON VILLA",
+      "index": 17,
+      "jugada": "ATALANTA",
       "estado": "ASIGNADO",
       "linea_asignada": "-0.5",
-      "cuota_asignada": "105",
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 105"
-      ]
-    },
-    {
-      "index": 125,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
       "cuota_asignada": "-125",
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
       ]
     },
     {
-      "index": 127,
-      "jugada": "TRIPLE",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TRIPLE' | Normalizado: 'TRIPLE' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 128,
-      "jugada": "ATLETICO MADRID",
+      "index": 19,
+      "jugada": "TOTTENHAM",
       "estado": "ASIGNADO",
-      "linea_asignada": "-1",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-120",
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
+      ]
+    },
+    {
+      "index": 20,
+      "jugada": "ATALANTA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
       "cuota_asignada": "-125",
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+      ]
+    },
+    {
+      "index": 21,
+      "jugada": "BESIKTAS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1",
+      "cuota_asignada": "-130",
+      "logs": [
+        "🔍 Raw: 'BESIKTAS' | Normalizado: 'BESIKTAS' | ID: Sin ID",
         "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "✅ Asignado con éxito -> Línea: -1 | Cuota: -130"
       ]
     },
     {
-      "index": 129,
-      "jugada": "LAZIO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'LAZIO' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 130,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 131,
-      "jugada": "ASTON VILLA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "105",
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 105"
-      ]
-    },
-    {
-      "index": 132,
-      "jugada": "LENS1_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LENS1_BAJA' | Normalizado: 'LENS1' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 133,
-      "jugada": "VFB STUTTGART_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'VFB STUTTGART_BAJA' | Normalizado: 'VFB STUTTGART' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 134,
-      "jugada": "PSV EINDHOVEN_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PSV EINDHOVEN_BAJA' | Normalizado: 'PSV EINDHOVEN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 135,
-      "jugada": "EIBAR_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'EIBAR_ALTA' | Normalizado: 'EIBAR' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 137,
-      "jugada": "ASTON VILLA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "105",
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 105"
-      ]
-    },
-    {
-      "index": 138,
+      "index": 23,
       "jugada": "PARLEY",
       "estado": "FALLIDO",
       "linea_asignada": null,
@@ -1250,68 +178,982 @@
       ]
     },
     {
-      "index": 139,
-      "jugada": "ASTON VILLA",
+      "index": 24,
+      "jugada": "HAPOEL BE'ER SHEVA",
       "estado": "ASIGNADO",
       "linea_asignada": "-0.5",
-      "cuota_asignada": "105",
+      "cuota_asignada": "-150",
       "logs": [
-        "🔍 Raw: 'ASTON VILLA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
+        "🔍 Raw: 'HAPOEL BE'ER SHEVA' | Normalizado: 'HAPOEL BE'ER SHEVA' | ID: Sin ID",
         "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 105"
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -150"
       ]
     },
     {
-      "index": 140,
-      "jugada": "ASTON VILLA_ALTA",
+      "index": 25,
+      "jugada": "DINAMO ZAGREB",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-2",
+      "cuota_asignada": "110",
+      "logs": [
+        "🔍 Raw: 'DINAMO ZAGREB' | Normalizado: 'DINAMO ZAGREB' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-2'",
+        "✅ Asignado con éxito -> Línea: -2 | Cuota: 110"
+      ]
+    },
+    {
+      "index": 26,
+      "jugada": "DINAMO ZAGREB_ALTA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ASTON VILLA_ALTA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
+        "🔍 Raw: 'DINAMO ZAGREB_ALTA' | Normalizado: 'DINAMO ZAGREB' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
-      "index": 141,
-      "jugada": "TORINO",
+      "index": 28,
+      "jugada": "LOKOMOTIVA ZAGREB",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+2",
+      "cuota_asignada": "-140",
+      "logs": [
+        "🔍 Raw: 'LOKOMOTIVA ZAGREB' | Normalizado: 'LOKOMOTIVA ZAGREB' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-2) invertido: '+2'",
+        "✅ Asignado con éxito -> Línea: +2 | Cuota: -140"
+      ]
+    },
+    {
+      "index": 30,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 31,
+      "jugada": "BESIKTAS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1",
+      "cuota_asignada": "-130",
+      "logs": [
+        "🔍 Raw: 'BESIKTAS' | Normalizado: 'BESIKTAS' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-1'",
+        "✅ Asignado con éxito -> Línea: -1 | Cuota: -130"
+      ]
+    },
+    {
+      "index": 32,
+      "jugada": "OFI_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'OFI_ALTA' | Normalizado: 'OFI' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 33,
+      "jugada": "ZAGLEBIE LUBIN",
       "estado": "ASIGNADO",
       "linea_asignada": "+0.5",
       "cuota_asignada": "-140",
       "logs": [
-        "🔍 Raw: 'TORINO' | Normalizado: 'TORINO' | ID: Sin ID",
+        "🔍 Raw: 'ZAGLEBIE LUBIN' | Normalizado: 'ZAGLEBIE LUBIN' | ID: Sin ID",
         "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
         "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -140"
       ]
     },
     {
-      "index": 142,
-      "jugada": "TORINO_ALTA",
+      "index": 34,
+      "jugada": "BEITAR JERUSALEM_ALTA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'TORINO_ALTA' | Normalizado: 'TORINO' | ID: Sin ID",
+        "🔍 Raw: 'BEITAR JERUSALEM_ALTA' | Normalizado: 'BEITAR JERUSALEM' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
-      "index": 144,
-      "jugada": "LAZIO",
+      "index": 36,
+      "jugada": "ATALANTA",
       "estado": "ASIGNADO",
       "linea_asignada": "-0.5",
-      "cuota_asignada": "110",
+      "cuota_asignada": "-125",
       "logs": [
-        "🔍 Raw: 'LAZIO' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 110"
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
       ]
     },
     {
-      "index": 146,
-      "jugada": "ATLETICO MADRID_ALTA",
+      "index": 38,
+      "jugada": "BESIKTAS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1",
+      "cuota_asignada": "-130",
+      "logs": [
+        "🔍 Raw: 'BESIKTAS' | Normalizado: 'BESIKTAS' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-1'",
+        "✅ Asignado con éxito -> Línea: -1 | Cuota: -130"
+      ]
+    },
+    {
+      "index": 40,
+      "jugada": "ATALANTA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-125",
+      "logs": [
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+      ]
+    },
+    {
+      "index": 42,
+      "jugada": "AL AHLY",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-2",
+      "cuota_asignada": "110",
+      "logs": [
+        "🔍 Raw: 'AL AHLY' | Normalizado: 'AL AHLY' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-2'",
+        "✅ Asignado con éxito -> Línea: -2 | Cuota: 110"
+      ]
+    },
+    {
+      "index": 44,
+      "jugada": "SPORTING BRAGA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+1.5",
+      "cuota_asignada": "-140",
+      "logs": [
+        "🔍 Raw: 'SPORTING BRAGA' | Normalizado: 'SPORTING BRAGA' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
+        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -140"
+      ]
+    },
+    {
+      "index": 46,
+      "jugada": "BESIKTAS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1",
+      "cuota_asignada": "-130",
+      "logs": [
+        "🔍 Raw: 'BESIKTAS' | Normalizado: 'BESIKTAS' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-1'",
+        "✅ Asignado con éxito -> Línea: -1 | Cuota: -130"
+      ]
+    },
+    {
+      "index": 48,
+      "jugada": "ATALANTA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-125",
+      "logs": [
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+      ]
+    },
+    {
+      "index": 50,
+      "jugada": "ATALANTA_ALTA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
+        "🔍 Raw: 'ATALANTA_ALTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 52,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 53,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 54,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 55,
+      "jugada": "ESPANYOL_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ESPANYOL_ALTA' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 56,
+      "jugada": "HULL CITY.",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+0.5",
+      "cuota_asignada": "-110",
+      "logs": [
+        "🔍 Raw: 'HULL CITY.' | Normalizado: 'HULL CITY.' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
+        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -110"
+      ]
+    },
+    {
+      "index": 57,
+      "jugada": "HULL CITY._ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'HULL CITY._ALTA' | Normalizado: 'HULL CITY.' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 59,
+      "jugada": "ATALANTA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-125",
+      "logs": [
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+      ]
+    },
+    {
+      "index": 61,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 62,
+      "jugada": "ATALANTA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ATALANTA_ALTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 63,
+      "jugada": "ATALANTA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-125",
+      "logs": [
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+      ]
+    },
+    {
+      "index": 64,
+      "jugada": "JUVENTUS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'JUVENTUS_ALTA' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 65,
+      "jugada": "JUVENTUS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
+      "logs": [
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
+      ]
+    },
+    {
+      "index": 66,
+      "jugada": "FERENCVAROS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'FERENCVAROS_ALTA' | Normalizado: 'FERENCVAROS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 67,
+      "jugada": "BENFICA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'BENFICA_ALTA' | Normalizado: 'BENFICA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 68,
+      "jugada": "HAPOEL TEL AVIV_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'HAPOEL TEL AVIV_ALTA' | Normalizado: 'HAPOEL TEL AVIV' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 69,
+      "jugada": "ANDORRA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ANDORRA_ALTA' | Normalizado: 'ANDORRA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 70,
+      "jugada": "FERENCVAROS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "110",
+      "logs": [
+        "🔍 Raw: 'FERENCVAROS' | Normalizado: 'FERENCVAROS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 110"
+      ]
+    },
+    {
+      "index": 72,
+      "jugada": "ATALANTA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-125",
+      "logs": [
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+      ]
+    },
+    {
+      "index": 74,
+      "jugada": "ATALANTA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-125",
+      "logs": [
+        "🔍 Raw: 'ATALANTA' | Normalizado: 'ATALANTA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+      ]
+    },
+    {
+      "index": 76,
+      "jugada": "JUVENTUS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
+      "logs": [
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
+      ]
+    },
+    {
+      "index": 78,
+      "jugada": "JUVENTUS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'JUVENTUS_ALTA' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 80,
+      "jugada": "CELTA DE VIGO_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'CELTA DE VIGO_ALTA' | Normalizado: 'CELTA DE VIGO' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 81,
+      "jugada": "MONTPELLIER_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MONTPELLIER_ALTA' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 82,
+      "jugada": "TOTTENHAM_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM_ALTA' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 84,
+      "jugada": "HAPOEL TEL AVIV_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'HAPOEL TEL AVIV_ALTA' | Normalizado: 'HAPOEL TEL AVIV' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 86,
+      "jugada": "PUSKAS FC",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+1.5",
+      "cuota_asignada": "-140",
+      "logs": [
+        "🔍 Raw: 'PUSKAS FC' | Normalizado: 'PUSKAS' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
+        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -140"
+      ]
+    },
+    {
+      "index": 87,
+      "jugada": "PUSKAS FC_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PUSKAS FC_BAJA' | Normalizado: 'PUSKAS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 89,
+      "jugada": "MONZA1",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+1.5",
+      "cuota_asignada": "-145",
+      "logs": [
+        "🔍 Raw: 'MONZA1' | Normalizado: 'MONZA1' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
+        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -145"
+      ]
+    },
+    {
+      "index": 91,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 92,
+      "jugada": "BENFICA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "110",
+      "logs": [
+        "🔍 Raw: 'BENFICA' | Normalizado: 'BENFICA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 110"
+      ]
+    },
+    {
+      "index": 93,
+      "jugada": "JUVENTUS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
+      "logs": [
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
+      ]
+    },
+    {
+      "index": 94,
+      "jugada": "MONTPELLIER_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MONTPELLIER_ALTA' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 95,
+      "jugada": "TOTTENHAM",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-120",
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
+      ]
+    },
+    {
+      "index": 96,
+      "jugada": "TOTTENHAM_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM_ALTA' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 98,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 100,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 101,
+      "jugada": "TOTTENHAM",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-120",
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
+      ]
+    },
+    {
+      "index": 102,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 103,
+      "jugada": "ESPANYOL_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ESPANYOL_ALTA' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 105,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 106,
+      "jugada": "JUVENTUS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
+      "logs": [
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
+      ]
+    },
+    {
+      "index": 107,
+      "jugada": "JUVENTUS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'JUVENTUS_ALTA' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 108,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 109,
+      "jugada": "TOTTENHAM",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-120",
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
+      ]
+    },
+    {
+      "index": 110,
+      "jugada": "TOTTENHAM_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM_ALTA' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 112,
+      "jugada": "MONZA1",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+1.5",
+      "cuota_asignada": "-145",
+      "logs": [
+        "🔍 Raw: 'MONZA1' | Normalizado: 'MONZA1' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
+        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -145"
+      ]
+    },
+    {
+      "index": 114,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 115,
+      "jugada": "JUVENTUS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'JUVENTUS_ALTA' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 116,
+      "jugada": "BENFICA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'BENFICA_ALTA' | Normalizado: 'BENFICA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 117,
+      "jugada": "MONTPELLIER",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "100",
+      "logs": [
+        "🔍 Raw: 'MONTPELLIER' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 100"
+      ]
+    },
+    {
+      "index": 119,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 120,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 121,
+      "jugada": "ESPANYOL_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ESPANYOL_BAJA' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 122,
+      "jugada": "TOTTENHAM",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-120",
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
+      ]
+    },
+    {
+      "index": 124,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 125,
+      "jugada": "JUVENTUS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
+      "logs": [
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
+      ]
+    },
+    {
+      "index": 126,
+      "jugada": "ANDORRA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ANDORRA_ALTA' | Normalizado: 'ANDORRA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 127,
+      "jugada": "MONTPELLIER_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MONTPELLIER_ALTA' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 129,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 130,
+      "jugada": "TOTTENHAM",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-120",
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
+      ]
+    },
+    {
+      "index": 131,
+      "jugada": "BENFICA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "110",
+      "logs": [
+        "🔍 Raw: 'BENFICA' | Normalizado: 'BENFICA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 110"
+      ]
+    },
+    {
+      "index": 132,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 133,
+      "jugada": "JUVENTUD_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'JUVENTUD_ALTA' | Normalizado: 'JUVENTUD' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 134,
+      "jugada": "ESPANYOL",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "160",
+      "logs": [
+        "🔍 Raw: 'ESPANYOL' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 160"
+      ]
+    },
+    {
+      "index": 135,
+      "jugada": "BENFICA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "110",
+      "logs": [
+        "🔍 Raw: 'BENFICA' | Normalizado: 'BENFICA' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 110"
+      ]
+    },
+    {
+      "index": 136,
+      "jugada": "BENFICA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'BENFICA_ALTA' | Normalizado: 'BENFICA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 137,
+      "jugada": "ESPANYOL_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ESPANYOL_ALTA' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 139,
+      "jugada": "JUVENTUS",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
+      "logs": [
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
+      ]
+    },
+    {
+      "index": 141,
+      "jugada": "SPORTING BRAGA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+1.5",
+      "cuota_asignada": "-140",
+      "logs": [
+        "🔍 Raw: 'SPORTING BRAGA' | Normalizado: 'SPORTING BRAGA' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
+        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -140"
+      ]
+    },
+    {
+      "index": 143,
+      "jugada": "SPORTING BRAGA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'SPORTING BRAGA_ALTA' | Normalizado: 'SPORTING BRAGA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 145,
+      "jugada": "MONTPELLIER_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MONTPELLIER_ALTA' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
@@ -1328,121 +1170,159 @@
     },
     {
       "index": 148,
-      "jugada": "ATLETICO MADRID_ALTA",
+      "jugada": "HULL CITY._ALTA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
+        "🔍 Raw: 'HULL CITY._ALTA' | Normalizado: 'HULL CITY.' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 149,
-      "jugada": "LAZIO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "110",
+      "jugada": "ESPANYOL_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'LAZIO' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 110"
+        "🔍 Raw: 'ESPANYOL_BAJA' | Normalizado: 'ESPANYOL' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 150,
-      "jugada": "LAZIO_ALTA",
+      "jugada": "MONTPELLIER_BAJA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'LAZIO_ALTA' | Normalizado: 'LAZIO' | ID: Sin ID",
+        "🔍 Raw: 'MONTPELLIER_BAJA' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 151,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
       "index": 152,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "jugada": "BENFICA_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'BENFICA_ALTA' | Normalizado: 'BENFICA' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 153,
+      "jugada": "HULL CITY._ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'HULL CITY._ALTA' | Normalizado: 'HULL CITY.' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 154,
-      "jugada": "LAZIO",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "110",
+      "jugada": "JUVENTUS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'LAZIO' | Normalizado: 'LAZIO' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 110"
+        "🔍 Raw: 'JUVENTUS_ALTA' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 156,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
+      "jugada": "MONTPELLIER",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "100",
       "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+        "🔍 Raw: 'MONTPELLIER' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 100"
       ]
     },
     {
       "index": 157,
-      "jugada": "ASTON VILLA",
+      "jugada": "JUVENTUS",
       "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "105",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
       "logs": [
-        "🔍 Raw: 'ASTON VILLA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 105"
-      ]
-    },
-    {
-      "index": 158,
-      "jugada": "VFB STUTTGART",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'VFB STUTTGART' | Normalizado: 'VFB STUTTGART' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
       ]
     },
     {
       "index": 159,
-      "jugada": "ATLETICO MADRID",
+      "jugada": "MONTPELLIER",
       "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "100",
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'MONTPELLIER' | Normalizado: 'MONTPELLIER' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 100"
       ]
     },
     {
-      "index": 161,
-      "jugada": "ATLETICO MADRID",
+      "index": 160,
+      "jugada": "JUVENTUS",
       "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "linea_asignada": "-1.5",
+      "cuota_asignada": "115",
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'JUVENTUS' | Normalizado: 'JUVENTUS' | ID: Sin ID",
+        "🟢 Hándicap directo visitante encontrado: '-1.5'",
+        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: 115"
       ]
     },
     {
-      "index": 163,
+      "index": 162,
+      "jugada": "TOTTENHAM_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM_ALTA' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 164,
+      "jugada": "CELTA DE VIGO",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+0.5",
+      "cuota_asignada": "-190",
+      "logs": [
+        "🔍 Raw: 'CELTA DE VIGO' | Normalizado: 'CELTA DE VIGO' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
+        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -190"
+      ]
+    },
+    {
+      "index": 166,
+      "jugada": "TOTTENHAM",
+      "estado": "ASIGNADO",
+      "linea_asignada": "-0.5",
+      "cuota_asignada": "-120",
+      "logs": [
+        "🔍 Raw: 'TOTTENHAM' | Normalizado: 'TOTTENHAM' | ID: Sin ID",
+        "🟢 Hándicap directo local encontrado: '-0.5'",
+        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
+      ]
+    },
+    {
+      "index": 168,
       "jugada": "PARLEY",
       "estado": "FALLIDO",
       "linea_asignada": null,
@@ -1453,130 +1333,124 @@
       ]
     },
     {
-      "index": 164,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 165,
-      "jugada": "ASTON VILLA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ASTON VILLA_ALTA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 166,
-      "jugada": "NICE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'NICE_ALTA' | Normalizado: 'NICE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 167,
-      "jugada": "LILLE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LILLE_ALTA' | Normalizado: 'LILLE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 168,
-      "jugada": "INTER MILAN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INTER MILAN_ALTA' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
       "index": 169,
-      "jugada": "PALMEIRAS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
+      "jugada": "SPORTING BRAGA",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+1.5",
+      "cuota_asignada": "-140",
       "logs": [
-        "🔍 Raw: 'PALMEIRAS_ALTA' | Normalizado: 'PALMEIRAS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+        "🔍 Raw: 'SPORTING BRAGA' | Normalizado: 'SPORTING BRAGA' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
+        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -140"
+      ]
+    },
+    {
+      "index": 170,
+      "jugada": "CELTA DE VIGO",
+      "estado": "ASIGNADO",
+      "linea_asignada": "+0.5",
+      "cuota_asignada": "-190",
+      "logs": [
+        "🔍 Raw: 'CELTA DE VIGO' | Normalizado: 'CELTA DE VIGO' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
+        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -190"
       ]
     },
     {
       "index": 171,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "jugada": "CELTA DE VIGO_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'CELTA DE VIGO_BAJA' | Normalizado: 'CELTA DE VIGO' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
-      "index": 173,
-      "jugada": "ATLETICO MADRID",
+      "index": 172,
+      "jugada": "SPORTING BRAGA",
       "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "linea_asignada": "+1.5",
+      "cuota_asignada": "-140",
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'SPORTING BRAGA' | Normalizado: 'SPORTING BRAGA' | ID: Sin ID",
+        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
+        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -140"
       ]
     },
     {
-      "index": 175,
-      "jugada": "⚽",
+      "index": 174,
+      "jugada": "PARLEY",
       "estado": "FALLIDO",
       "linea_asignada": null,
       "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: '⚽' | Normalizado: '⚽' | ID: Sin ID",
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 175,
+      "jugada": "PHILADELPHIA 76ERS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
         "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
       "index": 176,
-      "jugada": "ASTON VILLA_ALTA",
+      "jugada": "PHILADELPHIA_BAJA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ASTON VILLA_ALTA' | Normalizado: 'ASTON VILLA' | ID: Sin ID",
+        "🔍 Raw: 'PHILADELPHIA_BAJA' | Normalizado: 'PHILADELPHIA' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 177,
+      "jugada": "CHARLOTTE",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'CHARLOTTE' | Normalizado: 'CHARLOTTE' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
       "index": 178,
-      "jugada": "ATLETICO MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1",
-      "cuota_asignada": "-125",
+      "jugada": "HOUSTON ROCKETS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-1'",
-        "✅ Asignado con éxito -> Línea: -1 | Cuota: -125"
+        "🔍 Raw: 'HOUSTON ROCKETS' | Normalizado: 'HOUSTON ROCKETS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 179,
+      "jugada": "HOUSTON ROCKETS_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'HOUSTON ROCKETS_BAJA' | Normalizado: 'HOUSTON ROCKETS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 180,
-      "jugada": "ATLETICO MADRID_ALTA",
-      "estado": "OMITIDO",
+      "jugada": "MIAMI",
+      "estado": "FALLIDO",
       "linea_asignada": null,
+      "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'ATLETICO MADRID_ALTA' | Normalizado: 'ATLETICO MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+        "🔍 Raw: 'MIAMI' | Normalizado: 'MIAMI' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
@@ -1592,56 +1466,53 @@
     },
     {
       "index": 183,
-      "jugada": "PSV EINDHOVEN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2",
-      "cuota_asignada": "-120",
+      "jugada": "DETROIT_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'PSV EINDHOVEN' | Normalizado: 'PSV EINDHOVEN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2'",
-        "✅ Asignado con éxito -> Línea: -2 | Cuota: -120"
+        "🔍 Raw: 'DETROIT_ALTA' | Normalizado: 'DETROIT' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 184,
-      "jugada": "PSV EINDHOVEN_ALTA",
+      "jugada": "PHILADELPHIA 76ERS_ALTA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'PSV EINDHOVEN_ALTA' | Normalizado: 'PSV EINDHOVEN' | ID: Sin ID",
+        "🔍 Raw: 'PHILADELPHIA 76ERS_ALTA' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 185,
-      "jugada": "ELCHE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+1",
-      "cuota_asignada": "-105",
+      "jugada": "TORONTO RAPTORS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ELCHE' | Normalizado: 'ELCHE' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-1) invertido: '+1'",
-        "✅ Asignado con éxito -> Línea: +1 | Cuota: -105"
+        "🔍 Raw: 'TORONTO RAPTORS_ALTA' | Normalizado: 'TORONTO RAPTORS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 186,
-      "jugada": "ELCHE_ALTA",
+      "jugada": "BOSTON CELTICS_ALTA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'ELCHE_ALTA' | Normalizado: 'ELCHE' | ID: Sin ID",
+        "🔍 Raw: 'BOSTON CELTICS_ALTA' | Normalizado: 'BOSTON CELTICS' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 187,
-      "jugada": "PSV EINDHOVEN_ALTA",
-      "estado": "OMITIDO",
+      "jugada": "GOLDEN_STATE",
+      "estado": "FALLIDO",
       "linea_asignada": null,
+      "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'PSV EINDHOVEN_ALTA' | Normalizado: 'PSV EINDHOVEN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+        "🔍 Raw: 'GOLDEN_STATE' | Normalizado: 'GOLDEN STATE' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
@@ -1657,1066 +1528,59 @@
     },
     {
       "index": 190,
-      "jugada": "REAL SOCIEDAD_ALTA",
-      "estado": "OMITIDO",
+      "jugada": "CHARLOTTE",
+      "estado": "FALLIDO",
       "linea_asignada": null,
+      "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'REAL SOCIEDAD_ALTA' | Normalizado: 'REAL SOCIEDAD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+        "🔍 Raw: 'CHARLOTTE' | Normalizado: 'CHARLOTTE' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
       "index": 191,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 192,
-      "jugada": "REAL MADRID_ALTA",
+      "jugada": "CHARLOTTE_BAJA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'REAL MADRID_ALTA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
+        "🔍 Raw: 'CHARLOTTE_BAJA' | Normalizado: 'CHARLOTTE' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
+      "index": 192,
+      "jugada": "DETROIT",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DETROIT' | Normalizado: 'DETROIT' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
       "index": 193,
-      "jugada": "INTER MILAN_ALTA",
+      "jugada": "DETROIT_BAJA",
       "estado": "OMITIDO",
       "linea_asignada": null,
       "logs": [
-        "🔍 Raw: 'INTER MILAN_ALTA' | Normalizado: 'INTER MILAN' | ID: Sin ID",
+        "🔍 Raw: 'DETROIT_BAJA' | Normalizado: 'DETROIT' | ID: Sin ID",
         "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     },
     {
       "index": 194,
-      "jugada": "INTER MILAN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1.5",
-      "cuota_asignada": "-125",
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'INTER MILAN' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-1.5'",
-        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: -125"
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
       "index": 195,
-      "jugada": "PARIS ST GERMAIN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN_ALTA' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 196,
-      "jugada": "PARIS ST GERMAIN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2'",
-        "✅ Asignado con éxito -> Línea: -2 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 197,
-      "jugada": "LE HAVRE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LE HAVRE_ALTA' | Normalizado: 'LE HAVRE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 198,
-      "jugada": "NICE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'NICE_ALTA' | Normalizado: 'NICE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 199,
-      "jugada": "LILLE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LILLE_ALTA' | Normalizado: 'LILLE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 201,
-      "jugada": "PARIS ST GERMAIN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2'",
-        "✅ Asignado con éxito -> Línea: -2 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 203,
-      "jugada": "PARIS ST GERMAIN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN_ALTA' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 205,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 207,
-      "jugada": "REAL MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL MADRID_ALTA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 209,
-      "jugada": "INTER MILAN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'INTER MILAN' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-1.5'",
-        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 211,
-      "jugada": "INTER MILAN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INTER MILAN_ALTA' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 213,
-      "jugada": "PARIS ST GERMAIN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN_ALTA' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 215,
-      "jugada": "DEPORTIVO ALAVES",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+2.5",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'DEPORTIVO ALAVES' | Normalizado: 'DEPORTIVO ALAVES' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-2.5) invertido: '+2.5'",
-        "✅ Asignado con éxito -> Línea: +2.5 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 217,
-      "jugada": "REAL SOCIEDAD_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL SOCIEDAD_ALTA' | Normalizado: 'REAL SOCIEDAD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 219,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 220,
-      "jugada": "REAL SOCIEDAD_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL SOCIEDAD_ALTA' | Normalizado: 'REAL SOCIEDAD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 221,
-      "jugada": "INTER MILAN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INTER MILAN_ALTA' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 222,
-      "jugada": "PARIS ST GERMAIN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN_ALTA' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 223,
-      "jugada": "LE HAVRE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LE HAVRE_ALTA' | Normalizado: 'LE HAVRE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 224,
-      "jugada": "NICE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'NICE_ALTA' | Normalizado: 'NICE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 226,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 227,
-      "jugada": "REAL VALLADOLID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'REAL VALLADOLID' | Normalizado: 'REAL VALLADOLID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 228,
-      "jugada": "VANCOUVER FC_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'VANCOUVER FC_ALTA' | Normalizado: 'VANCOUVER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 229,
-      "jugada": "STRASBOURG",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "120",
-      "logs": [
-        "🔍 Raw: 'STRASBOURG' | Normalizado: 'STRASBOURG' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 120"
-      ]
-    },
-    {
-      "index": 230,
-      "jugada": "STRASBOURG_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'STRASBOURG_ALTA' | Normalizado: 'STRASBOURG' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 231,
-      "jugada": "FC KOSICE",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'FC KOSICE' | Normalizado: 'KOSICE' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 232,
-      "jugada": "LILLE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'LILLE' | Normalizado: 'LILLE' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 234,
-      "jugada": "PALMEIRAS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PALMEIRAS_ALTA' | Normalizado: 'PALMEIRAS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 235,
-      "jugada": "REAL MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL MADRID_ALTA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 237,
-      "jugada": "REAL MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL MADRID_ALTA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 238,
-      "jugada": "PALMEIRAS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PALMEIRAS_ALTA' | Normalizado: 'PALMEIRAS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 239,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 240,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 241,
-      "jugada": "PALMEIRAS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PALMEIRAS_ALTA' | Normalizado: 'PALMEIRAS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 242,
-      "jugada": "LILLE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'LILLE' | Normalizado: 'LILLE' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 243,
-      "jugada": "LILLE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LILLE_ALTA' | Normalizado: 'LILLE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 245,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 246,
-      "jugada": "PSG_(FC)",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PSG_(FC)' | Normalizado: 'PSG (FC)' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 247,
-      "jugada": "INTER MILAN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'INTER MILAN' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-1.5'",
-        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 248,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 250,
-      "jugada": "DEPORTIVO ALAVES",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+2.5",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'DEPORTIVO ALAVES' | Normalizado: 'DEPORTIVO ALAVES' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-2.5) invertido: '+2.5'",
-        "✅ Asignado con éxito -> Línea: +2.5 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 252,
-      "jugada": "TRIPLETA",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TRIPLETA' | Normalizado: 'TRIPLETA' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 253,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 254,
-      "jugada": "PSTG",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PSTG' | Normalizado: 'PSTG' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 255,
-      "jugada": "INTER MILAN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'INTER MILAN' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-1.5'",
-        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 256,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 258,
-      "jugada": "⚽",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: '⚽' | Normalizado: '⚽' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 259,
-      "jugada": "GENOA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+1.5",
-      "cuota_asignada": "-105",
-      "logs": [
-        "🔍 Raw: 'GENOA' | Normalizado: 'GENOA' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-1.5) invertido: '+1.5'",
-        "✅ Asignado con éxito -> Línea: +1.5 | Cuota: -105"
-      ]
-    },
-    {
-      "index": 261,
-      "jugada": "PARIS ST GERMAIN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2'",
-        "✅ Asignado con éxito -> Línea: -2 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 263,
-      "jugada": "PARIS ST GERMAIN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN_ALTA' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 265,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 267,
-      "jugada": "REAL MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL MADRID_ALTA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 269,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 270,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 271,
-      "jugada": "LILLE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LILLE_ALTA' | Normalizado: 'LILLE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 272,
-      "jugada": "INTER MILAN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INTER MILAN_ALTA' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 273,
-      "jugada": "PARIS ST GERMAIN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN_ALTA' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 274,
-      "jugada": "REAL MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL MADRID_ALTA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 275,
-      "jugada": "NICE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'NICE_ALTA' | Normalizado: 'NICE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 277,
-      "jugada": "LILLE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'LILLE' | Normalizado: 'LILLE' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 278,
-      "jugada": "REAL MADRID_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL MADRID_ALTA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 279,
-      "jugada": "PARIS ST GERMAIN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARIS ST GERMAIN_ALTA' | Normalizado: 'PARIS ST GERMAIN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 281,
-      "jugada": "REAL MADRID",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-2.5",
-      "cuota_asignada": "110",
-      "logs": [
-        "🔍 Raw: 'REAL MADRID' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-2.5'",
-        "✅ Asignado con éxito -> Línea: -2.5 | Cuota: 110"
-      ]
-    },
-    {
-      "index": 283,
-      "jugada": "REAL SOCIEDAD_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL SOCIEDAD_ALTA' | Normalizado: 'REAL SOCIEDAD' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 285,
-      "jugada": "LILLE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'LILLE' | Normalizado: 'LILLE' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 287,
-      "jugada": "INTER MILAN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-1.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'INTER MILAN' | Normalizado: 'INTER MILAN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-1.5'",
-        "✅ Asignado con éxito -> Línea: -1.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 289,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 290,
-      "jugada": "LE HAVRE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-150",
-      "logs": [
-        "🔍 Raw: 'LE HAVRE' | Normalizado: 'LE HAVRE' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -150"
-      ]
-    },
-    {
-      "index": 291,
-      "jugada": "LE HAVRE_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LE HAVRE_ALTA' | Normalizado: 'LE HAVRE' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 292,
-      "jugada": "CAMBUUR LEEWARDEN",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'CAMBUUR LEEWARDEN' | Normalizado: 'CAMBUUR LEEWARDEN' | ID: Sin ID",
-        "🟢 Hándicap directo visitante encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 293,
-      "jugada": "CAMBUUR LEEWARDEN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CAMBUUR LEEWARDEN_ALTA' | Normalizado: 'CAMBUUR LEEWARDEN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 294,
-      "jugada": "LE HAVRE",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-150",
-      "logs": [
-        "🔍 Raw: 'LE HAVRE' | Normalizado: 'LE HAVRE' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -150"
-      ]
-    },
-    {
-      "index": 295,
-      "jugada": "CAMBUUR LEEWARDEN_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CAMBUUR LEEWARDEN_ALTA' | Normalizado: 'CAMBUUR LEEWARDEN' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 297,
-      "jugada": "SPARTA ROTTERDAM._ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'SPARTA ROTTERDAM._ALTA' | Normalizado: 'SPARTA ROTTERDAM.' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 299,
-      "jugada": "DEPORTIVO ALAVES",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+2.5",
-      "cuota_asignada": "-140",
-      "logs": [
-        "🔍 Raw: 'DEPORTIVO ALAVES' | Normalizado: 'DEPORTIVO ALAVES' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-2.5) invertido: '+2.5'",
-        "✅ Asignado con éxito -> Línea: +2.5 | Cuota: -140"
-      ]
-    },
-    {
-      "index": 300,
-      "jugada": "DEPORTIVO ALAVES_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'DEPORTIVO ALAVES_BAJA' | Normalizado: 'DEPORTIVO ALAVES' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 302,
-      "jugada": "REAL MADRID_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'REAL MADRID_BAJA' | Normalizado: 'REAL MADRID' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 304,
-      "jugada": "ORLANDO MAGIC",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ORLANDO MAGIC' | Normalizado: 'ORLANDO MAGIC' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 305,
-      "jugada": "ORLANDO MAGIC_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ORLANDO MAGIC_BAJA' | Normalizado: 'ORLANDO MAGIC' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 307,
-      "jugada": "WASHINGTON",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'WASHINGTON' | Normalizado: 'WASHINGTON' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 308,
-      "jugada": "WASHINGTON_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'WASHINGTON_ALTA' | Normalizado: 'WASHINGTON' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 310,
-      "jugada": "ORLANDO MAGIC_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ORLANDO MAGIC_ALTA' | Normalizado: 'ORLANDO MAGIC' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 311,
-      "jugada": "ORLANDO MAGIC",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ORLANDO MAGIC' | Normalizado: 'ORLANDO MAGIC' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 313,
-      "jugada": "BAHIA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'BAHIA' | Normalizado: 'BAHIA' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 314,
-      "jugada": "BAHIA_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BAHIA_BAJA' | Normalizado: 'BAHIA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 316,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 317,
-      "jugada": "INDIANA PACERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INDIANA PACERS' | Normalizado: 'INDIANA PACERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 318,
-      "jugada": "INDIANA PACERS_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INDIANA PACERS_BAJA' | Normalizado: 'INDIANA PACERS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 319,
-      "jugada": "OKLAHOMA CITY THUNDER",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 321,
-      "jugada": "MILWAUKEE BUCKS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MILWAUKEE BUCKS' | Normalizado: 'MILWAUKEE BUCKS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 323,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 324,
-      "jugada": "OKLAHOMA CITY THUNDER",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 325,
-      "jugada": "OKLAHOMA CITY THUNDER_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER_ALTA' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 326,
       "jugada": "CHICAGO",
       "estado": "FALLIDO",
       "linea_asignada": null,
@@ -2727,7 +1591,7 @@
       ]
     },
     {
-      "index": 327,
+      "index": 196,
       "jugada": "CHICAGO_ALTA",
       "estado": "OMITIDO",
       "linea_asignada": null,
@@ -2737,7 +1601,114 @@
       ]
     },
     {
-      "index": 328,
+      "index": 197,
+      "jugada": "CHARLOTTE",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'CHARLOTTE' | Normalizado: 'CHARLOTTE' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 198,
+      "jugada": "CHARLOTTE_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'CHARLOTTE_BAJA' | Normalizado: 'CHARLOTTE' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 199,
+      "jugada": "CHARLOTTE_-",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'CHARLOTTE_-' | Normalizado: 'CHARLOTTE -' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 200,
+      "jugada": "DETROIT_-",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DETROIT_-' | Normalizado: 'DETROIT -' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 202,
+      "jugada": "QUITENTO",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'QUITENTO' | Normalizado: 'QUITENTO' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 203,
+      "jugada": "NEW ORLEANS PELICANS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'NEW ORLEANS PELICANS' | Normalizado: 'NEW ORLEANS PELICANS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 204,
+      "jugada": "NEW YORK KNICKS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'NEW YORK KNICKS' | Normalizado: 'NEW YORK KNICKS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 205,
+      "jugada": "MIAMI_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MIAMI_ALTA' | Normalizado: 'MIAMI' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 206,
+      "jugada": "MINNESOTA TIMBERWOLVES",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MINNESOTA TIMBERWOLVES' | Normalizado: 'MINNESOTA TIMBERWOLVES' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 207,
+      "jugada": "NEW YORK KNICKS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'NEW YORK KNICKS_ALTA' | Normalizado: 'NEW YORK KNICKS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 209,
       "jugada": "PARLEY",
       "estado": "FALLIDO",
       "linea_asignada": null,
@@ -2748,741 +1719,7 @@
       ]
     },
     {
-      "index": 329,
-      "jugada": "CHICAGO",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CHICAGO' | Normalizado: 'CHICAGO' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 330,
-      "jugada": "OKLAHOMA CITY THUNDER",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 331,
-      "jugada": "PHILADELPHIA 76ERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 332,
-      "jugada": "PHILADELPHIA 76ERS_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS_BAJA' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 334,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 335,
-      "jugada": "PHILADELPHIA 76ERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 336,
-      "jugada": "PHILADELPHIA 76ERS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS_ALTA' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 337,
-      "jugada": "INDIANA PACERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INDIANA PACERS' | Normalizado: 'INDIANA PACERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 338,
-      "jugada": "INDIANA PACERS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INDIANA PACERS_ALTA' | Normalizado: 'INDIANA PACERS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 339,
-      "jugada": "OKLAHOMA CITY THUNDER",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 340,
-      "jugada": "OKLAHOMA CITY THUNDER_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER_ALTA' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 341,
-      "jugada": "BAHIA_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BAHIA_BAJA' | Normalizado: 'BAHIA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 342,
-      "jugada": "BAHIA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'BAHIA' | Normalizado: 'BAHIA' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 343,
-      "jugada": "TOLUCA_FUBOL_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TOLUCA_FUBOL_BAJA' | Normalizado: 'TOLUCA FUBOL' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 344,
-      "jugada": "BAHIA_FUBOL_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BAHIA_FUBOL_BAJA' | Normalizado: 'BAHIA FUBOL' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 345,
-      "jugada": "PHILADELPHIA 76ERS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS_ALTA' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 347,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 348,
-      "jugada": "PHILADELPHIA",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA' | Normalizado: 'PHILADELPHIA' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 349,
-      "jugada": "BOTAFOGO_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'BOTAFOGO_BAJA' | Normalizado: 'BOTAFOGO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 350,
-      "jugada": "MONTERREY",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-145",
-      "logs": [
-        "🔍 Raw: 'MONTERREY' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -145"
-      ]
-    },
-    {
-      "index": 352,
-      "jugada": "DE_OCLAJOMA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'DE_OCLAJOMA_ALTA' | Normalizado: 'DE OCLAJOMA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 354,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 355,
-      "jugada": "OKLAHOMA CITY THUNDER",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 356,
-      "jugada": "INDIANA PACERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INDIANA PACERS' | Normalizado: 'INDIANA PACERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 357,
-      "jugada": "PHILADELPHIA",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA' | Normalizado: 'PHILADELPHIA' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 358,
-      "jugada": "MONTERREY",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-145",
-      "logs": [
-        "🔍 Raw: 'MONTERREY' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -145"
-      ]
-    },
-    {
-      "index": 359,
-      "jugada": "MONTERREY_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MONTERREY_ALTA' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 360,
-      "jugada": "BAHIA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'BAHIA' | Normalizado: 'BAHIA' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 361,
-      "jugada": "ATLAS",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-150",
-      "logs": [
-        "🔍 Raw: 'ATLAS' | Normalizado: 'ATLAS' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -150"
-      ]
-    },
-    {
-      "index": 362,
-      "jugada": "ATLAS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLAS_ALTA' | Normalizado: 'ATLAS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 363,
-      "jugada": "CA LA PAZ_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CA LA PAZ_ALTA' | Normalizado: 'CA LA PAZ' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 364,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 365,
-      "jugada": "TOLUCA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "-0.5",
-      "cuota_asignada": "120",
-      "logs": [
-        "🔍 Raw: 'TOLUCA' | Normalizado: 'TOLUCA' | ID: Sin ID",
-        "🟢 Hándicap directo local encontrado: '-0.5'",
-        "✅ Asignado con éxito -> Línea: -0.5 | Cuota: 120"
-      ]
-    },
-    {
-      "index": 366,
-      "jugada": "TOLUCA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TOLUCA_ALTA' | Normalizado: 'TOLUCA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 367,
-      "jugada": "MONTERREY",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-145",
-      "logs": [
-        "🔍 Raw: 'MONTERREY' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -145"
-      ]
-    },
-    {
-      "index": 368,
-      "jugada": "MONTERREY_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MONTERREY_ALTA' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 369,
-      "jugada": "CA LA PAZ_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CA LA PAZ_ALTA' | Normalizado: 'CA LA PAZ' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 370,
-      "jugada": "BAHIA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'BAHIA' | Normalizado: 'BAHIA' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 371,
-      "jugada": "INDIANA PACERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'INDIANA PACERS' | Normalizado: 'INDIANA PACERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 372,
-      "jugada": "OKLAHOMA CITY THUNDER",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 374,
-      "jugada": "TOLUCA_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'TOLUCA_BAJA' | Normalizado: 'TOLUCA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 375,
-      "jugada": "LA_PAZ_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'LA_PAZ_ALTA' | Normalizado: 'LA PAZ' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 377,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 378,
-      "jugada": "PHILADELPHIA 76ERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 379,
-      "jugada": "CHICAGO",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CHICAGO' | Normalizado: 'CHICAGO' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 380,
-      "jugada": "MILWAUKEE BUCKS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MILWAUKEE BUCKS' | Normalizado: 'MILWAUKEE BUCKS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 381,
-      "jugada": "ATLETICO MORELIA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-120",
-      "logs": [
-        "🔍 Raw: 'ATLETICO MORELIA' | Normalizado: 'ATLETICO MORELIA' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -120"
-      ]
-    },
-    {
-      "index": 382,
-      "jugada": "ATLETICO MORELIA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MORELIA_ALTA' | Normalizado: 'ATLETICO MORELIA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 383,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 384,
-      "jugada": "MILWAUKEE BUCKS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MILWAUKEE BUCKS' | Normalizado: 'MILWAUKEE BUCKS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 385,
-      "jugada": "PHILADELPHIA 76ERS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS_ALTA' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 386,
-      "jugada": "PHILADELPHIA 76ERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 387,
-      "jugada": "CHICAGO_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CHICAGO_BAJA' | Normalizado: 'CHICAGO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 388,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 389,
-      "jugada": "PHILADELPHIA 76ERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 390,
-      "jugada": "CHICAGO_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'CHICAGO_BAJA' | Normalizado: 'CHICAGO' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 391,
-      "jugada": "MILWAUKEE BUCKS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MILWAUKEE BUCKS_ALTA' | Normalizado: 'MILWAUKEE BUCKS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 392,
-      "jugada": "BAHIA",
-      "estado": "ASIGNADO",
-      "linea_asignada": "+0.5",
-      "cuota_asignada": "-125",
-      "logs": [
-        "🔍 Raw: 'BAHIA' | Normalizado: 'BAHIA' | ID: Sin ID",
-        "🟢 Hándicap deducido del rival (-0.5) invertido: '+0.5'",
-        "✅ Asignado con éxito -> Línea: +0.5 | Cuota: -125"
-      ]
-    },
-    {
-      "index": 393,
-      "jugada": "MONTERREY_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MONTERREY_ALTA' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 394,
-      "jugada": "ATLETICO MORELIA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MORELIA_ALTA' | Normalizado: 'ATLETICO MORELIA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 395,
-      "jugada": "MONTERREY_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MONTERREY_ALTA' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 396,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 397,
-      "jugada": "MONTERREY_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'MONTERREY_ALTA' | Normalizado: 'MONTERREY' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 398,
-      "jugada": "ATLETICO MORELIA_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'ATLETICO MORELIA_ALTA' | Normalizado: 'ATLETICO MORELIA' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 399,
-      "jugada": "PHILADELPHIA 76ERS",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 401,
-      "jugada": "PARLEY",
-      "estado": "FALLIDO",
-      "linea_asignada": null,
-      "cuota_asignada": null,
-      "logs": [
-        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
-        "❌ No se encontró coincidencia ni hándicap válido en el partido."
-      ]
-    },
-    {
-      "index": 402,
-      "jugada": "OKLAHOMA CITY THUNDER",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 403,
-      "jugada": "OKLAHOMA CITY THUNDER_BAJA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'OKLAHOMA CITY THUNDER_BAJA' | Normalizado: 'OKLAHOMA CITY THUNDER' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 404,
-      "jugada": "HOUSTON ROCKETS_ALTA",
-      "estado": "OMITIDO",
-      "linea_asignada": null,
-      "logs": [
-        "🔍 Raw: 'HOUSTON ROCKETS_ALTA' | Normalizado: 'HOUSTON ROCKETS' | ID: Sin ID",
-        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
-      ]
-    },
-    {
-      "index": 405,
+      "index": 210,
       "jugada": "HOUSTON ROCKETS",
       "estado": "FALLIDO",
       "linea_asignada": null,
@@ -3493,18 +1730,116 @@
       ]
     },
     {
-      "index": 406,
-      "jugada": "CHICAGO",
+      "index": 211,
+      "jugada": "ATLANTA HAWKS",
       "estado": "FALLIDO",
       "linea_asignada": null,
       "cuota_asignada": null,
       "logs": [
-        "🔍 Raw: 'CHICAGO' | Normalizado: 'CHICAGO' | ID: Sin ID",
+        "🔍 Raw: 'ATLANTA HAWKS' | Normalizado: 'ATLANTA HAWKS' | ID: Sin ID",
         "❌ No se encontró coincidencia ni hándicap válido en el partido."
       ]
     },
     {
-      "index": 408,
+      "index": 212,
+      "jugada": "ORLANDO MAGIC_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'ORLANDO MAGIC_BAJA' | Normalizado: 'ORLANDO MAGIC' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 214,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 215,
+      "jugada": "MIAMI",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MIAMI' | Normalizado: 'MIAMI' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 216,
+      "jugada": "DALLAS MAVERICKS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DALLAS MAVERICKS' | Normalizado: 'DALLAS MAVERICKS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 217,
+      "jugada": "HOUSTON ROCKETS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'HOUSTON ROCKETS' | Normalizado: 'HOUSTON ROCKETS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 218,
+      "jugada": "MINNESOTA TIMBERWOLVES",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MINNESOTA TIMBERWOLVES' | Normalizado: 'MINNESOTA TIMBERWOLVES' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 219,
+      "jugada": "LOS ANGELES LAKERS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'LOS ANGELES LAKERS' | Normalizado: 'LOS ANGELES LAKERS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 220,
+      "jugada": "GOLDEN STATE WARRIORS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'GOLDEN STATE WARRIORS' | Normalizado: 'GOLDEN STATE WARRIORS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 221,
+      "jugada": "WASHINGTON WIZARDS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'WASHINGTON WIZARDS' | Normalizado: 'WASHINGTON WIZARDS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 222,
       "jugada": "PHILADELPHIA 76ERS",
       "estado": "FALLIDO",
       "linea_asignada": null,
@@ -3512,6 +1847,419 @@
       "logs": [
         "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
         "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 223,
+      "jugada": "TORONTO RAPTORS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'TORONTO RAPTORS' | Normalizado: 'TORONTO RAPTORS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 225,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 226,
+      "jugada": "MIAMI_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MIAMI_ALTA' | Normalizado: 'MIAMI' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 227,
+      "jugada": "PHILADELPHIA 76ERS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 228,
+      "jugada": "DALLAS MAVERICKS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DALLAS MAVERICKS' | Normalizado: 'DALLAS MAVERICKS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 229,
+      "jugada": "MINNESOTA TIMBERWOLVES",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MINNESOTA TIMBERWOLVES' | Normalizado: 'MINNESOTA TIMBERWOLVES' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 230,
+      "jugada": "NEW ORLEANS PELICANS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'NEW ORLEANS PELICANS' | Normalizado: 'NEW ORLEANS PELICANS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 231,
+      "jugada": "WASHINGTON WIZARDS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'WASHINGTON WIZARDS' | Normalizado: 'WASHINGTON WIZARDS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 233,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 234,
+      "jugada": "NEW ORLEANS PELICANS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'NEW ORLEANS PELICANS' | Normalizado: 'NEW ORLEANS PELICANS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 235,
+      "jugada": "MINNESOTA TIMBERWOLVES",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MINNESOTA TIMBERWOLVES' | Normalizado: 'MINNESOTA TIMBERWOLVES' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 236,
+      "jugada": "DALLAS MAVERICKS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DALLAS MAVERICKS' | Normalizado: 'DALLAS MAVERICKS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 237,
+      "jugada": "MIAMI_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MIAMI_ALTA' | Normalizado: 'MIAMI' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 239,
+      "jugada": "WASHINGTON WIZARDS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'WASHINGTON WIZARDS' | Normalizado: 'WASHINGTON WIZARDS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 240,
+      "jugada": "GOLDEN_STATE",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'GOLDEN_STATE' | Normalizado: 'GOLDEN STATE' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 241,
+      "jugada": "NEW ORLEANS PELICANS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'NEW ORLEANS PELICANS' | Normalizado: 'NEW ORLEANS PELICANS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 242,
+      "jugada": "DALLAS MAVERICKS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DALLAS MAVERICKS' | Normalizado: 'DALLAS MAVERICKS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 244,
+      "jugada": "MIAMI",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MIAMI' | Normalizado: 'MIAMI' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 245,
+      "jugada": "BOSTON CELTICS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'BOSTON CELTICS_ALTA' | Normalizado: 'BOSTON CELTICS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 247,
+      "jugada": "UHTA",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'UHTA' | Normalizado: 'UHTA' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 248,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 249,
+      "jugada": "UHTA",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'UHTA' | Normalizado: 'UHTA' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 250,
+      "jugada": "BOSTON CELTICS_BAJA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'BOSTON CELTICS_BAJA' | Normalizado: 'BOSTON CELTICS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
+      ]
+    },
+    {
+      "index": 251,
+      "jugada": "PHILADELPHIA",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PHILADELPHIA' | Normalizado: 'PHILADELPHIA' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 253,
+      "jugada": "PHILADELPHIA 76ERS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 254,
+      "jugada": "MIAMI",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MIAMI' | Normalizado: 'MIAMI' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 255,
+      "jugada": "HOUSTON ROCKETS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'HOUSTON ROCKETS' | Normalizado: 'HOUSTON ROCKETS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 257,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 258,
+      "jugada": "PHILADELPHIA 76ERS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 259,
+      "jugada": "TORONTO RAPTORS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'TORONTO RAPTORS' | Normalizado: 'TORONTO RAPTORS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 260,
+      "jugada": "DALLAS MAVERICKS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DALLAS MAVERICKS' | Normalizado: 'DALLAS MAVERICKS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 262,
+      "jugada": "PHILADELPHIA 76ERS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PHILADELPHIA 76ERS' | Normalizado: 'PHILADELPHIA 76ERS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 264,
+      "jugada": "TORONTO RAPTORS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'TORONTO RAPTORS' | Normalizado: 'TORONTO RAPTORS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 266,
+      "jugada": "PARLEY",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'PARLEY' | Normalizado: 'PARLEY' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 267,
+      "jugada": "CHARLOTTE",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'CHARLOTTE' | Normalizado: 'CHARLOTTE' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 268,
+      "jugada": "DETROIT",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'DETROIT' | Normalizado: 'DETROIT' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 269,
+      "jugada": "MILWAUKEE BUCKS",
+      "estado": "FALLIDO",
+      "linea_asignada": null,
+      "cuota_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MILWAUKEE BUCKS' | Normalizado: 'MILWAUKEE BUCKS' | ID: Sin ID",
+        "❌ No se encontró coincidencia ni hándicap válido en el partido."
+      ]
+    },
+    {
+      "index": 270,
+      "jugada": "MILWAUKEE BUCKS_ALTA",
+      "estado": "OMITIDO",
+      "linea_asignada": null,
+      "logs": [
+        "🔍 Raw: 'MILWAUKEE BUCKS_ALTA' | Normalizado: 'MILWAUKEE BUCKS' | ID: Sin ID",
+        "⏭️ OMITIDA: Es una jugada de Alta/Baja."
       ]
     }
   ]

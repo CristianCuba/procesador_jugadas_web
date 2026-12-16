@@ -635,7 +635,7 @@
     },
     {
         "id": "2079",
-        "nombre_oficial": "HERTHA BERLIN",
+        "nombre_oficial": "HERTHA BSC",
         "apodo": "HERTHA BERLIN",
         "aliases": [
             "HERTHA BERLIN"
@@ -5453,7 +5453,8 @@
         "nombre_oficial": "IPSWICH TOWN",
         "apodo": "IPSWICH TOWN",
         "aliases": [
-            "IPSWICH TOWN"
+            "IPSWICH TOWN",
+            "IPSWICH"
         ]
     },
     {
@@ -5503,7 +5504,9 @@
         "nombre_oficial": "TOTTENHAM",
         "apodo": "TOTTENHAM",
         "aliases": [
-            "TOTTENHAM"
+            "TOTTENHAM",
+            "TOTTEHAN",
+            "TOTHENAN"
         ]
     },
     {
@@ -5736,7 +5739,8 @@
         "nombre_oficial": "MARSEILLE",
         "apodo": "MARSEILLE",
         "aliases": [
-            "MARSEILLE"
+            "MARSEILLE",
+            "MARSELLA"
         ]
     },
     {
@@ -6036,7 +6040,7 @@
         ]
     },
     {
-        "id": "2758",
+        "id": "4382",
         "nombre_oficial": "SC FREIBURG",
         "apodo": "SC FREIBURG",
         "aliases": [
@@ -6221,7 +6225,7 @@
         ]
     },
     {
-        "id": "2781",
+        "id": "2026",
         "nombre_oficial": "AS ROMA",
         "apodo": "AS ROMA",
         "aliases": [
@@ -6238,12 +6242,13 @@
         ]
     },
     {
-        "id": "2783",
+        "id": "17435",
         "nombre_oficial": "FULHAM1",
         "apodo": "FULHAM1",
         "aliases": [
             "FULHAM1",
-            "FULHAN"
+            "FULHAN",
+            "FULHAM"
         ]
     },
     {
@@ -6471,14 +6476,6 @@
         ]
     },
     {
-        "id": "2812",
-        "nombre_oficial": "IPSWICH",
-        "apodo": "IPSWICH",
-        "aliases": [
-            "IPSWICH"
-        ]
-    },
-    {
         "id": "2813",
         "nombre_oficial": "STEVENAGE",
         "apodo": "STEVENAGE",
@@ -6670,15 +6667,6 @@
         "apodo": "MIDTJYLLAND",
         "aliases": [
             "MIDTJYLLAND"
-        ]
-    },
-    {
-        "id": "2837",
-        "nombre_oficial": "FULHAM",
-        "apodo": "FULHAM",
-        "aliases": [
-            "FULHAM",
-            "FULHAN"
         ]
     },
     {
@@ -7094,10 +7082,11 @@
     },
     {
         "id": "2890",
-        "nombre_oficial": "COLOGNE",
+        "nombre_oficial": "FC Köln",
         "apodo": "COLOGNE",
         "aliases": [
             "COLOGNE",
+            "FC COLOGNE",
             "COLONIA"
         ]
     },
@@ -8663,14 +8652,6 @@
         ]
     },
     {
-        "id": "3085",
-        "nombre_oficial": "ROMANIA",
-        "apodo": "ROMANIA",
-        "aliases": [
-            "ROMANIA"
-        ]
-    },
-    {
         "id": "3086",
         "nombre_oficial": "SWEDEN",
         "apodo": "SWEDEN",
@@ -9989,22 +9970,6 @@
         "apodo": "BRIGHTON",
         "aliases": [
             "BRIGHTON"
-        ]
-    },
-    {
-        "id": "3252",
-        "nombre_oficial": "FREIBURG",
-        "apodo": "FREIBURG",
-        "aliases": [
-            "FREIBURG"
-        ]
-    },
-    {
-        "id": "3253",
-        "nombre_oficial": "MONACO",
-        "apodo": "MONACO",
-        "aliases": [
-            "MONACO"
         ]
     },
     {

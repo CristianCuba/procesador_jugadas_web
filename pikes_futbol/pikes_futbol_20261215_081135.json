@@ -1,0 +1,279 @@
+{
+    "fecha_actualizacion": "2026-12-15 08:11:35",
+    "deporte": "FUTBOL",
+    "total_partidos": 17,
+    "partidos": [
+        {
+            "local": {
+                "id": "5800",
+                "equipo": "Dinamo Zagreb",
+                "pike1": "-2",
+                "pike2": "110",
+                "pike3": "-105"
+            },
+            "visitante": {
+                "id": "9957",
+                "equipo": "Lokomotiva Zagreb",
+                "pike1": "3.5",
+                "pike2": "-140",
+                "pike3": "-125"
+            }
+        },
+        {
+            "local": {
+                "id": "3653",
+                "equipo": "Genoa",
+                "pike1": "3",
+                "pike2": "-105",
+                "pike3": "-110"
+            },
+            "visitante": {
+                "id": "2011",
+                "equipo": "Atalanta",
+                "pike1": "-0.5",
+                "pike2": "-125",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "24461",
+                "equipo": "National Bank Egypt1",
+                "pike1": "2.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "16026",
+                "equipo": "Pyramids FC",
+                "pike1": "-1",
+                "pike2": "-120",
+                "pike3": "-110"
+            }
+        },
+        {
+            "local": {
+                "id": "37829",
+                "equipo": "Asyut Petroleum",
+                "pike1": "2.5",
+                "pike2": "-140",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "11662",
+                "equipo": "Al Ahly",
+                "pike1": "-2",
+                "pike2": "110",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "33106",
+                "equipo": "Monza1",
+                "pike1": "3",
+                "pike2": "-145",
+                "pike3": "100"
+            },
+            "visitante": {
+                "id": "2018",
+                "equipo": "Juventus",
+                "pike1": "-1.5",
+                "pike2": "115",
+                "pike3": "-130"
+            }
+        },
+        {
+            "local": {
+                "id": "35225",
+                "equipo": "Montpellier",
+                "pike1": "-0.5",
+                "pike2": "100",
+                "pike3": "100"
+            },
+            "visitante": {
+                "id": "9654",
+                "equipo": "Sochaux",
+                "pike1": "2.5",
+                "pike2": "-130",
+                "pike3": "-130"
+            }
+        },
+        {
+            "local": {
+                "id": "2008",
+                "equipo": "Tottenham",
+                "pike1": "-0.5",
+                "pike2": "-120",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "3871",
+                "equipo": "Hull City.",
+                "pike1": "2.5",
+                "pike2": "-110",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "6570",
+                "equipo": "Celta De Vigo",
+                "pike1": "2.5",
+                "pike2": "-190",
+                "pike3": "105"
+            },
+            "visitante": {
+                "id": "3670",
+                "equipo": "Espanyol",
+                "pike1": "-0.5",
+                "pike2": "160",
+                "pike3": "-135"
+            }
+        },
+        {
+            "local": {
+                "id": "29280",
+                "equipo": "Petrolul 52",
+                "pike1": "2.5",
+                "pike2": "-145",
+                "pike3": "-120"
+            },
+            "visitante": {
+                "id": "31816",
+                "equipo": "Otelul",
+                "pike1": "-0.5",
+                "pike2": "115",
+                "pike3": "-120"
+            }
+        },
+        {
+            "local": {
+                "id": "18020",
+                "equipo": "OFI",
+                "pike1": "2.5",
+                "pike2": "-140",
+                "pike3": "100"
+            },
+            "visitante": {
+                "id": "31943",
+                "equipo": "Kifisia",
+                "pike1": "-0.5",
+                "pike2": "110",
+                "pike3": "-130"
+            }
+        },
+        {
+            "local": {
+                "id": "3678",
+                "equipo": "Besiktas",
+                "pike1": "-1",
+                "pike2": "-130",
+                "pike3": "-125"
+            },
+            "visitante": {
+                "id": "19521",
+                "equipo": "Gazisehir Gaziantep",
+                "pike1": "3",
+                "pike2": "100",
+                "pike3": "-105"
+            }
+        },
+        {
+            "local": {
+                "id": "9984",
+                "equipo": "Hapoel Be'Er Sheva",
+                "pike1": "-0.5",
+                "pike2": "-150",
+                "pike3": "-105"
+            },
+            "visitante": {
+                "id": "11758",
+                "equipo": "Hapoel Haifa",
+                "pike1": "3",
+                "pike2": "120",
+                "pike3": "-125"
+            }
+        },
+        {
+            "local": {
+                "id": "9804",
+                "equipo": "Zaglebie Lubin",
+                "pike1": "2.5",
+                "pike2": "-140",
+                "pike3": "-140"
+            },
+            "visitante": {
+                "id": "9810",
+                "equipo": "Piast Gliwice",
+                "pike1": "-0.5",
+                "pike2": "110",
+                "pike3": "110"
+            }
+        },
+        {
+            "local": {
+                "id": "9701",
+                "equipo": "Puskas Fc",
+                "pike1": "3",
+                "pike2": "-140",
+                "pike3": "-135"
+            },
+            "visitante": {
+                "id": "9706",
+                "equipo": "Ferencvaros",
+                "pike1": "-1.5",
+                "pike2": "110",
+                "pike3": "105"
+            }
+        },
+        {
+            "local": {
+                "id": "11762",
+                "equipo": "Hapoel Tel Aviv",
+                "pike1": "-0.5",
+                "pike2": "120",
+                "pike3": "-140"
+            },
+            "visitante": {
+                "id": "9914",
+                "equipo": "Beitar Jerusalem",
+                "pike1": "2.5",
+                "pike2": "-150",
+                "pike3": "110"
+            }
+        },
+        {
+            "local": {
+                "id": "8686",
+                "equipo": "Sporting Braga",
+                "pike1": "3",
+                "pike2": "-140",
+                "pike3": "-140"
+            },
+            "visitante": {
+                "id": "3178",
+                "equipo": "Benfica",
+                "pike1": "-1.5",
+                "pike2": "110",
+                "pike3": "110"
+            }
+        },
+        {
+            "local": {
+                "id": "29241",
+                "equipo": "FC Andorra",
+                "pike1": "2.5",
+                "pike2": "-190",
+                "pike3": "-105"
+            },
+            "visitante": {
+                "id": "31788",
+                "equipo": "Eldense",
+                "pike1": "-0.5",
+                "pike2": "160",
+                "pike3": "-125"
+            }
+        }
+    ]
+}

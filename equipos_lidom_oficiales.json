@@ -1,0 +1,86 @@
+[
+    {
+        "id": "2001",
+        "nombre_oficial": "AGUILAS CIBAENAS",
+        "apodo": "AGUILAS",
+        "aliases": [
+            "AGUILAS CIBAENAS",
+            "ÁGUILAS CIBAEÑAS",
+            "AGUILAS",
+            "ÁGUILAS",
+            "CIBAENAS",
+            "CIBAEÑAS",
+            "SANTIAGO",
+            "AGUILA",
+            "AC"
+        ]
+    },
+    {
+        "id": "2002",
+        "nombre_oficial": "TIGRES DEL LICEY",
+        "apodo": "LICEY",
+        "aliases": [
+            "TIGRES DEL LICEY",
+            "LICEY",
+            "TIGRES",
+            "TIGRE",
+            "LIC",
+            "TL"
+        ]
+    },
+    {
+        "id": "2003",
+        "nombre_oficial": "LEONES DEL ESCOGIDO",
+        "apodo": "ESCOGIDO",
+        "aliases": [
+            "LEONES DEL ESCOGIDO",
+            "ESCOGIDO",
+            "LEONES",
+            "LEON",
+            "ESC",
+            "LE"
+        ]
+    },
+    {
+        "id": "2004",
+        "nombre_oficial": "ESTRELLAS ORIENTALES",
+        "apodo": "ESTRELLAS",
+        "aliases": [
+            "ESTRELLAS ORIENTALES",
+            "ESTRELLAS",
+            "ESTRELLA",
+            "ORIENTALES",
+            "EST",
+            "EO",
+            "SAN PEDRO"
+        ]
+    },
+    {
+        "id": "2005",
+        "nombre_oficial": "GIGANTES DEL CIBAO",
+        "apodo": "GIGANTES",
+        "aliases": [
+            "GIGANTES DEL CIBAO",
+            "GIGANTES",
+            "GIGANTE",
+            "CIBAO",
+            "GIG",
+            "GC",
+            "SAN FRANCISCO"
+        ]
+    },
+    {
+        "id": "2006",
+        "nombre_oficial": "TOROS DEL ESTE",
+        "apodo": "TOROS",
+        "aliases": [
+            "TOROS DEL ESTE",
+            "TOROS",
+            "TORO",
+            "ESTE",
+            "TOR",
+            "TE",
+            "LA ROMANA"
+        ]
+    }
+]

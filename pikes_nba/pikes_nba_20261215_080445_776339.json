@@ -1,0 +1,162 @@
+{
+    "fecha_actualizacion": "2026-12-15 08:04:45",
+    "total_partidos": 6,
+    "partidos": [
+        {
+            "total": "233.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "317",
+                "nombre": "MIAMI",
+                "nombre_ocr": "Miami",
+                "rol": "favorito",
+                "ml": "-330",
+                "rl_linea": "-8.5",
+                "rl_cuota": "-110",
+                "total": "233.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "322",
+                "nombre": "CHICAGO",
+                "nombre_ocr": "Chicago",
+                "rol": "hembra",
+                "ml": "+267",
+                "rl_linea": "+8.5",
+                "rl_cuota": "-110",
+                "total": "233.5",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "232",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "320",
+                "nombre": "MILWAUKEE",
+                "nombre_ocr": "Milwaukee",
+                "rol": "hembra",
+                "ml": "+237",
+                "rl_linea": "+7",
+                "rl_cuota": "-110",
+                "total": "232",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "327",
+                "nombre": "DALLAS",
+                "nombre_ocr": "Dallas",
+                "rol": "favorito",
+                "ml": "-290",
+                "rl_linea": "-7",
+                "rl_cuota": "-110",
+                "total": "232",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "214.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "313",
+                "nombre": "NEW YORK",
+                "nombre_ocr": "New York",
+                "rol": "hembra",
+                "ml": "+125",
+                "rl_linea": "+3",
+                "rl_cuota": "-110",
+                "total": "214.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "326",
+                "nombre": "HOUSTON",
+                "nombre_ocr": "Houston",
+                "rol": "favorito",
+                "ml": "-145",
+                "rl_linea": "-3",
+                "rl_cuota": "-110",
+                "total": "214.5",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "222.5",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "321",
+                "nombre": "ATLANTA",
+                "nombre_ocr": "Atlanta",
+                "rol": "hembra",
+                "ml": "-105",
+                "rl_linea": "+1",
+                "rl_cuota": "-110",
+                "total": "222.5",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "336",
+                "nombre": "PHOENIX",
+                "nombre_ocr": "Phoenix",
+                "rol": "favorito",
+                "ml": "-115",
+                "rl_linea": "-1",
+                "rl_cuota": "-110",
+                "total": "222.5",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "229",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "328",
+                "nombre": "MINNESOTA",
+                "nombre_ocr": "Minnesota",
+                "rol": "favorito",
+                "ml": "-200",
+                "rl_linea": "-5",
+                "rl_cuota": "-110",
+                "total": "229",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "330",
+                "nombre": "UTAH",
+                "nombre_ocr": "Utah",
+                "rol": "hembra",
+                "ml": "+174",
+                "rl_linea": "+5",
+                "rl_cuota": "-110",
+                "total": "229",
+                "total_cuota": "-110"
+            }
+        },
+        {
+            "total": "226",
+            "cuota_total": "-110",
+            "equipo1": {
+                "id": "325",
+                "nombre": "NEW ORLEANS",
+                "nombre_ocr": "New Orleans",
+                "rol": "hembra",
+                "ml": "+237",
+                "rl_linea": "+7.5",
+                "rl_cuota": "-110",
+                "total": "226",
+                "total_cuota": "-110"
+            },
+            "equipo2": {
+                "id": "337",
+                "nombre": "LA LAKERS",
+                "nombre_ocr": "LA Lakers",
+                "rol": "favorito",
+                "ml": "-290",
+                "rl_linea": "-7.5",
+                "rl_cuota": "-110",
+                "total": "226",
+                "total_cuota": "-110"
+            }
+        }
+    ]
+}

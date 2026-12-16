@@ -187,7 +187,8 @@
         "aliases": [
             "NEW ORLEANS PELICANS",
             "PELICANS",
-            "PELICAN"
+            "PELICAN",
+            "NEWORLEANS"
         ]
     },
     {
@@ -227,7 +228,8 @@
         "apodo": "SIXSER",
         "aliases": [
             "PHILADELPHIA 76ERS",
-            "SIXSER"
+            "SIXSER",
+            "FILADELFIA"
         ]
     },
     {
@@ -294,7 +296,8 @@
         "apodo": "WIZARDS",
         "aliases": [
             "WASHINGTON WIZARDS",
-            "WIZARDS"
+            "WIZARDS",
+            "WASHINTON"
         ]
     }
 ]

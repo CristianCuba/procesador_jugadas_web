@@ -1131,7 +1131,8 @@ function calcularParleysEnTabla() {
                 const gananciaEntera = Math.floor(gananciaNeta);
                 
                 celdaBalance.innerText = "+" + gananciaEntera;
-                celdaBalance.style.color = "#10b981"; // Verde
+                celdaBalance.style.color = "#rgb(0, 255, 171)"; // Verde
+                celdaBalance.style.backgroundColor = "#3c754a"; // Verde
                 celdaBalance.style.fontWeight = "bold";
             } else if (!parleyGanado && jugadasEvaluadas > 0) {
                 const montoEntero = Math.floor(montoApostado);
